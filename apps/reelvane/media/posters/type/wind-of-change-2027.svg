@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#101114"/>
+      <stop offset="48%" stop-color="hsl(375 38% 7%)"/>
+      <stop offset="100%" stop-color="hsl(379 62% 18%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="hsl(373 42% 10%)"/>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect x="22" y="22" width="356" height="556" fill="none" stroke="#E31837" stroke-width="3"/>
+  <text x="200" y="78" text-anchor="middle" fill="#E31837" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">IN THEATRES</text>
+  <text x="200" y="227" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Wind of Change</text>
+  <text x="200" y="530" text-anchor="middle" fill="#f4f4f5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">March 5, 2027</text>
+</svg>

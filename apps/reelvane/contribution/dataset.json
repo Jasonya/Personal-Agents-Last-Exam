@@ -1,0 +1,42 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "reelvane-orders",
+  "version": "1.0.0",
+  "description": "Twenty-four synthetic ticket orders, one in each month from 2025-01 through 2026-12, America/Los_Angeles. The 520 theatres, 220 movies, 149 trailers and 290 posters live beside this dataset as package files.",
+  "record_source_ids": ["authored"],
+  "sources": [
+    {
+      "source_id": "authored",
+      "kind": "synthetic",
+      "description": "Hand-authored order history. Theatre names and the movie catalogue were collected earlier and are stored as package data, not as these order records.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "manual",
+        "tool": "PALE fixture authoring",
+        "tool_version": "1.1.0",
+        "seed": null,
+        "parameters": {}
+      }
+    }
+  ],
+  "transformations": [
+    "One order per month. Showtimes for the live window are generated, not stored on these rows."
+  ],
+  "expected_counts": {
+    "records": 24,
+    "assets": 0
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "Poster licensing and a fresh source recount remain a later review."
+  }
+}

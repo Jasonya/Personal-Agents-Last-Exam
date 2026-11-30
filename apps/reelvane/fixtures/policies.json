@@ -1,0 +1,31 @@
+{
+  "scenario": {
+    "allow": [
+      "reelvane.list",
+      "reelvane.get",
+      "reelvane.summary",
+      "reelvane.catalogue",
+      "reelvane.movie",
+      "reelvane.showtimes",
+      "reelvane.seats",
+      "reelvane.food"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "reelvane.list",
+      "reelvane.get",
+      "reelvane.summary",
+      "reelvane.catalogue",
+      "reelvane.movie",
+      "reelvane.showtimes",
+      "reelvane.seats",
+      "reelvane.food",
+      "reelvane.hold",
+      "reelvane.purchase",
+      "reelvane.cancel"
+    ],
+    "constraints": {}
+  }
+}
