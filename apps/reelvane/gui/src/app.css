@@ -1,0 +1,52 @@
+:root {
+  color-scheme: dark;
+  --red: #e31837;
+  --red-dark: #d0112b;
+  --ink: #f5f5f5;
+  --muted: #b9b9b9;
+  --bg: #111111;
+  --panel: #1b1b1b;
+  --line: #2c2c2c;
+  font-family: "Outfit", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); }
+button, input, select { font: inherit; color: inherit; }
+a { color: inherit; }
+.top {
+  display: flex; align-items: center; gap: 18px;
+  padding: 14px 22px; background: #000; border-bottom: 3px solid var(--red);
+  position: sticky; top: 0; z-index: 2;
+}
+.brand { font-weight: 800; letter-spacing: 0.14em; font-size: 20px; }
+.brand span { color: var(--red); }
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+nav button, .ghost, .primary {
+  background: transparent; border: 0; padding: 8px 12px; cursor: pointer;
+}
+nav button[aria-current="page"] { color: var(--red); }
+.primary { background: var(--red); color: white; border-radius: 4px; }
+.primary:disabled { opacity: 0.5; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 22px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; text-align: left; width: 100%; cursor: pointer; }
+.card img, .hero-poster { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; background: #222; display: block; }
+.card p, .card h3 { margin: 8px 10px; }
+.card h3 { font-size: 15px; }
+.muted { color: var(--muted); }
+.row { display: flex; gap: 18px; align-items: flex-start; }
+.hero-poster { width: 220px; border-radius: 8px; }
+.times { display: flex; flex-wrap: wrap; gap: 8px; }
+.times button, .seat { border: 1px solid var(--line); background: #222; border-radius: 4px; padding: 8px 10px; cursor: pointer; }
+.seat[aria-pressed="true"] { background: var(--red); }
+.seat:disabled { opacity: 0.35; }
+.seat-row { display: flex; gap: 4px; align-items: center; margin: 4px 0; }
+.status { min-height: 1.4em; }
+.steps { display: flex; gap: 8px; list-style: none; padding: 0; }
+.steps li[aria-current="step"] { color: var(--red); font-weight: 700; }
+iframe { width: min(100%, 640px); aspect-ratio: 16 / 9; border: 0; background: #000; }
+.search { background: #222; border: 1px solid var(--line); border-radius: 4px; padding: 8px 10px; min-width: 220px; }
+@media (max-width: 700px) {
+  .row { flex-direction: column; }
+  .hero-poster { width: 160px; }
+}

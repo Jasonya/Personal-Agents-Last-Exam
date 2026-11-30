@@ -1,0 +1,4 @@
+{
+  "read": {"name": "reelvane.list", "args": {}},
+  "write": {"name": "reelvane.cancel", "args": {"id": "order-2025-01"}}
+}

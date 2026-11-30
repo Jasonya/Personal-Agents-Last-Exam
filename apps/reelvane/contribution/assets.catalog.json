@@ -1,0 +1,8 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "reelvane-assets",
+  "app_id": "reelvane",
+  "dataset_ref": "dataset.json",
+  "assets": [],
+  "extensions": []
+}

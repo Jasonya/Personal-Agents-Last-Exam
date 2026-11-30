@@ -55,7 +55,7 @@
           "package.json",
           "LICENSE"
         ],
-        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+        "sha256": "d23b55c150e1b3518c6ed7e08051922f54aec69d18a51d9cc9e586dab8df10d2"
       }
     },
     {
@@ -72,7 +72,7 @@
           "apps.registry.json",
           "examples/registry.json"
         ],
-        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+        "sha256": "81f2e26f6567c8a5eeb03c4bc9085905262c67c6d88f34414ed2ab80cea3a833"
       }
     },
     {
