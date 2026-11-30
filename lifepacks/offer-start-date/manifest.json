@@ -46,8 +46,8 @@
       "id": "pale-runtime",
       "kind": "core",
       "version": "1.6.0",
-      "revision": "25d559778696dff849bb88fcca03f325185f2599",
-      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/25d559778696dff849bb88fcca03f325185f2599/runtime",
+      "revision": "05d339c977860d6f64e186465f79cd70d00d9617",
+      "source": "https://github.com/Jasonya/Personal-Agents-Last-Exam/tree/05d339c977860d6f64e186465f79cd70d00d9617/runtime",
       "content_snapshot": {
         "algorithm": "sha256",
         "roots": [
@@ -55,15 +55,15 @@
           "package.json",
           "LICENSE"
         ],
-        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+        "sha256": "d23b55c150e1b3518c6ed7e08051922f54aec69d18a51d9cc9e586dab8df10d2"
       }
     },
     {
       "id": "pale-apps",
       "kind": "apps",
       "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0",
-      "revision": "25d559778696dff849bb88fcca03f325185f2599",
-      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/25d559778696dff849bb88fcca03f325185f2599/apps",
+      "revision": "05d339c977860d6f64e186465f79cd70d00d9617",
+      "source": "https://github.com/Jasonya/Personal-Agents-Last-Exam/tree/05d339c977860d6f64e186465f79cd70d00d9617/apps",
       "content_snapshot": {
         "algorithm": "sha256",
         "roots": [
@@ -72,7 +72,7 @@
           "apps.registry.json",
           "examples/registry.json"
         ],
-        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+        "sha256": "81f2e26f6567c8a5eeb03c4bc9085905262c67c6d88f34414ed2ab80cea3a833"
       }
     },
     {
