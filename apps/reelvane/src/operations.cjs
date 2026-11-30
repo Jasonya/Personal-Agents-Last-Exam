@@ -1,4 +1,6 @@
 'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
 const {copy, fail} = require('./domain-utils.cjs');
 const {log} = require('./diagnostics.cjs');
 const catalogue = require('./catalogue.cjs');
@@ -58,6 +60,19 @@ function handleTool(ctx, data, name, args) {
     return {data, result: {items: copy(items)}};
   }
   if (name === 'reelvane.get') return {data, result: {item: copy(findOrder(data, args.id))}};
+  if (name === 'reelvane.poster') {
+    const rel = String(args.path || '').replace(/^\/+/, '');
+    if (!rel.startsWith('posters/') || rel.split('/').includes('..')) fail('invalid_arguments', 'Poster path is outside the catalogue.');
+    const root = fs.realpathSync(path.join(__dirname, '..', 'media', 'posters'));
+    const file = path.resolve(path.join(__dirname, '..', 'media'), rel);
+    if (!file.startsWith(root + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) fail('not_found', 'Poster does not exist.');
+    const real = fs.realpathSync(file);
+    if (!real.startsWith(root + path.sep)) fail('invalid_arguments', 'Poster path is outside the catalogue.');
+    const bytes = fs.readFileSync(real);
+    const ext = path.extname(file).toLowerCase();
+    const mime = ext === '.svg' ? 'image/svg+xml' : ext === '.png' ? 'image/png' : 'image/jpeg';
+    return {data, result: {file: {filename: path.basename(file), mime_type: mime, base64: bytes.toString('base64')}}};
+  }
   if (name === 'reelvane.food') {
     return {data, result: {items: catalogue.food.map((item) => ({id: item.id, name: item.name, description: item.description, price_cents: item.priceCents, category: item.category}))}};
   }

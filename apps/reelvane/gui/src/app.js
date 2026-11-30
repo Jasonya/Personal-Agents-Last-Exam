@@ -32,8 +32,18 @@ function showError(error) {
   const status = document.querySelector('#status');
   if (status) status.textContent = error.message;
 }
-function poster(src, title) {
-  return el('img', {src: src ? '/media' + src : '', alt: title || 'Poster'});
+const posterUrls = new Map();
+async function poster(src, title) {
+  const img = el('img', {alt: title || 'Poster'});
+  if (!src) return img;
+  if (!posterUrls.has(src)) {
+    posterUrls.set(src, call('reelvane.poster', {path: src}).then((result) => {
+      const bytes = Uint8Array.from(atob(result.file.base64), (c) => c.charCodeAt(0));
+      return URL.createObjectURL(new Blob([bytes], {type: result.file.mime_type}));
+    }));
+  }
+  img.src = await posterUrls.get(src);
+  return img;
 }
 function shell(body) {
   const nav = [['home', 'Home'], ['movies', 'Movies'], ['theatres', 'Theatres'], ['orders', 'Orders'], ['account', 'Account']];
@@ -51,22 +61,22 @@ async function home() {
   return shell(el('section', {},
     el('h1', {}, 'Now playing'),
     el('p', {class: 'muted'}, summary.theatres + ' theatres · ' + summary.movies + ' movies · ' + summary.trailers + ' trailers · ' + summary.posters + ' posters · ' + summary.showtimes.toLocaleString() + ' showtimes in the 30-day window, including ' + summary.day_showtimes.toLocaleString() + ' on ' + summary.day),
-    el('div', {class: 'grid'}, movies.items.map(movie => el('button', {class: 'card', type: 'button', onclick: () => go('movie', {id: movie.id})}, poster(movie.poster, movie.title), el('h3', {}, movie.title), el('p', {class: 'muted'}, movie.rating || ''))))));
+    el('div', {class: 'grid'}, await Promise.all(movies.items.map(async (movie) => el('button', {class: 'card', type: 'button', onclick: () => go('movie', {id: movie.id})}, await poster(movie.poster, movie.title), el('h3', {}, movie.title), el('p', {class: 'muted'}, movie.rating || '')))))));
 }
 async function movies() {
   const page = await call('reelvane.catalogue', {kind: 'movies', limit: 24, offset: state.offset, query: state.query});
   return shell(el('section', {},
     el('h1', {}, 'Movies'),
     el('p', {class: 'muted'}, page.total + ' titles'),
-    el('div', {class: 'grid'}, page.items.map(movie => el('button', {class: 'card', type: 'button', onclick: () => go('movie', {id: movie.id})}, poster(movie.poster, movie.title), el('h3', {}, movie.title)))),
+    el('div', {class: 'grid'}, await Promise.all(page.items.map(async (movie) => el('button', {class: 'card', type: 'button', onclick: () => go('movie', {id: movie.id})}, await poster(movie.poster, movie.title), el('h3', {}, movie.title))))),
     pager(page)));
 }
 async function movie() {
   const movie = (await call('reelvane.movie', {id: state.id})).item;
   const theatres = await call('reelvane.catalogue', {kind: 'theatres', limit: 8, query: state.query});
-  const trailer = movie.trailer_id ? el('iframe', {title: movie.trailer_title || 'Trailer', src: 'https://www.youtube-nocookie.com/embed/' + movie.trailer_id, allow: 'fullscreen'}) : el('p', {class: 'muted'}, 'No trailer id in the v8 catalogue.');
+  const trailer = movie.trailer_id ? el('p', {}, 'Trailer ' + movie.trailer_id + (movie.trailer_title ? ' · ' + movie.trailer_title : '')) : el('p', {class: 'muted'}, 'No trailer id in the v8 catalogue.');
   return shell(el('article', {class: 'row'},
-    poster(movie.poster, movie.title),
+    await poster(movie.poster, movie.title),
     el('div', {},
       el('h1', {}, movie.title),
       el('p', {class: 'muted'}, [movie.rating, movie.runtime_minutes ? movie.runtime_minutes + ' min' : '', movie.release_date].filter(Boolean).join(' · ')),

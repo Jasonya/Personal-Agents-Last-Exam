@@ -28,8 +28,7 @@ async function start({app,registry=path.join(root,'apps.registry.json'),run='web
   async function body(req){let size=0,parts=[];for await(const chunk of req){size+=chunk.length;if(size>2*1024*1024)throw Error('Request too large');parts.push(chunk);}return JSON.parse(Buffer.concat(parts).toString('utf8'));}
   const server=http.createServer(async(req,res)=>{
     res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','no-referrer');
-    const frames=app==='reelvane'?" frame-src https://www.youtube-nocookie.com;":'';
-    res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob:; media-src blob:; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self';"+frames);
+    res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob:; media-src blob:; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
     try{
       if(req.headers.host!==new URL(origin).host)return json(res,403,{error:'Invalid Host'});
       const u=new URL(req.url,origin);
@@ -49,21 +48,6 @@ async function start({app,registry=path.join(root,'apps.registry.json'),run='web
       const staticFiles={'/':[page,'text/html'],'/app.js':[controller,'text/javascript'],'/shared/client.js':[path.join(__dirname,'client.js'),'text/javascript'],'/shared/style.css':[path.join(__dirname,'style.css'),'text/css']};
       if(req.method==='GET'&&staticFiles[u.pathname]){
         const [file,type]=staticFiles[u.pathname];res.writeHead(200,{'Content-Type':type+'; charset=utf-8','Cache-Control':'no-store'});return res.end(fs.readFileSync(file));
-      }
-      if(req.method==='GET'&&(u.pathname==='/app.css'||u.pathname.startsWith('/media/'))){
-        const rel=u.pathname==='/app.css'?'gui/src/app.css':u.pathname.replace(/^\/+/, '');
-        if(!rel.includes('..')&&!rel.includes('\\')){
-          const candidate=path.resolve(pkg.dir,rel);
-          if(candidate.startsWith(pkg.dir+path.sep)&&fs.existsSync(candidate)&&fs.statSync(candidate).isFile()){
-            const file=fs.realpathSync(candidate);
-            if(file.startsWith(fs.realpathSync(pkg.dir)+path.sep)){
-              const types={'.css':'text/css','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.webp':'image/webp'};
-              res.writeHead(200,{'Content-Type':types[path.extname(file).toLowerCase()]||'application/octet-stream','Cache-Control':'no-store'});
-              return res.end(fs.readFileSync(file));
-            }
-          }
-        }
-        return json(res,404,{error:'Not found'});
       }
       if(!authenticated)return json(res,401,{error:'Access link required'});
       if(req.method==='GET'&&u.pathname==='/api/tools'){

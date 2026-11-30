@@ -516,6 +516,41 @@
     }
   },
   {
+    "name": "reelvane.poster",
+    "description": "Read one catalogue poster from the app media directory. The path must stay inside posters/.",
+    "read_only": true,
+    "scope": "reelvane.poster",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "path": {"type": "string", "minLength": 1, "maxLength": 200}
+      },
+      "required": ["path"],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {"const": "ok"},
+        "app_id": {"const": "reelvane"},
+        "version": {"type": "object", "properties": {"epoch": {"type": "integer", "minimum": 1}, "revision": {"type": "integer", "minimum": 0}}, "required": ["epoch", "revision"], "additionalProperties": false},
+        "file": {
+          "type": "object",
+          "properties": {
+            "filename": {"type": "string"},
+            "mime_type": {"type": "string"},
+            "base64": {"type": "string"}
+          },
+          "required": ["filename", "mime_type", "base64"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["status", "app_id", "version", "file"],
+      "additionalProperties": false
+    }
+  },
+  {
     "name": "reelvane.food",
     "description": "List the sample concession menu.",
     "read_only": true,

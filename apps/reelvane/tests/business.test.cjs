@@ -25,6 +25,10 @@ test('catalogue counts and order reads do not change state', () => {
   assert.equal(f.call('reelvane.catalogue', {kind: 'movies', query: 'zzzz-no-such-title'}).total, 0);
   const movie = f.call('reelvane.movie', {id: before.orders[0].movie_id}).item;
   assert.equal(movie.id, before.orders[0].movie_id);
+  const poster = f.call('reelvane.poster', {path: movie.poster});
+  assert.equal(poster.file.mime_type, 'image/jpeg');
+  assert.equal(Buffer.from(poster.file.base64, 'base64')[0], 0xff);
+  unchanged(f, () => f.call('reelvane.poster', {path: '../app.json'}), /outside|exist/);
   assert.deepEqual(f.data, before);
 });
 test('unknown ids and a wrong account do not change data', () => {

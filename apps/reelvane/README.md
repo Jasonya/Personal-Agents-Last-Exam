@@ -28,7 +28,7 @@ The web command prints an access link. Open that link. The pages are home, movie
 
 ## Size
 
-PALE's loader calls `assets.check` before business verification. Putting all 290 posters in the asset catalog aborts that load, so the other checks never run. The posters stay in `media/posters` and the Web Host serves them at `/media/posters/...`. `scripts/size-checks.cjs` runs `runtime/core/assets.cjs` `inspect` on every JPEG. Those checks fail on `asset_count_limit` (219 is over 64) and `bundle_size` (the JPEG bytes are over 1 MiB). The same script estimates the JSON for the 87,152 showtimes on 2026-12-01 and compares it with the 2 MiB JSON-RPC line limit in `runtime/core/mcp.cjs`.
+PALE's loader calls `assets.check` before business verification. Putting all 290 posters in the asset catalog aborts that load, so the other checks never run. The posters stay in `media/posters`. The page reads each one through `reelvane.poster`, which stays inside the app package. The shared Web Host is not changed. `scripts/size-checks.cjs` runs `runtime/core/assets.cjs` `inspect` on every JPEG. Those checks fail on `asset_count_limit` (219 is over 64) and `bundle_size` (the JPEG bytes are over 1 MiB). The same script estimates the JSON for the 87,152 showtimes on 2026-12-01 and compares it with the 2 MiB JSON-RPC line limit in `runtime/core/mcp.cjs`.
 
 The SVG posters are in the package and are served. They are not in that JPEG bundle because the asset checker has no SVG signature, and a MIME failure would not be a size failure.
 
