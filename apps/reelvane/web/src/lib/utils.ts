@@ -65,12 +65,23 @@ export function formatYmd(date: Date): string {
   return `${date.getFullYear()}-${month}-${day}`;
 }
 
-export function dateWindow(now = new Date()): Date[] {
+export function appNow(): Date {
+  if (typeof window !== "undefined") {
+    const iso = (window as unknown as {__PALE_NOW__?: string}).__PALE_NOW__;
+    if (iso) {
+      const date = new Date(iso);
+      if (!Number.isNaN(date.getTime())) return date;
+    }
+  }
+  return new Date();
+}
+
+export function dateWindow(now = appNow()): Date[] {
   const start = startOfDay(now);
   return Array.from({ length: SHOWTIME_WINDOW_DAYS }, (_, index) => addDays(start, index));
 }
 
-export function resolveDateParam(value: string | null, now = new Date()): Date {
+export function resolveDateParam(value: string | null, now = appNow()): Date {
   const today = startOfDay(now);
   if (!value || value === "today") return today;
   if (value === "tomorrow") return addDays(today, 1);
@@ -82,14 +93,14 @@ export function resolveDateParam(value: string | null, now = new Date()): Date {
   return today;
 }
 
-export function dateToParam(date: Date, now = new Date()): string | null {
+export function dateToParam(date: Date, now = appNow()): string | null {
   const delta = diffDays(startOfDay(now), startOfDay(date));
   if (delta <= 0) return null;
   if (delta === 1) return "tomorrow";
   return formatYmd(date);
 }
 
-export function dayMenuLabel(date: Date, now = new Date()): string {
+export function dayMenuLabel(date: Date, now = appNow()): string {
   const delta = diffDays(startOfDay(now), startOfDay(date));
   if (delta === 0) return "Today";
   if (delta === 1) return "Tomorrow";

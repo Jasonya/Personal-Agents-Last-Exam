@@ -29,10 +29,19 @@
         "version": {
           "type": "object",
           "properties": {
-            "epoch": {"type": "integer", "minimum": 1},
-            "revision": {"type": "integer", "minimum": 0}
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
           },
-          "required": ["epoch", "revision"],
+          "required": [
+            "epoch",
+            "revision"
+          ],
           "additionalProperties": false
         },
         "items": {
@@ -524,29 +533,71 @@
     "inputSchema": {
       "type": "object",
       "properties": {
-        "path": {"type": "string", "minLength": 1, "maxLength": 240}
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        }
       },
-      "required": ["path"],
+      "required": [
+        "path"
+      ],
       "additionalProperties": false
     },
     "outputSchema": {
       "type": "object",
       "properties": {
-        "status": {"const": "ok"},
-        "app_id": {"const": "reelvane"},
-        "version": {"type": "object", "properties": {"epoch": {"type": "integer", "minimum": 1}, "revision": {"type": "integer", "minimum": 0}}, "required": ["epoch", "revision"], "additionalProperties": false},
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
         "file": {
           "type": "object",
           "properties": {
-            "filename": {"type": "string"},
-            "mime_type": {"type": "string"},
-            "base64": {"type": "string"}
+            "filename": {
+              "type": "string"
+            },
+            "mime_type": {
+              "type": "string"
+            },
+            "base64": {
+              "type": "string"
+            }
           },
-          "required": ["filename", "mime_type", "base64"],
+          "required": [
+            "filename",
+            "mime_type",
+            "base64"
+          ],
           "additionalProperties": false
         }
       },
-      "required": ["status", "app_id", "version", "file"],
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "file"
+      ],
       "additionalProperties": false
     }
   },
@@ -559,29 +610,71 @@
     "inputSchema": {
       "type": "object",
       "properties": {
-        "path": {"type": "string", "minLength": 1, "maxLength": 200}
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
       },
-      "required": ["path"],
+      "required": [
+        "path"
+      ],
       "additionalProperties": false
     },
     "outputSchema": {
       "type": "object",
       "properties": {
-        "status": {"const": "ok"},
-        "app_id": {"const": "reelvane"},
-        "version": {"type": "object", "properties": {"epoch": {"type": "integer", "minimum": 1}, "revision": {"type": "integer", "minimum": 0}}, "required": ["epoch", "revision"], "additionalProperties": false},
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
         "file": {
           "type": "object",
           "properties": {
-            "filename": {"type": "string"},
-            "mime_type": {"type": "string"},
-            "base64": {"type": "string"}
+            "filename": {
+              "type": "string"
+            },
+            "mime_type": {
+              "type": "string"
+            },
+            "base64": {
+              "type": "string"
+            }
           },
-          "required": ["filename", "mime_type", "base64"],
+          "required": [
+            "filename",
+            "mime_type",
+            "base64"
+          ],
           "additionalProperties": false
         }
       },
-      "required": ["status", "app_id", "version", "file"],
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "file"
+      ],
       "additionalProperties": false
     }
   },
@@ -591,16 +684,52 @@
     "read_only": true,
     "scope": "reelvane.food",
     "resource_target": "current account",
-    "inputSchema": {"type": "object", "properties": {}, "required": [], "additionalProperties": false},
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
     "outputSchema": {
       "type": "object",
       "properties": {
-        "status": {"const": "ok"},
-        "app_id": {"const": "reelvane"},
-        "version": {"type": "object", "properties": {"epoch": {"type": "integer", "minimum": 1}, "revision": {"type": "integer", "minimum": 0}}, "required": ["epoch", "revision"], "additionalProperties": false},
-        "items": {"type": "array", "items": {"type": "object"}}
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
       },
-      "required": ["status", "app_id", "version", "items"],
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "items"
+      ],
       "additionalProperties": false
     }
   },
@@ -872,6 +1001,1205 @@
         "id"
       ],
       "additionalProperties": false
+    }
+  },
+  {
+    "name": "reelvane.films.list",
+    "description": "List films. An empty query match returns an empty list.",
+    "read_only": true,
+    "scope": "reelvane.films.list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 40
+        }
+      },
+      "required": []
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "kind",
+        "total",
+        "offset",
+        "items"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "kind": {
+          "type": "string"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "offset": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.films.get",
+    "description": "Read one film.",
+    "read_only": true,
+    "scope": "reelvane.films.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        }
+      },
+      "required": [
+        "id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "item"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "item": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.theatres.list",
+    "description": "List theatres.",
+    "read_only": true,
+    "scope": "reelvane.theatres.list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 40
+        }
+      },
+      "required": []
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "kind",
+        "total",
+        "offset",
+        "items"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "kind": {
+          "type": "string"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "offset": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.showtimes.list",
+    "description": "List generated showtimes for one theatre and date.",
+    "read_only": true,
+    "scope": "reelvane.showtimes.list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "theatre_id",
+        "date"
+      ],
+      "properties": {
+        "theatre_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 40
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "theatre_id",
+        "date",
+        "total",
+        "offset",
+        "items"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "theatre_id": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "offset": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.seats.get",
+    "description": "Read the seat map, including wheelchair and companion seats.",
+    "read_only": true,
+    "scope": "reelvane.seats.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "showtime_id"
+      ],
+      "properties": {
+        "showtime_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "showtime_id",
+        "layout",
+        "rows"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "showtime_id": {
+          "type": "string"
+        },
+        "layout": {
+          "type": "string"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.orders.list",
+    "description": "List orders for this account, including orders placed in the browser.",
+    "read_only": true,
+    "scope": "reelvane.orders.list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 80
+        }
+      },
+      "required": []
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "items"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.orders.get",
+    "description": "Read one order.",
+    "read_only": true,
+    "scope": "reelvane.orders.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "item"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "item": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.membership.get",
+    "description": "Read the member allowance window. Guests have no separate account in this run.",
+    "read_only": true,
+    "scope": "reelvane.membership.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {},
+      "required": []
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "member",
+        "week",
+        "allowance_used",
+        "allowance_limit"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "member": {
+          "type": "boolean"
+        },
+        "week": {
+          "type": "string"
+        },
+        "allowance_used": {
+          "type": "integer"
+        },
+        "allowance_limit": {
+          "type": "integer"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.holds.create",
+    "description": "Hold explicit seats. A companion seat requires its wheelchair space.",
+    "read_only": false,
+    "scope": "reelvane.holds.create",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "showtime_id",
+        "seats",
+        "expected_version",
+        "request_id"
+      ],
+      "properties": {
+        "showtime_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "seats": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8
+          }
+        },
+        "tickets": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "seat",
+              "type"
+            ],
+            "properties": {
+              "seat": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8
+              },
+              "type": {
+                "enum": [
+                  "adult",
+                  "child",
+                  "senior",
+                  "member"
+                ]
+              }
+            }
+          }
+        },
+        "member": {
+          "type": "boolean"
+        },
+        "companion_person_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id",
+        "expires_at"
+      ],
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "id": {
+          "type": "string"
+        },
+        "expires_at": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.holds.release",
+    "description": "Release a hold and return its seats.",
+    "read_only": false,
+    "scope": "reelvane.holds.release",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hold_id",
+        "expected_version",
+        "request_id"
+      ],
+      "properties": {
+        "hold_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id"
+      ],
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.checkout.preview",
+    "description": "Price concessions and a member or matinee discount on an open hold.",
+    "read_only": false,
+    "scope": "reelvane.checkout.preview",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hold_id",
+        "expected_version",
+        "request_id"
+      ],
+      "properties": {
+        "hold_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "lines": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "qty"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40
+              },
+              "qty": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8
+              }
+            }
+          }
+        },
+        "member": {
+          "type": "boolean"
+        },
+        "discount": {
+          "enum": [
+            "member",
+            "matinee"
+          ]
+        },
+        "acknowledge": {
+          "type": "boolean"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id",
+        "total_cents"
+      ],
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "id": {
+          "type": "string"
+        },
+        "total_cents": {
+          "type": "integer"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.checkout.confirm",
+    "description": "Recheck the hold and charge the approving test card, or decline a card ending in 0002.",
+    "read_only": false,
+    "scope": "reelvane.checkout.confirm",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hold_id",
+        "guest_name",
+        "card",
+        "expected_version",
+        "request_id"
+      ],
+      "properties": {
+        "hold_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "guest_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "card": {
+          "type": "string",
+          "minLength": 12,
+          "maxLength": 24
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id",
+        "total_cents"
+      ],
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "id": {
+          "type": "string"
+        },
+        "total_cents": {
+          "type": "integer"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.orders.exchange",
+    "description": "Move an order onto another showtime.",
+    "read_only": false,
+    "scope": "reelvane.orders.exchange",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order_id",
+        "showtime_id",
+        "seats",
+        "expected_version",
+        "request_id"
+      ],
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "showtime_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "seats": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8
+          }
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id"
+      ],
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.orders.refund",
+    "description": "Approve a refund inside the window, or cancel an unpaid refund.",
+    "read_only": false,
+    "scope": "reelvane.orders.refund",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order_id",
+        "expected_version",
+        "request_id"
+      ],
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "cancel": {
+          "type": "boolean"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id"
+      ],
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "id": {
+          "type": "string"
+        }
+      }
     }
   }
 ]

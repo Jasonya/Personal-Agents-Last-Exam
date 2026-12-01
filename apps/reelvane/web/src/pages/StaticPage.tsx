@@ -1,5 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
-import { homePromos, stubBanners } from "../data/amcMedia.ts";
+import { stubBanners } from "../data/amcMedia.ts";
 import { brand, brandify } from "../brand.ts";
 import { getStaticPage } from "../data/pages.ts";
 import { useTitle } from "../lib/useTitle.ts";
@@ -17,9 +17,9 @@ export function StaticPage() {
       <p className="mt-4 text-sm text-white/65">
         This is a local placeholder page in the research build so the link resolves. No external service is contacted.
       </p>
-      {(pathname === "/gift-cards" || pathname === "/offers" || pathname === "/popcorn-pass") && (
+      {pathname === "/popcorn-pass" && (
         <ul className="mt-6 grid gap-3">
-          {(pathname === "/popcorn-pass" ? stubBanners : homePromos).map((src) => (
+          {stubBanners.map((src) => (
             <li key={src}>
               <img src={src} alt="" className="w-full object-cover" />
             </li>

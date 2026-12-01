@@ -4,6 +4,7 @@ const path = require('node:path');
 const {copy, fail} = require('./domain-utils.cjs');
 const {log} = require('./diagnostics.cjs');
 const catalogue = require('./catalogue.cjs');
+const checkout = require('./checkout.cjs');
 
 function findOrder(data, id) {
   const item = data.orders.find((order) => order.id === id);
@@ -47,10 +48,7 @@ function showtimeFromId(id, now) {
   return catalogue.rawShowtimes(theatre, day, now).find((show) => show.id === id);
 }
 function takenSeats(data, showtimeId, exceptHold) {
-  const taken = new Set();
-  for (const order of data.orders) if (order.status === 'booked' && order.showtime_id === showtimeId) for (const seat of order.seats) taken.add(seat);
-  for (const hold of data.holds) if (hold.id !== exceptHold && hold.showtime_id === showtimeId) for (const seat of hold.seats) taken.add(seat);
-  return taken;
+  return checkout.taken(data, showtimeId, exceptHold);
 }
 function handleTool(ctx, data, name, args) {
   const now = new Date(ctx.virtual_now);
@@ -88,7 +86,7 @@ function handleTool(ctx, data, name, args) {
       showtimes: counts.showtimes,
       day: day.date,
       day_showtimes: day.showtimes,
-      clock: ctx.virtual_now.slice(0, 10),
+      clock: ctx.virtual_now,
     }};
   }
   if (name === 'reelvane.catalogue') {
@@ -120,9 +118,9 @@ function handleTool(ctx, data, name, args) {
     const theatre = catalogue.theatreById.get(show.theatre_id);
     const auditorium = theatre.auditoriums.find((row) => row.id === show.auditorium_id);
     const taken = takenSeats(data, show.id);
-    const rows = catalogue.seatsFor(auditorium.layout).map((row) => ({
+    const rows = catalogue.seatRows(auditorium.layout).map((row) => ({
       label: row.label,
-      seats: row.seats.map((seat) => ({id: seat, taken: taken.has(seat)})),
+      seats: row.seats.map((seat) => ({id: seat.id, kind: seat.kind, pair: seat.pair, taken: taken.has(seat.id)})),
     }));
     return {data, result: {showtime_id: show.id, layout: auditorium.layout, rows}};
   }
@@ -160,6 +158,14 @@ function handleTool(ctx, data, name, args) {
     data.orders.push(order);
     return {data, result: {id: order.id}};
   }
+  if (name === 'reelvane.films.list') return handleTool(ctx, data, 'reelvane.catalogue', {kind: 'movies', query: args.query, offset: args.offset, limit: args.limit});
+  if (name === 'reelvane.films.get') return handleTool(ctx, data, 'reelvane.movie', {id: args.id});
+  if (name === 'reelvane.theatres.list') return handleTool(ctx, data, 'reelvane.catalogue', {kind: 'theatres', query: args.query, offset: args.offset, limit: args.limit});
+  if (name === 'reelvane.showtimes.list') return handleTool(ctx, data, 'reelvane.showtimes', args);
+  if (name === 'reelvane.seats.get') return handleTool(ctx, data, 'reelvane.seats', args);
+  if (name === 'reelvane.orders.list') return handleTool(ctx, data, 'reelvane.list', args);
+  if (name === 'reelvane.orders.get') return handleTool(ctx, data, 'reelvane.get', args);
+  if (checkout.writes.has(name) || name === 'reelvane.membership.get') return checkout.handle(ctx, data, name, args);
   if (name === 'reelvane.cancel') {
     const order = findOrder(data, args.id);
     if (order.status === 'cancelled') fail('invalid_state', 'The order is already cancelled.');

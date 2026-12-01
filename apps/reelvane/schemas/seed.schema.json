@@ -93,7 +93,13 @@
             "type": "string",
             "enum": [
               "booked",
-              "cancelled"
+              "cancelled",
+              "confirmed",
+              "ticket_ready",
+              "exchanged",
+              "refunded",
+              "partially_refunded",
+              "used"
             ]
           },
           "note": {
@@ -104,6 +110,128 @@
             "type": "string",
             "minLength": 1,
             "maxLength": 80
+          },
+          "tickets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "seat": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8
+                },
+                "type": {
+                  "enum": [
+                    "adult",
+                    "child",
+                    "senior",
+                    "member"
+                  ]
+                }
+              },
+              "required": [
+                "seat",
+                "type"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 12
+          },
+          "concessions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40
+                },
+                "qty": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 8
+                },
+                "price_cents": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "id",
+                "qty",
+                "price_cents"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 20
+          },
+          "ledger": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                },
+                "kind": {
+                  "enum": [
+                    "charge",
+                    "refund"
+                  ]
+                },
+                "cents": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "id",
+                "kind",
+                "cents"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 20
+          },
+          "refund_state": {
+            "enum": [
+              "requested",
+              "approved",
+              "paid"
+            ]
+          },
+          "refund_until": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "member": {
+            "type": "boolean"
+          },
+          "discount": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20
+          },
+          "holder": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "format": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "qr": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "companion_person_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
           }
         },
         "required": [
@@ -196,6 +324,81 @@
             "enum": [
               "held"
             ]
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "tickets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "seat": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8
+                },
+                "type": {
+                  "enum": [
+                    "adult",
+                    "child",
+                    "senior",
+                    "member"
+                  ]
+                }
+              },
+              "required": [
+                "seat",
+                "type"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 8
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40
+                },
+                "qty": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 8
+                },
+                "price_cents": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "id",
+                "qty",
+                "price_cents"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 20
+          },
+          "member": {
+            "type": "boolean"
+          },
+          "discount": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20
+          },
+          "acknowledgement": {
+            "type": "boolean"
+          },
+          "companion_person_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
           }
         },
         "required": [
@@ -212,6 +415,75 @@
         "additionalProperties": false
       },
       "maxItems": 1000
+    },
+    "notices": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "order_id",
+          "sent_at",
+          "title",
+          "body"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "kind": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "order_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "sent_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        }
+      }
+    },
+    "allowance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "week",
+        "used",
+        "limit"
+      ],
+      "properties": {
+        "week": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 20
+        },
+        "used": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
     }
   },
   "required": [

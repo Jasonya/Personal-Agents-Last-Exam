@@ -128,3 +128,15 @@ Host verify: `node runtime/cli.cjs verify --app apps/reelvane` gives **44/44 che
 | 5 Theatre-initiated showing change | Required | N/A | None | None | Mail notice not delivered | N/A | **Not run**: not implemented |
 | Dependencies (Mail/Calendar/Contacts/Files) | Proposed, not delivered in this revision | N/A | N/A | N/A | Not delivered (`dependencies: []`) | N/A | **N/A** for this revision; still owed per the proposal |
 | Media bundle size | Platform extension needed | N/A | N/A | `scripts/size-checks.cjs` fails (`asset_count_limit`, `bundle_size`) | N/A | N/A | **Failed (known)**: needs a maintainer decision |
+
+## 6. Revision after b6f2008
+
+Business tests: `node --test apps/reelvane/tests/business.test.cjs` — **16/16 pass**. Each §2 workflow has a success and a failure in that file (empty discovery, seat taken, expired hold, companion without a wheelchair, unknown concession, stacking, allowance, unofficial rating, declined card `…0002`, unavailable exchange, closed refund window, unknown showing, rejected admission, guest allowance reset, event before the clock).
+
+Verify: `node runtime/cli.cjs verify --app apps/reelvane --with examples/apps/mail` — **passed** (Mail 1.3.0 must be passed with `--with`, because the App registry root cannot point outside `apps/reelvane`). Host: `node apps/reelvane/scripts/serve.cjs --port 4317`.
+
+Mail: `node apps/reelvane/examples/deliver-mail.cjs` published a purchase notice and `mail.get` returned the same body (`Order order-demo is confirmed.`). A second publish of the same message was `duplicate: true`. Calendar, Contacts, and Files are not package dependencies. The hold stores `companion_person_id` when the agent passes one. The order stores `qr` for a later `files.put`. Those three tools were not called in this run.
+
+GUI, checked headless at 1280×900 against the serve script: the home hero shows “Join the Magical Journey with a Gift” (the 2026-11-30 reference frame). `#/movies?q=zzzz-no-such-title` shows the empty state. The showtime board reads `reelvane.summary` clock `2026-12-31T20:00:00-08:00`. Checkout Continue calls `reelvane.holds.create`, the food step calls `reelvane.checkout.preview`, and Place Order calls `reelvane.checkout.confirm`. The account page has Cancel and Request refund.
+
+Still open: the gift slide’s own desktop file is not in the reference pack, so slide 1 reuses the Hexed landscape image. The 11/30 page screenshots in this folder were taken at `8ba2c32` and were not reshot for this revision. YouTube frames stay blocked by the host CSP. Size checks still fail on the poster bundle.

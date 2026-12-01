@@ -26,6 +26,7 @@ export interface Cart {
   seats: string[];
   tickets: TicketCounts;
   food: CartFood[];
+  holdId?: string;
 }
 
 export interface OrderLine {
@@ -52,6 +53,7 @@ export interface Order {
   foodCents: number;
   taxCents: number;
   totalCents: number;
+  status?: string;
 }
 
 interface CookiePrefs {
@@ -122,6 +124,7 @@ interface AppContextValue {
   setCart: (cart: Cart | null) => void;
   updateCart: (recipe: (cart: Cart) => Cart) => void;
   addOrder: (order: Order) => void;
+  setOrders: (orders: Order[]) => void;
   clearCart: () => void;
 }
 
@@ -178,6 +181,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       updateCart: (recipe) =>
         setState((prev) => (prev.cart ? { ...prev, cart: recipe(prev.cart) } : prev)),
       addOrder: (order) => setState((prev) => ({ ...prev, orders: [order, ...prev.orders], cart: null })),
+      setOrders: (orders) => setState((prev) => ({ ...prev, orders })),
       clearCart: () => setState((prev) => ({ ...prev, cart: null })),
     };
   }, [state]);

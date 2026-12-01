@@ -140,12 +140,24 @@ const seatPlans = {
   intimate: [['A', 2, 6], ['B', 1, 7], ['C', 1, 7]],
   stadium: [['A', 8, 16], ['B', 6, 18], ['C', 4, 20], ['D', 2, 22], ['E', 1, 24]],
 };
-function seatsFor(layout) {
+function seatRows(layout) {
   const rows = seatPlans[layout] || seatPlans.medium;
-  return rows.map(([label, start, end]) => ({
-    label,
-    seats: Array.from({length: end - start + 1}, (_, index) => label + (start + index)),
-  }));
+  const pairRow = Math.min(2, rows.length - 1);
+  return rows.map(([label, start, end], rowIndex) => {
+    const ids = Array.from({length: end - start + 1}, (_, index) => label + (start + index));
+    const mid = Math.floor(ids.length / 2);
+    return {
+      label,
+      seats: ids.map((id, index) => {
+        if (rowIndex === pairRow && index === mid) return {id, kind: 'wheelchair', pair: ids[mid + 1] || ''};
+        if (rowIndex === pairRow && index === mid + 1) return {id, kind: 'companion', pair: ids[mid]};
+        return {id, kind: 'recliner', pair: ''};
+      }),
+    };
+  });
+}
+function seatsFor(layout) {
+  return seatRows(layout).map((row) => ({label: row.label, seats: row.seats.map((seat) => seat.id)}));
 }
 function page(items, offset, limit) {
   const start = Math.max(0, offset || 0);
@@ -154,6 +166,6 @@ function page(items, offset, limit) {
 }
 module.exports = {
   movies, theatres, food, WINDOW_DAYS,
-  posterCount, countShowtimes, rawShowtimes, seatsFor, page, movieCard, movieDetail,
+  posterCount, countShowtimes, rawShowtimes, seatsFor, seatRows, page, movieCard, movieDetail,
   movieById, theatreById, formatYmd, parseYmd, startOfDay, dateWindow,
 };

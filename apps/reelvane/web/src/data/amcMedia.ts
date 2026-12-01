@@ -18,22 +18,21 @@ export type HomeHeroSlide = {
 };
 
 /**
- * Homepage hero, retrieved 2026-12-01.
- * www.amctheatres.com returned Cloudflare's block page (not bypassed). Copy,
- * CTA targets, and Cloudinary public ids are from the 2026-11-29 Wayback
- * capture of that homepage (20261129021856). The same seven headlines appear
- * in a same-day public index of the live page. Visible "AMC" is replaced at
- * render time. CTA hrefs are in-app routes: there is no /sign-up/a-list or
- * /bonus-points page, and the genre quiz is an external site.
+ * Homepage hero. The 2026-11-30 18:01 PST reference frame
+ * (evidence/reference/amc-home.jpg) shows "Join the Magical Journey with a Gift"
+ * first. The live site was Cloudflare-blocked on 2026-12-01 and was not bypassed,
+ * and that frame does not include a separate image file, so slide 1 reuses the
+ * Hexed desktop image already in the package. The other slides are the
+ * 2026-11-29 Wayback capture (20261129021856). Visible "AMC" is replaced at
+ * render time. CTA hrefs are in-app routes.
  */
 export const homeHero: HomeHeroSlide[] = [
   {
-    image: "/amc/assets/home/hero/vnp0a1rhe4rvfekcef9u.jpg",
-    mobileImage: "/amc/assets/home/hero/uu1aooka4mtrift28fmt.jpg",
-    headline: "Meet Our Family of Offers",
-    subtext: "Order the Circle of Trust Snack Pack and The Focktail when you see FOCKER IN-LAW, now playing. See it by 12/6 to receive gifts from Shutterfly.",
-    cta: { label: "Get Tickets", href: "/movies/focker-in-law-79564/showtimes" },
-    secondaryCta: { label: "See All Offers", href: "/movies/focker-in-law-79564", tone: "white" },
+    image: "/amc/assets/home/hero/qcqhsua88tuqfbwt2ogz.jpg",
+    mobileImage: "/amc/assets/home/hero/ogockrnkwfrwji1wyaov.jpg",
+    headline: "Join the Magical Journey with a Gift",
+    subtext: "Get tickets to see DISNEY’S HEXED in RealD® 3D at AMC on 12/6 and return home with a collectible bag charm.",
+    cta: { label: "Get Tickets", href: "/movies/disney-s-hexed-72478/showtimes" },
   },
   {
     image: "/amc/assets/home/hero/qcqhsua88tuqfbwt2ogz.jpg",
@@ -181,7 +180,8 @@ export function foodImageFor(name: string, id: string): string {
     [/slider|burger|sandwich|nugget|chicken/, 4],
     [/nacho/, 5],
     [/pizza|quesadilla|mac/, 6],
-    [/drink|fountain|soda|lemonade|coffee|water|juice/, 7],
+    [/fountain/, 8],
+    [/drink|soda|lemonade|coffee|water|juice/, 8],
     [/candy|chocolate|gummy|mint|caramel|sour/, 8],
     [/hot dog|fries/, 9],
     [/beer|wine|ale|seltzer|lager/, 10],

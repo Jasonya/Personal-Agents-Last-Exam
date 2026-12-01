@@ -75,10 +75,19 @@ async function request(url: string, method = "GET", value?: unknown) {
   return out;
 }
 
+let version: { epoch: number; revision: number } = { epoch: 1, revision: 0 };
+
 export async function paleCall(name: string, args: Record<string, unknown>) {
   const result = await request("/api/call", "POST", { name, arguments: args });
-  if (!["ok", "committed"].includes(result.status)) throw new Error(result.message || result.status);
+  if (!["ok", "committed"].includes(result.status)) throw new Error(result.message || result.code || result.status);
+  const next = result.version as { epoch?: number; revision?: number } | undefined;
+  if (next && typeof next.epoch === "number" && typeof next.revision === "number") version = { epoch: next.epoch, revision: next.revision };
   return result as Record<string, unknown>;
+}
+
+export async function paleWrite(name: string, args: Record<string, unknown>) {
+  const requestId = `gui-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+  return paleCall(name, { ...args, expected_version: version, request_id: requestId });
 }
 
 const weights = ["400", "500", "600", "700", "800"];
@@ -142,7 +151,9 @@ export async function connectPale() {
   installInlineStyles();
   await Promise.all([loadFonts(), installIcon()]);
   try {
-    const listed = await paleCall("reelvane.list", {});
+    const summary = await paleCall("reelvane.summary", {});
+    if (typeof summary.clock === "string") (window as unknown as { __PALE_NOW__?: string }).__PALE_NOW__ = summary.clock;
+    const listed = await paleCall("reelvane.orders.list", {});
     const items = (listed.items as Array<Record<string, unknown>>) || [];
     (window as unknown as { __PALE_ORDERS__?: unknown[] }).__PALE_ORDERS__ = items.map((order) => ({
       id: order.id,
@@ -161,6 +172,7 @@ export async function connectPale() {
       foodCents: 0,
       taxCents: 0,
       totalCents: order.total_cents,
+      status: order.status,
     }));
   } catch {
     /* The catalogue still renders when the order read is unavailable. */

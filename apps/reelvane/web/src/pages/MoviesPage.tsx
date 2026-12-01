@@ -54,6 +54,7 @@ export function MoviesPage() {
   const list = listFromParam(params.get("list"));
   const offering = params.get("offering");
   const sort = sortFromParam(params.get("sort"));
+  const query = (params.get("q") ?? "").trim().toLowerCase();
   const parsedPage = Number(params.get("p") ?? "1");
   const requestedPage = Number.isFinite(parsedPage) && parsedPage > 0 ? Math.floor(parsedPage) : 1;
   const listLabel = lists.find((item) => item.id === list)?.label ?? "Featured Movies";
@@ -72,7 +73,8 @@ export function MoviesPage() {
       (movie) =>
         (tab === "event" ? isEventListing(movie) : movie.status === tab) &&
         movieMatchesList(movie, list) &&
-        movieMatchesOffering(movie, offering),
+        movieMatchesOffering(movie, offering) &&
+        (!query || `${movie.title} ${movie.slug}`.toLowerCase().includes(query)),
     ),
     sort,
     tab,
@@ -84,6 +86,16 @@ export function MoviesPage() {
   return (
     <div className="mx-auto max-w-[1200px] px-4 py-8">
       <h1 className="text-4xl font-bold">Movies at {brand.shortName}</h1>
+      <label className="mt-4 block text-sm" htmlFor="movie-search">
+        Search movies
+        <input
+          id="movie-search"
+          value={params.get("q") ?? ""}
+          placeholder="Search by title"
+          className="mt-1 w-full max-w-md border border-white/20 bg-black px-3 py-2"
+          onChange={(event) => update({ q: event.target.value.trim() ? event.target.value : null, p: null })}
+        />
+      </label>
       <div className="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-white">
         <h2 className="text-2xl font-bold">
           <Dropdown
@@ -144,7 +156,7 @@ export function MoviesPage() {
               .
             </>
           ) : (
-            "No movies match these filters."
+            query ? `No movies match “${params.get("q") ?? ""}”.` : "No movies match these filters."
           )}
         </p>
       ) : (

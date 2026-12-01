@@ -15,9 +15,7 @@ export function FoodPage() {
   useTitle(`Food & Drinks at ${brand.shortName}`);
   return (
     <div>
-      <section id="top" className="relative flex min-h-[360px] items-center">
-        <img src={foodImages[0]} alt="" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-black/50" />
+      <section id="top" className="relative flex min-h-[360px] items-center bg-[radial-gradient(circle_at_top_left,_#3a1020,_#12080c_55%,_#000)]">
         <div className="relative mx-auto max-w-[1100px] px-4 py-16">
           <h1 className="text-4xl font-bold md:text-5xl">Food & Drinks at {brand.shortName}</h1>
           <p className="mt-3 max-w-xl text-sm text-white/90">

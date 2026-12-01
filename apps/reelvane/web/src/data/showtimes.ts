@@ -1,5 +1,5 @@
 import { brand } from "../brand.ts";
-import { dateWindow, diffDays, formatYmd, parseYmd, startOfDay } from "../lib/utils.ts";
+import { appNow, dateWindow, diffDays, formatYmd, parseYmd, startOfDay } from "../lib/utils.ts";
 import { getMovie, movies } from "./movies.ts";
 import { TIME_SLOTS } from "./offerings.ts";
 import { getTheatre, theatres } from "./theatres.ts";
@@ -57,7 +57,7 @@ function explicitFor(theatreId: string, ymd: string): Showtime[] {
   return explicitShowtimes.filter((show) => show.theatreId === theatreId && show.id.includes(`~${ymd}~`));
 }
 
-export function rawShowtimes(theatre: Theatre, day: Date, now = new Date()): Showtime[] {
+export function rawShowtimes(theatre: Theatre, day: Date, now = appNow()): Showtime[] {
   const offset = diffDays(startOfDay(now), startOfDay(day));
   const generated = movies.flatMap((movie) => buildShows(theatre, movie, day, offset));
   const extras = explicitFor(theatre.id, compactYmd(day)).filter(
@@ -66,11 +66,11 @@ export function rawShowtimes(theatre: Theatre, day: Date, now = new Date()): Sho
   return [...generated, ...extras].sort((a, b) => a.startsAt.localeCompare(b.startsAt) || a.movieId.localeCompare(b.movieId));
 }
 
-export function isBookable(show: Showtime, now = new Date()): boolean {
+export function isBookable(show: Showtime, now = appNow()): boolean {
   return new Date(show.startsAt).getTime() - now.getTime() >= brand.leadMinutes * 60 * 1000;
 }
 
-export function getShowtimeById(id: string, now = new Date()): Showtime | undefined {
+export function getShowtimeById(id: string, now = appNow()): Showtime | undefined {
   const parts = id.split("~");
   if (parts.length !== 5) return undefined;
   const [theatreId, , , ymd] = parts;
@@ -95,7 +95,7 @@ function playsLaterThisWeek(theatre: Theatre, movie: Movie, now: Date): boolean 
   });
 }
 
-export function boardForTheatre(theatre: Theatre, day: Date, now = new Date()): BoardRow[] {
+export function boardForTheatre(theatre: Theatre, day: Date, now = appNow()): BoardRow[] {
   const offset = diffDays(startOfDay(now), startOfDay(day));
   const isToday = offset === 0;
   const rows: BoardRow[] = [];

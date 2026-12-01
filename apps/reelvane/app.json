@@ -20,9 +20,20 @@
     "binding": "fixtures/binding.json",
     "policies": "fixtures/policies.json"
   },
-  "dependencies": [],
+  "dependencies": [
+    {
+      "app_id": "mail",
+      "version": "1.3.0"
+    }
+  ],
   "event_types": [
-    "reelvane.upsert"
+    "reelvane.upsert",
+    "reelvane.hold.released",
+    "reelvane.showing.cancelled",
+    "reelvane.showing.moved",
+    "reelvane.refund.posted",
+    "reelvane.admission.checked",
+    "reelvane.allowance.reset"
   ],
   "capabilities": {
     "modes": [

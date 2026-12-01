@@ -5,12 +5,12 @@ import { CheckoutShell } from "../components/CheckoutShell.tsx";
 import { SeatLegend, SeatMap } from "../components/SeatMap.tsx";
 import { pillSolid } from "../components/Modal.tsx";
 import { FakeQr } from "../components/Art.tsx";
-import { useApp, type Order, type TicketCounts } from "../context/AppState.tsx";
+import { useApp, type TicketCounts } from "../context/AppState.tsx";
+import { paleCall, paleWrite } from "../pale.ts";
 import { foodImageFor } from "../data/amcMedia.ts";
 import { menuForTheatre } from "../data/food.ts";
 import { formatMeta } from "../data/offerings.ts";
 import { getMovie } from "../data/movies.ts";
-import { isSeatOccupied } from "../data/seats.ts";
 import { getShowtimeById, isBookable } from "../data/showtimes.ts";
 import { getTheatre } from "../data/theatres.ts";
 import type { Seat } from "../data/types.ts";
@@ -43,7 +43,16 @@ export function SeatPage() {
   const [expanded, setExpanded] = useState(false);
   const [hideLegend, setHideLegend] = useState(false);
   const [message, setMessage] = useState("No seats selected.");
+  const [takenIds, setTakenIds] = useState<ReadonlySet<string>>(new Set());
   useTitle("Select Seats");
+  useEffect(() => {
+    if (!showtime) return;
+    const id = showtime.id;
+    paleCall("reelvane.seats.get", { showtime_id: id }).then((result) => {
+      const rows = (result.rows as Array<{ seats: Array<{ id: string; taken?: boolean }> }>) || [];
+      setTakenIds(new Set(rows.flatMap((row) => row.seats.filter((seat) => seat.taken).map((seat) => seat.id))));
+    }).catch(() => undefined);
+  }, [showtime]);
 
   if (!showtime) return <Missing message="That showtime could not be found." />;
   if (!isBookable(showtime)) {
@@ -58,7 +67,7 @@ export function SeatPage() {
   const selected = cart.seats;
 
   function toggle(seat: Seat) {
-    if (!cart || cart.showtimeId !== showtime?.id || isSeatOccupied(showtime.id, seat)) return;
+    if (!cart || cart.showtimeId !== showtime?.id || takenIds.has(seat.id)) return;
     const has = cart.seats.includes(seat.id);
     if (!has && cart.seats.length >= ticketCount) {
       setMessage(`Choose ${ticketCount} seat${ticketCount === 1 ? "" : "s"} to match your tickets.`);
@@ -81,7 +90,17 @@ export function SeatPage() {
             type="button"
             className={selected.length !== ticketCount ? "inline-flex items-center justify-center rounded-full bg-neutral-600 px-5 py-2 text-sm font-bold text-white" : pillSolid}
             disabled={selected.length !== ticketCount}
-            onClick={() => navigate(`/showtimes/${showtime.id}/food`)}
+            onClick={() => {
+              const types = ticketTypes(cart.tickets, selected);
+              paleWrite("reelvane.holds.create", {
+                showtime_id: showtime.id,
+                seats: selected,
+                tickets: types,
+              }).then((result) => {
+                setCart({ ...cart, seats: selected, holdId: String(result.id) });
+                navigate(`/showtimes/${showtime.id}/food`);
+              }).catch((error: Error) => setMessage(error.message));
+            }}
           >
             Continue
           </button>
@@ -107,6 +126,7 @@ export function SeatPage() {
             selected={selected}
             expanded={expanded}
             onToggle={toggle}
+            takenIds={takenIds}
           />
         )}
         <aside className={`mx-4 mb-4 max-w-xs bg-[#14141c]/95 p-4 text-sm lg:fixed lg:bottom-24 lg:right-4 ${hideLegend ? "" : ""}`}>
@@ -133,6 +153,15 @@ export function SeatPage() {
 
 function ticketSum(tickets: TicketCounts): number {
   return tickets.adult + tickets.child + tickets.senior;
+}
+
+function ticketTypes(tickets: TicketCounts, seats: string[]) {
+  const types = [
+    ...Array(tickets.adult).fill("adult"),
+    ...Array(tickets.child).fill("child"),
+    ...Array(tickets.senior).fill("senior"),
+  ];
+  return seats.map((seat, index) => ({ seat, type: types[index] || "adult" }));
 }
 
 export function TicketsPage() {
@@ -237,7 +266,18 @@ export function FoodStepPage() {
       title="Food & Drink"
       showtime={showtime}
       footer={
-        <button type="button" className={pillSolid} onClick={() => navigate(`/showtimes/${showtime.id}/guest`)}>
+        <button type="button" className={pillSolid} onClick={() => {
+          if (!cart.holdId) {
+            navigate(`/showtimes/${showtime.id}/guest`);
+            return;
+          }
+          paleWrite("reelvane.checkout.preview", {
+            hold_id: cart.holdId,
+            lines: cart.food.map((line) => ({ id: line.itemId, qty: line.qty })),
+          }).then(() => navigate(`/showtimes/${showtime.id}/guest`)).catch((error: Error) => {
+            window.alert(error.message);
+          });
+        }}>
           Continue
         </button>
       }
@@ -322,9 +362,19 @@ export function GuestPage() {
       title="Stubs"
       showtime={showtime}
       footer={
-        <button type="button" className={pillSolid} onClick={() => navigate(`/showtimes/${showtime.id}/purchase`)}>
-          Continue as guest
-        </button>
+        <div className="flex gap-3">
+          <button type="button" className={pillSolid} onClick={() => navigate(`/showtimes/${showtime.id}/purchase`)}>
+            Continue as guest
+          </button>
+          <button type="button" className="rounded-full border border-white px-5 py-2 text-sm font-bold" onClick={() => {
+            if (!cart.holdId) return;
+            paleWrite("reelvane.checkout.preview", { hold_id: cart.holdId, member: true, discount: "member" })
+              .then(() => navigate(`/showtimes/${showtime.id}/purchase`))
+              .catch((error: Error) => window.alert(error.message));
+          }}>
+            Continue as member
+          </button>
+        </div>
       }
     >
       <div className="mx-auto grid max-w-5xl gap-8 px-4 py-8 md:grid-cols-[1.4fr_1fr]">
@@ -347,7 +397,7 @@ export function GuestPage() {
 
 export function PurchasePage() {
   const { showtime } = useShowtime();
-  const { cart, user, addOrder } = useApp();
+  const { cart, user, setOrders, clearCart } = useApp();
   const navigate = useNavigate();
   const [form, setForm] = useState<FormState>({
     firstName: user?.firstName ?? "",
@@ -403,33 +453,48 @@ export function PurchasePage() {
           event.preventDefault();
           const nextErrors = validate(form, new Date());
           setErrors(nextErrors);
-          if (Object.keys(nextErrors).length || !movie || !theatre) return;
+          if (Object.keys(nextErrors).length || !movie || !theatre || !cart.holdId) {
+            if (!cart.holdId) setErrors((current) => ({ ...current, card: current.card || "Choose seats again so the hold is saved." }));
+            return;
+          }
           setPlaced(true);
-          const order: Order = {
-            id: `CT-${String(100000 + (Date.now() % 900000))}`,
-            createdAt: new Date().toISOString(),
-            email: form.email.trim(),
-            showtimeId: showtime.id,
-            movieTitle: movie.title,
-            theatreName: `${brand.shortName} ${theatre.name}`,
-            startsAt: showtime.startsAt,
-            formatName: formatMeta[showtime.format].name,
-            seats: cart.seats,
-            tickets: cart.tickets,
-            food: quote.foodLines,
-            ticketCents: quote.ticketCents,
-            feeCents: quote.feeCents,
-            foodCents: quote.foodCents,
-            taxCents: quote.taxCents,
-            totalCents: quote.totalCents,
-          };
-          addOrder(order);
-          navigate(`/showtimes/${showtime.id}/confirmation/${order.id}`);
+          paleWrite("reelvane.checkout.confirm", {
+            hold_id: cart.holdId,
+            guest_name: `${form.firstName.trim()} ${form.lastName.trim()}`,
+            card: form.card,
+          }).then(async (result) => {
+            const listed = await paleCall("reelvane.orders.list", {});
+            const items = (listed.items as Array<Record<string, unknown>>) || [];
+            setOrders(items.map((order) => ({
+              id: String(order.id),
+              createdAt: String(order.placed_at),
+              email: form.email.trim(),
+              showtimeId: String(order.showtime_id),
+              movieTitle: movie.title,
+              theatreName: `${brand.shortName} ${theatre.name}`,
+              startsAt: showtime.startsAt,
+              formatName: formatMeta[showtime.format].name,
+              seats: order.seats as string[],
+              tickets: cart.tickets,
+              food: quote.foodLines,
+              ticketCents: quote.ticketCents,
+              feeCents: quote.feeCents,
+              foodCents: quote.foodCents,
+              taxCents: quote.taxCents,
+              totalCents: Number(order.total_cents),
+              status: String(order.status || ""),
+            })));
+            clearCart();
+            navigate(`/showtimes/${showtime.id}/confirmation/${String(result.id)}`);
+          }).catch((error: Error) => {
+            setPlaced(false);
+            setErrors({ card: error.message });
+          });
         }}
       >
         <div className="space-y-3">
           <p className="rounded bg-[#15181b] p-3 text-sm text-white/80">
-            Demo checkout. Any card number that passes the format check is accepted. No payment is processed.
+            Synthetic card. 4242 4242 4242 4242 is approved. A number ending in 0002 is declined. No card network is contacted.
           </p>
           <div className="grid gap-3 sm:grid-cols-2">
             {field("firstName", "First name", { autoComplete: "given-name" })}

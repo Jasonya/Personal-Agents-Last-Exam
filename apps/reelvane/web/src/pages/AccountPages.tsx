@@ -1,5 +1,6 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { paleCall, paleWrite } from "../pale.ts";
 import { brand } from "../brand.ts";
 import { useApp } from "../context/AppState.tsx";
 import { money } from "../lib/utils.ts";
@@ -94,7 +95,30 @@ export function JoinPage() {
 
 export function AccountPage() {
   useTitle("My Account");
-  const { user, orders, signOut } = useApp();
+  const { user, orders, signOut, setOrders } = useApp();
+  async function refresh() {
+    const listed = await paleCall("reelvane.orders.list", {});
+    const items = (listed.items as Array<Record<string, unknown>>) || [];
+    setOrders(items.map((order) => ({
+      id: String(order.id),
+      createdAt: String(order.placed_at || ""),
+      email: String(order.guest_name || ""),
+      showtimeId: String(order.showtime_id || ""),
+      movieTitle: String(order.movie_id || ""),
+      theatreName: String(order.theatre_id || ""),
+      startsAt: String(order.placed_at || ""),
+      formatName: String(order.format || ""),
+      seats: (order.seats as string[]) || [],
+      tickets: { adult: Array.isArray(order.seats) ? order.seats.length : 1, child: 0, senior: 0 },
+      food: [],
+      ticketCents: Number(order.total_cents || 0),
+      feeCents: 0,
+      foodCents: 0,
+      taxCents: 0,
+      totalCents: Number(order.total_cents || 0),
+      status: String(order.status || ""),
+    })));
+  }
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="text-4xl font-bold">My Account</h1>
@@ -120,7 +144,11 @@ export function AccountPage() {
                 {order.id}
               </Link>
               <p className="text-sm">{order.movieTitle} · {order.theatreName}</p>
-              <p className="text-sm text-white/70">Seats {order.seats.join(", ")} · {money(order.totalCents)}</p>
+              <p className="text-sm text-white/70">Seats {order.seats.join(", ")} · {money(order.totalCents)}{order.status ? ` · ${order.status}` : ""}</p>
+              <div className="mt-2 flex gap-3 text-sm">
+                <button type="button" className="text-[var(--c-link)]" onClick={() => paleWrite("reelvane.cancel", { id: order.id }).then(refresh).catch((error: Error) => window.alert(error.message))}>Cancel</button>
+                <button type="button" className="text-[var(--c-link)]" onClick={() => paleWrite("reelvane.orders.refund", { order_id: order.id }).then(refresh).catch((error: Error) => window.alert(error.message))}>Request refund</button>
+              </div>
             </li>
           ))}
         </ul>

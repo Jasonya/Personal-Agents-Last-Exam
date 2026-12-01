@@ -7,7 +7,7 @@ import type { BoardRow } from "../data/showtimes.ts";
 import { formatMeta } from "../data/offerings.ts";
 import { getTheatre } from "../data/theatres.ts";
 import type { Movie, Showtime } from "../data/types.ts";
-import { formatRuntime, formatTimeLower, money, ticketCents } from "../lib/utils.ts";
+import { formatRuntime, formatTimeLower } from "../lib/utils.ts";
 import { InfoIcon } from "./Icons.tsx";
 import { MovieArt } from "./Poster.tsx";
 import { RatingBadge, RatingInfo } from "./MovieCard.tsx";
@@ -109,8 +109,6 @@ export function MovieShowtimeBlock({
                         >
                           {label}
                         </Link>
-                        <span className="mt-1 block text-[10px] text-white/80">{money(ticketCents("adult", show.format, show.discount))}</span>
-                        <span className="block text-[9px] uppercase tracking-wide text-white/40">Generated</span>
                         {show.discount && (
                           <span className="mt-1 block text-[9px] tracking-wide text-white/60">Matinee</span>
                         )}
