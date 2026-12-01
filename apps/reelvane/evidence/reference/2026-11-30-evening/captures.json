@@ -1,0 +1,410 @@
+{
+ "captured_on": "2026-11-30 (America/Los_Angeles)",
+ "method": "Headful Google Chrome, fresh profile (--user-data-dir in /tmp), driven over CDP by evidence/scripts/amc-reference-capture.mjs at 469d99d with the viewport set to 1920x1080. Navigation and screenshots only: no sign-in, no forms, no cart, no purchase. No UA spoofing or stealth; nothing tried to get past Cloudflare, Queue-it, or bot checks. No page showed a challenge. About 22 s between pages.",
+ "image_processing": "JPEGs downscaled to 1600 px wide at quality 80 for the repo; MHTML files are the unmodified Page.captureSnapshot output. None is over 15 MB (largest: amc-stubs.mhtml).",
+ "pages": [
+  {
+   "name": "amc-home",
+   "url": "https://www.amctheatres.com/",
+   "final_url": "https://www.amctheatres.com/",
+   "title": "AMC Theatres - movie times, movie trailers, buy tickets and gift cards.",
+   "captured_at": "2026-12-01T03:33:37.354Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-home.jpg",
+   "mhtml": "amc-home.mhtml",
+   "mhtml_bytes": 2082770
+  },
+  {
+   "name": "amc-movies",
+   "url": "https://www.amctheatres.com/movies",
+   "final_url": "https://www.amctheatres.com/movies",
+   "title": "Movies at AMC | View Showtimes & Get Tickets to New Movies in Theaters",
+   "captured_at": "2026-12-01T03:33:59.408Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-movies.jpg",
+   "mhtml": "amc-movies.mhtml",
+   "mhtml_bytes": 1154132
+  },
+  {
+   "name": "amc-movie-detail",
+   "url": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+   "final_url": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+   "title": "Disney's Hexed (2026) | Showtimes, Tickets, Trailer, Offers",
+   "captured_at": "2026-12-01T03:34:21.435Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-movie-detail.jpg",
+   "mhtml": "amc-movie-detail.mhtml",
+   "mhtml_bytes": 955684
+  },
+  {
+   "name": "amc-theatres",
+   "url": "https://www.amctheatres.com/movie-theatres",
+   "final_url": "https://www.amctheatres.com/movie-theatres",
+   "title": "Find a Theatre",
+   "captured_at": "2026-12-01T03:34:43.533Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-theatres.jpg",
+   "mhtml": "amc-theatres.mhtml",
+   "mhtml_bytes": 360009
+  },
+  {
+   "name": "amc-theatre-landing",
+   "url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21",
+   "final_url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21",
+   "title": "AMC River East 21 in Chicago, IL | Showtimes & Movie Tickets",
+   "captured_at": "2026-12-01T03:35:05.658Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-theatre-landing.jpg",
+   "mhtml": "amc-theatre-landing.mhtml",
+   "mhtml_bytes": 2119254
+  },
+  {
+   "name": "amc-showtimes-board",
+   "url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21/showtimes",
+   "final_url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21/showtimes",
+   "title": "AMC River East 21 Showtimes",
+   "captured_at": "2026-12-01T03:35:27.930Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-showtimes-board.jpg",
+   "mhtml": "amc-showtimes-board.mhtml",
+   "mhtml_bytes": 648299
+  },
+  {
+   "name": "amc-showtimes-index",
+   "url": "https://www.amctheatres.com/showtimes",
+   "final_url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21/showtimes",
+   "title": "AMC River East 21 Showtimes",
+   "captured_at": "2026-12-01T03:35:50.020Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-showtimes-index.jpg",
+   "mhtml": "amc-showtimes-index.mhtml",
+   "mhtml_bytes": 648999,
+   "note": "Requested /showtimes; AMC redirected to the River East 21 board because the session had already selected that theatre. The generic theatre-picker version of /showtimes is real-showtimes-index-*.jpg from the first pass."
+  },
+  {
+   "name": "amc-seats",
+   "url": "https://www.amctheatres.com/showtimes/149112585/seats",
+   "final_url": "https://www.amctheatres.com/showtimes/149112585/seats",
+   "title": "Select Seats",
+   "captured_at": "2026-12-01T03:36:12.011Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-seats.jpg",
+   "mhtml": "amc-seats.mhtml",
+   "mhtml_bytes": 546444,
+   "note": "Seat map for the 10:10 PM Disney's Hexed showing, reached without signing in. No seat was selected and Continue was not pressed."
+  },
+  {
+   "name": "amc-food",
+   "url": "https://www.amctheatres.com/food-and-drink",
+   "final_url": "https://www.amctheatres.com/food-and-drink",
+   "title": "Food & Drinks at AMC | Explore Menus and View Special Offers",
+   "captured_at": "2026-12-01T03:36:34.065Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-food.jpg",
+   "mhtml": "amc-food.mhtml",
+   "mhtml_bytes": 1062291
+  },
+  {
+   "name": "amc-stubs",
+   "url": "https://www.amctheatres.com/amcstubs",
+   "final_url": "https://www.amctheatres.com/amcstubs",
+   "title": "AMC Stubs Membership | Login or Sign Up to Get Rewards",
+   "captured_at": "2026-12-01T03:36:56.193Z",
+   "challenged": false,
+   "viewport": {
+    "width": 1920,
+    "height": 1080
+   },
+   "screenshot": "amc-stubs.jpg",
+   "mhtml": "amc-stubs.mhtml",
+   "mhtml_bytes": 5150235
+  }
+ ],
+ "first_pass": {
+  "note": "Earlier pass the same evening (about 7:06-7:16 PM PT), screenshots only, top and scrolled-down viewports. Filenames kept from the comparison run.",
+  "files": {
+   "real-food-down.jpg": {
+    "url": "https://www.amctheatres.com/food-and-drink",
+    "requested": "https://www.amctheatres.com/food-and-drink",
+    "title": "Food & Drinks at AMC | Explore Menus and View Special Offers",
+    "captured_at": "2026-12-01T03:08:37.173Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-food-top.jpg": {
+    "url": "https://www.amctheatres.com/food-and-drink",
+    "requested": "https://www.amctheatres.com/food-and-drink",
+    "title": "Food & Drinks at AMC | Explore Menus and View Special Offers",
+    "captured_at": "2026-12-01T03:08:37.173Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-home-down.jpg": {
+    "url": "https://www.amctheatres.com/",
+    "requested": "https://www.amctheatres.com/",
+    "title": "AMC Theatres - movie times, movie trailers, buy tickets and gift cards.",
+    "captured_at": "2026-12-01T03:06:17.697Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-home-top.jpg": {
+    "url": "https://www.amctheatres.com/",
+    "requested": "https://www.amctheatres.com/",
+    "title": "AMC Theatres - movie times, movie trailers, buy tickets and gift cards.",
+    "captured_at": "2026-12-01T03:06:17.697Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-movie-down.jpg": {
+    "url": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+    "requested": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+    "title": "Disney's Hexed (2026) | Showtimes, Tickets, Trailer, Offers",
+    "captured_at": "2026-12-01T03:07:13.264Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-movie-top.jpg": {
+    "url": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+    "requested": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+    "title": "Disney's Hexed (2026) | Showtimes, Tickets, Trailer, Offers",
+    "captured_at": "2026-12-01T03:07:13.264Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-movies-down.jpg": {
+    "url": "https://www.amctheatres.com/movies",
+    "requested": "https://www.amctheatres.com/movies",
+    "title": "Movies at AMC | View Showtimes & Get Tickets to New Movies in Theaters",
+    "captured_at": "2026-12-01T03:06:45.499Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-movies-top.jpg": {
+    "url": "https://www.amctheatres.com/movies",
+    "requested": "https://www.amctheatres.com/movies",
+    "title": "Movies at AMC | View Showtimes & Get Tickets to New Movies in Theaters",
+    "captured_at": "2026-12-01T03:06:45.499Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-seats-down.jpg": {
+    "url": "https://www.amctheatres.com/showtimes/149112585/seats",
+    "requested": null,
+    "title": "Select Seats",
+    "captured_at": "2026-12-01T03:15:21.447Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-seats-top.jpg": {
+    "url": "https://www.amctheatres.com/showtimes/149112585/seats",
+    "requested": null,
+    "title": "Select Seats",
+    "captured_at": "2026-12-01T03:15:21.447Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-showtimes-board-down.jpg": {
+    "url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21/showtimes",
+    "requested": null,
+    "title": "AMC River East 21 Showtimes",
+    "captured_at": "2026-12-01T03:16:36Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in",
+    "captured_at_source": "file modification time of the original capture"
+   },
+   "real-showtimes-board-top.jpg": {
+    "url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21/showtimes",
+    "requested": null,
+    "title": "AMC River East 21 Showtimes",
+    "captured_at": "2026-12-01T03:16:35Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in",
+    "captured_at_source": "file modification time of the original capture"
+   },
+   "real-showtimes-down.jpg": {
+    "url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21",
+    "requested": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21",
+    "title": "AMC River East 21 in Chicago, IL | Showtimes & Movie Tickets",
+    "captured_at": "2026-12-01T03:08:09.161Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-showtimes-index-down.jpg": {
+    "url": "https://www.amctheatres.com/showtimes",
+    "requested": null,
+    "title": null,
+    "captured_at": "2026-12-01T03:15:02Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in",
+    "captured_at_source": "file modification time of the original capture",
+    "note": "An early seats attempt landed on the generic /showtimes theatre picker (\"please select a nearby theatre\"); kept as the showtimes index."
+   },
+   "real-showtimes-index-top.jpg": {
+    "url": "https://www.amctheatres.com/showtimes",
+    "requested": null,
+    "title": null,
+    "captured_at": "2026-12-01T03:15:02Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in",
+    "captured_at_source": "file modification time of the original capture",
+    "note": "An early seats attempt landed on the generic /showtimes theatre picker (\"please select a nearby theatre\"); kept as the showtimes index."
+   },
+   "real-showtimes-top.jpg": {
+    "url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21",
+    "requested": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21",
+    "title": "AMC River East 21 in Chicago, IL | Showtimes & Movie Tickets",
+    "captured_at": "2026-12-01T03:08:09.161Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-stubs-down.jpg": {
+    "url": "https://www.amctheatres.com/amcstubs",
+    "requested": "https://www.amctheatres.com/amcstubs",
+    "title": "AMC Stubs Membership | Login or Sign Up to Get Rewards",
+    "captured_at": "2026-12-01T03:09:04.837Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-stubs-top.jpg": {
+    "url": "https://www.amctheatres.com/amcstubs",
+    "requested": "https://www.amctheatres.com/amcstubs",
+    "title": "AMC Stubs Membership | Login or Sign Up to Get Rewards",
+    "captured_at": "2026-12-01T03:09:04.837Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-theatres-down.jpg": {
+    "url": "https://www.amctheatres.com/movie-theatres",
+    "requested": "https://www.amctheatres.com/movie-theatres",
+    "title": "Find a Theatre",
+    "captured_at": "2026-12-01T03:07:40.889Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "down",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   },
+   "real-theatres-top.jpg": {
+    "url": "https://www.amctheatres.com/movie-theatres",
+    "requested": "https://www.amctheatres.com/movie-theatres",
+    "title": "Find a Theatre",
+    "captured_at": "2026-12-01T03:07:40.889Z",
+    "viewport": {
+     "w": 1920,
+     "h": 1080
+    },
+    "position": "top",
+    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+   }
+  }
+ }
+}

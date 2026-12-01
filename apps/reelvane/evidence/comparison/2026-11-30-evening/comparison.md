@@ -1,0 +1,47 @@
+# Reelvane vs amctheatres.com: page comparison, 2026-11-30 evening
+
+**Captures.** AMC pages were taken 2026-11-30 between about 6:59 and 7:17 PM PT. They are the `real-*.jpg` files in [../../reference/2026-11-30-evening/](../../reference/2026-11-30-evening/). Each was opened in a headful Chrome 158 with a fresh profile and no sign-in. There was no UA spoofing and no stealth tooling, and no Cloudflare or Queue-it challenge appeared.
+
+**Reelvane side.** The Reelvane captures came from the PALE Web Host on port 4320, running the `5c3762f` build that was live during capture (7:01–7:14 PM PT). The viewport was 1920×1080.
+
+**Pair files.** Each `pair-rv-<page>-{top,down}.jpg` shows AMC on the left and Reelvane on the right. Pairs were downscaled to 1600 px wide.
+
+## Pixel diff (top viewport)
+
+The diff is the full-viewport pixel mismatch at threshold 25. It is inflated by:
+
+- carousel timing
+- cookie banners
+- live versus generated data
+- the brand substitution AMC → REELVANE, which is **intentional**. The proposal keeps AMC names and logos out of the chrome.
+
+Read it as a coarse signal, not a fidelity score.
+
+| Page | AMC URL | Reelvane route | Diff % |
+| --- | --- | --- | --- |
+| Home | `/` | `#/` | 71.67 |
+| Movies | `/movies` | `#/movies` | 31.34 |
+| Movie (Disney's Hexed) | `/movies/disney-s-hexed-72478` | `#/movies/disney-s-hexed-72478` | 69.53 |
+| Theatres | `/movie-theatres` | `#/movie-theatres` | 18.74 |
+| Theatre (landing vs board; unfair pairing) | `/movie-theatres/chicago/amc-river-east-21` | `#/movie-theatres/chicago/river-east-21/showtimes` | 83.21 |
+| Showtimes board (fairer pairing; Reelvane shows tomorrow) | `/movie-theatres/chicago/amc-river-east-21/showtimes` | same route, Try Tomorrow | 22.96 |
+| Food & drink | `/food-and-drink` | `#/food-and-drink` | 63.34 |
+| Stubs | `/amcstubs` | `#/amcstubs` | 75.70 |
+| Seat map | `/showtimes/149112585/seats` | tomorrow 1:45 PM Dolby seat step | 35.61 |
+
+## Differences, ranked by how noticeable they are
+
+**Intentional brand substitution.** Every Reelvane page says REELVANE where AMC says AMC Theatres: the logo, titles ("Movies at REELVANE"), the gift-card banner and the cookie copy. This accounts for a large share of the changed pixels and is by design.
+
+1. **Seat map.** The rooms don't match. AMC's River East 21 house is a small recliner room: 3D seat icons, about 5 rows, wheelchair spaces in row C, and a SCREEN glow. Reelvane draws a large generated grid with rows A–K and left/center/right sections.
+2. **Checkout step order.** AMC goes Seats → Tickets → Food & Drink → Purchase → Confirmation. Reelvane goes Tickets → Seats → Food & Drink → Stubs → Payment → Confirmation.
+3. **Showtime date.** The AMC board had a 10:10 PM showing tonight. Reelvane had no times left today. Its "tomorrow" is 2027-01-01, because the App clock is fixed at 2026-12-31 20:00 PT; this is a fixture choice, not live data. The Reelvane tomorrow board also omits the prices under the time pills.
+4. **Home.** The hero is a different carousel slide (AMC: "Calm the Holiday Chaos with Snacks"; Reelvane: "Magical Offers Await"). The poster rail order differs, and the cookie banner text differs.
+5. **Movie detail.** Reelvane overlays a white "Disney's Hexed" title on the official HEXED wordmark, so the title appears twice. The runtime reads 1 HR 50 MIN on AMC's hero bar and 1 HR 49 MIN on Reelvane; the AMC board itself says 1 HR 49 MIN. AMC leads with an ICEE promo below the bar, while Reelvane goes to Synopsis and Cast and still shows the text "Full details on AMC".
+6. **Stubs.** AMC shows the official purple "PERKS & POSSIBILITIES FOR EVERYONE" lockup. Reelvane uses a busy carousel with thinner overlaid type. The tab set is the same, but the default tab content differs.
+7. **Food & drink.** The hero photography and the Explore Menus layout differ. Reelvane's Dine-In card still shows a real AMC exterior sign, which is a branding residue.
+8. **Theatre landing.** AMC has a marketing landing page at `/amc-river-east-21`. Reelvane has no equivalent and goes straight to the showtimes overlay. This is a missing page.
+9. **Movies.** The poster grid and the first five titles match closely. Reelvane adds "Sort Featured", "Showing 1–20 of 71", Trailer links and "unconfirmed" rating marks.
+10. **Theatres.** The page type and the Markets/States index match. Reelvane's search field is smaller, and its market order leads with LA, NY and Chicago plus "Show all 158 markets" instead of AMC's alphabetical list.
+
+Source: `NOTES.md` of the 2026-11-30 comparison run (AMC section, Reelvane rows only).

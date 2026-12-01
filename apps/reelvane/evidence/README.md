@@ -2,6 +2,36 @@
 
 Evidence index for `docs/submission-evidence.md` §1 and the delivery evidence index. Screenshots here are review evidence only. They are not runtime assets: `reelvane.media` / `reelvane.poster` resolve paths only under `apps/reelvane/media`, and nothing in `evidence/` is listed in `app.json`, the asset catalog or the web bundle.
 
+
+## Read this first: what is current (2026-11-30 evening)
+
+The sections below "Capture context" were written for the `8ba2c32` capture. Several of their statements no longer describe the App. These are stale:
+
+- the "GUI checkout is browser-local" wording
+- the checkout sequence `wf2-*` to `wf5-*`
+- the "Not implemented" rows
+
+Checkout, exchange, refund and admission now go through the App tools. Use the folders in this section for the current state.
+
+| Folder | What it is |
+| --- | --- |
+| [reference/2026-11-30-evening/](reference/2026-11-30-evening/) | AMC reference recapture, about 7:33–7:37 PM PT. Ten pages are saved as `amc-<page>.jpg` with an `amc-<page>.mhtml` beside each. The MHTML is the unmodified `Page.captureSnapshot` output from `scripts/amc-reference-capture.mjs` at `469d99d`. The pages are home, movies, Disney's Hexed detail, theatres, the River East 21 landing page, its showtimes board, `/showtimes` (redirected to the board), the public seat map, food & drink, and Stubs. The folder also holds the first-pass screenshots from the same evening (`real-*-top/down.jpg`, about 7:06–7:16 PM PT). [captures.json](reference/2026-11-30-evening/captures.json) lists URL, final URL, title, `captured_at`, `challenged` and viewport for every file. The browser was headful Chrome with a fresh profile and no sign-in, with no UA spoofing or stealth. No page was challenged. The largest MHTML is `amc-stubs.mhtml` at 5.2 MB, and none is over 15 MB. JPEGs are 1600 px wide. |
+| [comparison/2026-11-30-evening/](comparison/2026-11-30-evening/) | Side-by-side `pair-rv-*.jpg` (AMC left, Reelvane right) and [comparison.md](comparison/2026-11-30-evening/comparison.md) with the pixel-diff table and the ranked differences. REELVANE branding is intentional. |
+| [implementation/2026-11-30-48e-verify/](implementation/2026-11-30-48e-verify/) | GUI verification of `48e6ab5` (the App code is unchanged at `469d99d`) at 1920×1080 on a local Web Host. It covers: seat map equal to `reelvane.seats.get`, concession, guest checkout, declined card 0002, purchase with 4242, reload then write, account exchange (including `showtime_unavailable` and the multi-seat failure), refund and refused cancel, cancelled and used orders without actions, admission with the wrong and right holder, and empty search. `sheet.jpg` is the contact sheet. |
+
+**Known issues in the `48e6ab5` verification**
+
+1. The GUI exchange sends one seat, so any multi-seat order fails with "Exchange the same number of seats." (`14-exchange-done.jpg`). A single-seat order exchanges (`27-exchange-single-seat-order.jpg`).
+2. The exchange dropdown labels times in UTC and lists showings that already started. `reelvane.orders.exchange` accepted a move to a showing 8.5 h before the App clock.
+3. The account page reloads orders only on window focus or after a GUI write. An order created through the tools does not appear until then.
+4. The account panel shows a "Try an unknown showtime" test button.
+5. The Mail notice `received_at` is 2026-11-15T09:00-08:00, not the App clock.
+6. `tests/business.test.cjs` "showtime ids do not depend on host time zone" spawns with `cwd: '/workspace'`. It fails on any checkout outside `/workspace`, which leaves 17/18 tests passing and makes `verify --with examples/apps/mail` fail at the business stage. The showtime ids themselves matched in `TZ=UTC` and `TZ=America/Los_Angeles`.
+
+`examples/checkout-mail.cjs` and `examples/deliver-dependents.cjs` both passed.
+
+**`pale-env:gui-layout-compare`.** The capture script carries this label. No file in `docs/`, `runtime/`, `tools/` or the rest of the repository defines it, so there is no required implementation-side MHTML layout to follow.
+
 ## Capture context
 
 | Item | Value |
