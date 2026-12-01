@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { stubBanners, stubLogos, stubPerkIcons } from "../data/amcMedia.ts";
+import { stubBanners, stubPerkIcons } from "../data/amcMedia.ts";
 import { brand } from "../brand.ts";
 import { useTitle } from "../lib/useTitle.ts";
 import { pillSolid } from "../components/Modal.tsx";
@@ -92,33 +92,17 @@ const rows: { label: string; note?: string; cells: [Cell, Cell, Cell, Cell] }[] 
 
 export function StubsPage() {
   useTitle(`${brand.shortName} ${brand.rewardsName}`);
-  const [tab, setTab] = useState<TierId>("compare");
-  const [paused, setPaused] = useState(false);
+  const [tab, setTab] = useState<TierId>("insider");
   const active = tiers.find((tier) => tier.id === tab) ?? tiers[0];
 
   return (
     <div>
-      <section className="relative overflow-hidden px-4 py-20 text-center">
-        <img src={stubBanners[0]} alt="" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-black/55" />
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#4a148c] via-[#6a1b9a] to-[#120818] px-4 py-20 text-center">
         <div className="relative">
-        <button
-          type="button"
-          className="absolute right-4 top-4 rounded-full border border-white/40 px-3 py-1 text-xs"
-          aria-pressed={paused}
-          aria-label={paused ? "Play background" : "Pause background"}
-          onClick={() => setPaused((value) => !value)}
-        >
-          {paused ? "Play" : "Pause"}
-        </button>
-        <p className="text-sm font-bold tracking-[0.3em] text-[var(--c-red)]">{brand.shortName} {brand.rewardsName}</p>
-        <h1 className="mx-auto mt-4 max-w-4xl text-4xl font-extrabold uppercase leading-tight text-transparent md:text-6xl" style={{ WebkitTextStroke: "1px #f3e8ff" }}>
-          Perks & Possibilities for Everyone
-        </h1>
-        <p className="mx-auto mt-4 max-w-xl text-sm text-white/85">
-          Movies are better with rewards. Find the {brand.shortName} {brand.rewardsName} tier with perks that work for you.
-        </p>
-        <p className="mt-8 text-xs font-bold tracking-[0.2em]">SELECT A TAB TO LEARN MORE</p>
+          <p className="text-sm font-bold tracking-[0.35em] text-white/80">{brand.shortName} {brand.rewardsName.toUpperCase()}</p>
+          <h1 className="mt-3 text-4xl font-black uppercase md:text-6xl">Perks & Possibilities</h1>
+          <p className="mt-3 text-lg text-white/85">For everyone who comes to the movies.</p>
+          <p className="mt-8 text-xs font-bold tracking-[0.2em]">SELECT A TAB TO LEARN MORE</p>
         </div>
       </section>
       <div className="flex gap-1 overflow-x-auto bg-black px-2 pt-2" role="tablist" aria-label="Rewards tiers">
@@ -137,13 +121,6 @@ export function StubsPage() {
         ))}
       </div>
       <section className="bg-black px-4 py-10 text-center" aria-label={`${active.heading} details`}>
-        {active.id !== "compare" && (
-          <img
-            src={active.id === "insider" ? stubLogos.insider : active.id === "go" ? stubLogos.go : active.id === "premiere" ? stubLogos.premiere : stubLogos.alist}
-            alt=""
-            className="mx-auto mb-4 h-28 w-auto object-contain"
-          />
-        )}
         <h2 className="text-3xl font-bold">{active.heading}</h2>
         <ul className="mx-auto mt-4 max-w-md space-y-2 text-sm text-white/80">
           {active.perks.map((perk) => (

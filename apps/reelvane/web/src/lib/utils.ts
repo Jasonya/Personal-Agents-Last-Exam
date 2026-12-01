@@ -34,10 +34,8 @@ const MONTHS = [
   "December",
 ];
 
-const MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-const WEEKDAYS_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
 const ZONE = "America/Los_Angeles";
 
@@ -127,7 +125,10 @@ export function dayMenuLabel(date: Date, now = appNow()): string {
   const delta = diffDays(startOfDay(now), startOfDay(date));
   if (delta === 0) return "Today";
   if (delta === 1) return "Tomorrow";
-  return `${WEEKDAYS_SHORT[date.getDay()]}, ${MONTHS_SHORT[date.getMonth()]} ${date.getDate()}`;
+  const weekday = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", weekday: "short" }).format(date);
+  const month = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", month: "short" }).format(date);
+  const day = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", day: "numeric" }).format(date);
+  return `${weekday}, ${month} ${day}`;
 }
 
 export function formatRelease(iso: string): string {
@@ -155,12 +156,16 @@ export function compactRating(rating: string): string {
 }
 
 export function formatTimeLower(date: Date): string {
-  let hours = date.getHours();
-  const minutes = String(date.getMinutes()).padStart(2, "0");
-  const suffix = hours >= 12 ? "pm" : "am";
-  hours %= 12;
-  if (hours === 0) hours = 12;
-  return `${hours}:${minutes}${suffix}`;
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles",
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true,
+  }).formatToParts(date);
+  const hour = parts.find((part) => part.type === "hour")?.value ?? "12";
+  const minute = parts.find((part) => part.type === "minute")?.value ?? "00";
+  const suffix = (parts.find((part) => part.type === "dayPeriod")?.value ?? "AM").toLowerCase();
+  return `${hour}:${minute}${suffix}`;
 }
 
 export function formatTimeUpper(date: Date): string {

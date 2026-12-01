@@ -120,7 +120,7 @@ interface AppContextValue {
   signIn: (email: string, password: string) => { ok: true } | { ok: false; error: string };
   signUp: (account: Account) => { ok: true } | { ok: false; error: string };
   signOut: () => void;
-  setCart: (cart: Cart | null) => void;
+  setCart: (cart: Cart | null | ((cart: Cart | null) => Cart | null)) => void;
   updateCart: (recipe: (cart: Cart) => Cart) => void;
   addOrder: (order: Order) => void;
   setOrders: (orders: Order[]) => void;
@@ -176,7 +176,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         return { ok: true };
       },
       signOut: () => setState((prev) => ({ ...prev, user: null })),
-      setCart: (cart) => setState((prev) => ({ ...prev, cart })),
+      setCart: (cart) => setState((prev) => ({ ...prev, cart: typeof cart === "function" ? cart(prev.cart) : cart })),
       updateCart: (recipe) =>
         setState((prev) => (prev.cart ? { ...prev, cart: recipe(prev.cart) } : prev)),
       addOrder: (order) => setState((prev) => ({ ...prev, orders: [order, ...prev.orders], cart: null })),

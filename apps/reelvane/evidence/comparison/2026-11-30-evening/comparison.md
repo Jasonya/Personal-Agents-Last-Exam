@@ -45,3 +45,21 @@ Read it as a coarse signal, not a fidelity score.
 10. **Theatres.** The page type and the Markets/States index match. Reelvane's search field is smaller, and its market order leads with LA, NY and Chicago plus "Show all 158 markets" instead of AMC's alphabetical list.
 
 Source: `NOTES.md` of the 2026-11-30 comparison run (AMC section, Reelvane rows only).
+
+## After this pass
+
+Same evening reference files. Reelvane was recaptured at 1920×1080. The stored reference JPEGs are 1600×900, so both sides were scaled to 1920×1080 (same 16:9 frame) and compared with pixelmatch `threshold: 0.1`. Cookie notice was not on the Reelvane captures. The brand substitution still dominates the number.
+
+| Page | Before | After |
+| --- | --- | --- |
+| Home | 71.67 | 72.92 |
+| Movies | 31.34 | 28.89 |
+| Movie (Disney's Hexed) | 69.53 | 64.65 |
+| Theatres | 18.74 | 19.08 |
+| Theatre landing | 83.21 (landing photo vs the showtimes board) | 73.59 (landing vs `real-showtimes-top.jpg`) |
+| Showtimes board | 22.96 | 22.67 |
+| Food & drink | 63.34 | 56.34 |
+| Stubs | 75.70 | 62.89 |
+| Seat map | 35.61 | 21.29 |
+
+Home is not lower. The evening photo shows the snacks slide. This build opens on the first slide in the evening MHTML, "A Life in Pieces". Tomorrow on the board is 2027-01-01 because the App clock is 2026-12-31 20:00 PT. That is the next Los Angeles day, not a skipped day.

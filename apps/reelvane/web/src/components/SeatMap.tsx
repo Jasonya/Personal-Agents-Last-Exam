@@ -12,8 +12,9 @@ function ReclinerGlyph({ state, mark }: { state: SeatState | "companion"; mark?:
   const fill = state === "selected" ? "#e31837" : state === "occupied" ? "#1c1c24" : state === "companion" ? "#241c4a" : "#2a215c";
   return (
     <svg viewBox="0 0 64 44" className="h-[22px] w-[30px]" aria-hidden="true">
-      <rect x="3" y="6" width="58" height="30" rx="9" fill={fill} stroke={stroke} strokeWidth="3" />
-      <path d="M12 28 Q32 36 52 28" fill="none" stroke={stroke} strokeWidth="2" />
+      <path d="M8 16c0-8 10-12 24-12s24 4 24 12v16H8z" fill={fill} stroke={stroke} strokeWidth="3" />
+      <rect x="6" y="28" width="52" height="10" rx="4" fill={fill} stroke={stroke} strokeWidth="2" />
+      <path d="M4 18v16M60 18v16" stroke={stroke} strokeWidth="3" strokeLinecap="round" />
       {mark ? (
         <text x="32" y="26" textAnchor="middle" fill={stroke} fontSize="16" fontWeight="700">
           {mark}

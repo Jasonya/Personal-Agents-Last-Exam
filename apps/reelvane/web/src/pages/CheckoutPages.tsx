@@ -5,7 +5,7 @@ import { CheckoutShell } from "../components/CheckoutShell.tsx";
 import { SeatLegend, SeatMap, type ApiSeat } from "../components/SeatMap.tsx";
 import { pillSolid } from "../components/Modal.tsx";
 import { FakeQr } from "../components/Art.tsx";
-import { useApp, type TicketCounts } from "../context/AppState.tsx";
+import { useApp, type Cart, type TicketCounts } from "../context/AppState.tsx";
 import { paleCall, paleWrite } from "../pale.ts";
 import { foodImageFor } from "../data/amcMedia.ts";
 import { menuForTheatre } from "../data/food.ts";
@@ -23,7 +23,7 @@ function useShowtime() {
 
 export function ShowtimeRedirect() {
   const { id = "" } = useParams();
-  return <Navigate to={`/showtimes/${id}/tickets`} replace />;
+  return <Navigate to={`/showtimes/${id}/seats`} replace />;
 }
 
 function Missing({ message }: { message: string }) {
@@ -62,26 +62,30 @@ export function SeatPage() {
   if (!isBookable(showtime)) {
     return <Missing message="This showtime is no longer available." />;
   }
-  const ticketCount = cart?.showtimeId === showtime.id ? ticketSum(cart.tickets) : 0;
-  if (!cart || cart.showtimeId !== showtime.id || ticketCount === 0) {
-    return <Navigate to={`/showtimes/${showtime.id}/tickets`} replace />;
-  }
-  const selected = cart.seats;
+  const ticketCount = 8;
+  const selected = cart?.showtimeId === showtime.id ? cart.seats : [];
+  const theatre = getTheatre(showtime.theatreId);
+  const amenities = theatre?.auditoriums.find((auditorium) => auditorium.id === showtime.auditoriumId)?.amenities ?? [];
 
   function toggle(seat: ApiSeat) {
-    if (!cart || cart.showtimeId !== showtime?.id || seat.taken) return;
-    if (seat.kind === "companion" && !cart.seats.includes(seat.id) && seat.pair && !cart.seats.includes(seat.pair)) {
-      setMessage("A companion seat can be held only with its wheelchair space.");
-      return;
-    }
-    const has = cart.seats.includes(seat.id);
-    if (!has && cart.seats.length >= ticketCount) {
-      setMessage(`Choose ${ticketCount} seat${ticketCount === 1 ? "" : "s"} to match your tickets.`);
-      return;
-    }
-    const seats = has ? cart.seats.filter((id) => id !== seat.id) : [...cart.seats, seat.id];
-    setMessage(seats.length === ticketCount ? "Seats match your tickets." : `${seats.length} of ${ticketCount} seats selected.`);
-    setCart({ ...cart, seats });
+    if (seat.taken) return;
+    setCart((existing) => {
+      const current: Cart = existing && existing.showtimeId === showtime!.id
+        ? existing
+        : { showtimeId: showtime!.id, seats: [], tickets: { adult: 0, child: 0, senior: 0 }, food: [] };
+      if (seat.kind === "companion" && !current.seats.includes(seat.id) && seat.pair && !current.seats.includes(seat.pair)) {
+        setMessage("A companion seat can be held only with its wheelchair space.");
+        return current;
+      }
+      const has = current.seats.includes(seat.id);
+      if (!has && current.seats.length >= ticketCount) {
+        setMessage(`Choose up to ${ticketCount} seats.`);
+        return current;
+      }
+      const seats = has ? current.seats.filter((id) => id !== seat.id) : [...current.seats, seat.id];
+      setMessage(seats.length ? `${seats.length} selected.` : "No seats selected.");
+      return { ...current, seats, tickets: { adult: seats.length, child: 0, senior: 0 } };
+    });
   }
 
   return (
@@ -95,18 +99,8 @@ export function SeatPage() {
           <button
             type="button"
             className={selected.length !== ticketCount ? "inline-flex items-center justify-center rounded-full bg-neutral-600 px-5 py-2 text-sm font-bold text-white" : pillSolid}
-            disabled={selected.length !== ticketCount}
-            onClick={() => {
-              const types = ticketTypes(cart.tickets, selected);
-              paleWrite("reelvane.holds.create", {
-                showtime_id: showtime.id,
-                seats: selected,
-                tickets: types,
-              }).then((result) => {
-                setCart({ ...cart, seats: selected, holdId: String(result.id) });
-                navigate(`/showtimes/${showtime.id}/food`);
-              }).catch((error: Error) => setMessage(error.message || "The hold was not saved."));
-            }}
+            disabled={selected.length === 0}
+            onClick={() => navigate(`/showtimes/${showtime.id}/tickets`)}
           >
             Continue
           </button>
@@ -123,6 +117,13 @@ export function SeatPage() {
         >
           {expanded ? "–" : "⤢"}
         </button>
+        {amenities.length > 0 && (
+          <ul className="flex flex-wrap gap-2 px-4 pt-4" aria-label="Auditorium amenities">
+            {amenities.map((item) => (
+              <li key={item} className="rounded-full border border-white/30 px-3 py-1 text-xs">{item}</li>
+            ))}
+          </ul>
+        )}
         <p className="px-4 pt-4 text-sm" role="alert">{loadError || message}</p>
         {rows.length > 0 && (
           <SeatMap rows={rows} selected={selected} onToggle={toggle} />
@@ -167,28 +168,23 @@ export function TicketsPage() {
   const { cart, setCart } = useApp();
   const navigate = useNavigate();
   useTitle("Tickets");
-  useEffect(() => {
-    if (!showtime) return;
-    if (cart?.showtimeId === showtime.id) return;
-    setCart({
-      showtimeId: showtime.id,
-      seats: [],
-      tickets: { adult: 0, child: 0, senior: 0 },
-      food: [],
-    });
-  }, [showtime, cart?.showtimeId, setCart]);
   if (!showtime) return <Missing message="That showtime could not be found." />;
   if (!isBookable(showtime)) return <Missing message="This showtime is no longer available." />;
-  if (!cart || cart.showtimeId !== showtime.id) return null;
+  if (!cart || cart.showtimeId !== showtime.id || cart.seats.length === 0) {
+    return <Navigate to={`/showtimes/${showtime.id}/seats`} replace />;
+  }
   const quote = quoteCart(cart, showtime.format, showtime.discount);
   const assigned = ticketSum(cart.tickets);
-  const ready = assigned > 0 && assigned <= brand.maxSeats;
+  const ready = assigned === cart.seats.length && assigned > 0;
 
   function setCount(key: keyof TicketCounts, next: number) {
     const tickets = { ...cart!.tickets, [key]: Math.max(0, next) };
     if (ticketSum(tickets) > brand.maxSeats) return;
-    const seats = cart!.seats.slice(0, ticketSum(tickets));
-    setCart({ ...cart!, tickets, seats });
+    if (ticketSum(tickets) !== cart!.seats.length) {
+      setCart({ ...cart!, tickets });
+      return;
+    }
+    setCart({ ...cart!, tickets });
   }
 
   return (
@@ -197,7 +193,13 @@ export function TicketsPage() {
       title="Tickets"
       showtime={showtime}
       footer={
-        <button type="button" className={pillSolid} disabled={!ready} onClick={() => navigate(`/showtimes/${showtime.id}/seats`)}>
+        <button type="button" className={pillSolid} disabled={!ready} onClick={() => {
+          const types = ticketTypes(cart.tickets, cart.seats);
+          paleWrite("reelvane.holds.create", { showtime_id: showtime.id, seats: cart.seats, tickets: types }).then((result) => {
+            setCart({ ...cart, holdId: String(result.id) });
+            navigate(`/showtimes/${showtime.id}/food`);
+          }).catch((error: Error) => window.alert(error.message));
+        }}>
           Continue
         </button>
       }
@@ -206,7 +208,7 @@ export function TicketsPage() {
         <div>
           <h2 className="text-xl font-bold">Ticket types</h2>
           <p className="mt-1 text-sm text-white/70">
-            Choose how many tickets you need. You will pick the same number of seats next. Prices are generated{showtime.discount ? " and include the matinee reduction" : ""}.
+            {cart.seats.length} seats are held in this order. Set a ticket type for each one. Prices are generated{showtime.discount ? " and include the matinee reduction" : ""}.
           </p>
           <p className="mt-2 text-sm text-white/60">{assigned} ticket{assigned === 1 ? "" : "s"} selected. Up to {brand.maxSeats}.</p>
           <ul className="mt-4 divide-y divide-white/10">
@@ -221,7 +223,7 @@ export function TicketsPage() {
                     –
                   </button>
                   <span className="w-6 text-center">{cart.tickets[type]}</span>
-                  <button type="button" className="h-8 w-8 rounded-full border" aria-label={`Increase ${type}`} disabled={assigned >= brand.maxSeats} onClick={() => setCount(type, cart.tickets[type] + 1)}>
+                  <button type="button" className="h-8 w-8 rounded-full border" aria-label={`Increase ${type}`} disabled={assigned >= cart.seats.length} onClick={() => setCount(type, cart.tickets[type] + 1)}>
                     +
                   </button>
                 </div>
@@ -272,7 +274,7 @@ export function FoodStepPage() {
           paleWrite("reelvane.checkout.preview", {
             hold_id: cart.holdId,
             lines: cart.food.map((line) => ({ id: line.itemId, qty: line.qty })),
-          }).then(() => navigate(`/showtimes/${showtime.id}/guest`)).catch((error: Error) => {
+          }).then(() => navigate(`/showtimes/${showtime.id}/purchase`)).catch((error: Error) => {
             window.alert(error.message);
           });
         }}>
@@ -347,50 +349,8 @@ function validate(form: FormState, now: Date): Record<string, string> {
 
 export function GuestPage() {
   const { showtime } = useShowtime();
-  const { cart, user } = useApp();
-  const navigate = useNavigate();
-  useTitle("Stubs");
   if (!showtime) return <Missing message="That showtime could not be found." />;
-  if (!cart || cart.showtimeId !== showtime.id || cart.seats.length === 0) {
-    return <Navigate to={`/showtimes/${showtime.id}/seats`} replace />;
-  }
-  return (
-    <CheckoutShell
-      step="guest"
-      title="Stubs"
-      showtime={showtime}
-      footer={
-        <div className="flex gap-3">
-          <button type="button" className={pillSolid} onClick={() => navigate(`/showtimes/${showtime.id}/purchase`)}>
-            Continue as guest
-          </button>
-          <button type="button" className="rounded-full border border-white px-5 py-2 text-sm font-bold" onClick={() => {
-            if (!cart.holdId) return;
-            paleWrite("reelvane.checkout.preview", { hold_id: cart.holdId, member: true, discount: "member" })
-              .then(() => navigate(`/showtimes/${showtime.id}/purchase`))
-              .catch((error: Error) => window.alert(error.message));
-          }}>
-            Continue as member
-          </button>
-        </div>
-      }
-    >
-      <div className="mx-auto grid max-w-5xl gap-8 px-4 py-8 md:grid-cols-[1.4fr_1fr]">
-        <section className="bg-[var(--c-card)] p-6">
-          <p className="text-xs font-bold tracking-[0.2em] text-[var(--c-red)]">{brand.shortName} {brand.rewardsName}</p>
-          <h2 className="mt-2 text-3xl font-bold">{user ? `Signed in as ${user.firstName}` : "Sign in or continue as a guest"}</h2>
-          <p className="mt-3 text-sm text-white/75">
-            This sign-in stays on this computer. It does not contact a rewards service, and it does not charge a card.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link to="/sign-in" className="rounded-full border border-white px-5 py-2 text-sm font-bold">Sign in</Link>
-            <Link to="/join" className="rounded-full border border-white px-5 py-2 text-sm font-bold">Join</Link>
-          </div>
-        </section>
-        <OrderSummary showtimeId={showtime.id} />
-      </div>
-    </CheckoutShell>
-  );
+  return <Navigate to={`/showtimes/${showtime.id}/purchase`} replace />;
 }
 
 export function PurchasePage() {
@@ -537,7 +497,7 @@ export function ConfirmationPage() {
         <FakeQr value={order.id} className="mx-auto mt-4 h-32 w-32" />
         <p className="mt-6 text-lg font-semibold">{order.movieTitle}</p>
         <p className="text-sm text-white/75">{order.theatreName}</p>
-        <p className="text-sm text-white/75">{new Date(order.startsAt).toLocaleString()} · {order.formatName}</p>
+        <p className="text-sm text-white/75">{new Date(order.startsAt).toLocaleString("en-US", { timeZone: "America/Los_Angeles", dateStyle: "medium", timeStyle: "short" })} PT · {order.formatName}</p>
         <p className="mt-3 text-sm">Seats {order.seats.join(", ")}</p>
         {order.food.length > 0 && (
           <ul className="mt-3 text-sm text-white/75">

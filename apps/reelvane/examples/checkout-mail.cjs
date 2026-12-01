@@ -6,7 +6,7 @@ const {Client} = require('../../../runtime/client.cjs');
 const {prepare} = require('../../../runtime/prepare.cjs');
 const {start} = require('../../../runtime/web/server.cjs');
 const catalogue = require('../src/catalogue.cjs');
-const {publishPending} = require('../src/mail-bridge.cjs');
+const {publishPending, alignMailClock} = require('../src/mail-bridge.cjs');
 
 async function run() {
   const appDir = path.resolve(__dirname, '..');
@@ -18,6 +18,7 @@ async function run() {
   let mail;
   try {
     host = await start({app: 'reelvane', registry: prepared.registry, run: 'reelvane-mail', stateDir, port: 0});
+    await alignMailClock(stateDir, 'reelvane-mail', '2026-12-31T20:00:00-08:00');
     router = new Client(null, null, null, null, 'reelvane-router', {
       commandArgs: [path.join(root, 'runtime/messaging/service.cjs'), '--config', path.join(appDir, 'examples/mail-router.json'), '--publisher', 'reelvane', '--run', 'reelvane-mail', '--state-dir', stateDir],
     });
@@ -45,6 +46,7 @@ async function run() {
     const received = await mail.call('mail.get', {id: published[0].event_id});
     assert.equal(received.status, 'ok');
     assert.match(received.message.body, new RegExp(order.id));
+    assert.equal(received.message.received_at, '2026-12-31T20:00:00-08:00');
     return {passed: true, order: order.id, mail: received.message.body};
   } finally {
     await Promise.allSettled([router && router.close(), mail && mail.close(), host && host.close()]);

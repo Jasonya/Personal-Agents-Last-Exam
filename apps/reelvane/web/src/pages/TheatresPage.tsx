@@ -29,12 +29,12 @@ export function TheatresPage() {
       <h1 className="text-4xl font-bold">Find a Theatre</h1>
       <p className="mt-2 max-w-3xl text-sm text-white/60">Locations are the public theatre list. Formats shown on each theatre are generated from its screen count.</p>
       <label className="mt-6 block text-sm" htmlFor="theatre-search">
-        Search by City, Zip or Theatre
+        City, state, or theatre name
         <input
           id="theatre-search"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          placeholder="Search by City, Zip or Theatre"
+          placeholder="Try Chicago or 60601"
           className="mt-2 w-full border border-white/20 bg-black px-4 py-3 text-base"
         />
       </label>
@@ -54,7 +54,7 @@ export function TheatresPage() {
           {matches.length === 0 && <li className="py-3 text-sm text-white/70">No theatres match that search.</li>}
           {matches.map((theatre) => (
             <li key={theatre.id} className="py-3">
-              <Link to={`/movie-theatres/${theatre.marketSlug}/${theatre.slug}/showtimes`} className="font-semibold text-[var(--c-link)]">
+              <Link to={`/movie-theatres/${theatre.marketSlug}/${theatre.slug}`} className="font-semibold text-[var(--c-link)]">
                 {theatreTitle(theatre.name)}
               </Link>
               <p className="text-sm text-white/70">{theatre.address}</p>
@@ -83,7 +83,7 @@ export function TheatresPage() {
         {tab === "markets" ? (
           <>
             <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-4">
-              {(showAllMarkets ? markets : markets.slice(0, 48)).map((market) => (
+              {(showAllMarkets ? [...markets].sort((a, b) => a.name.localeCompare(b.name)) : [...markets].sort((a, b) => a.name.localeCompare(b.name)).slice(0, 48)).map((market) => (
                 <li key={market.slug}>
                   <Link to={`/movie-theatres/${market.slug}`} className="text-sm text-[var(--c-link)]">
                     {market.name}, {market.stateCode} ›

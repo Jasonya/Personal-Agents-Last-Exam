@@ -4,7 +4,8 @@ import { paleCall, paleWrite } from "../pale.ts";
 import { orderView } from "../lib/orderView.ts";
 import { getTheatre } from "../data/theatres.ts";
 import { rawShowtimes } from "../data/showtimes.ts";
-import { appNow, money } from "../lib/utils.ts";
+import { appNow, dateWindow, formatTimeLower, money } from "../lib/utils.ts";
+import { SeatMap, type ApiSeat } from "../components/SeatMap.tsx";
 import type { Order } from "../context/AppState.tsx";
 import { brand } from "../brand.ts";
 import { useApp } from "../context/AppState.tsx";
@@ -106,6 +107,7 @@ export function AccountPage() {
     setOrders(items.map((order) => orderView(order)));
   }
   useEffect(() => {
+    refresh().catch(() => undefined);
     const onFocus = () => { refresh().catch(() => undefined); };
     window.addEventListener("focus", onFocus);
     return () => window.removeEventListener("focus", onFocus);
@@ -153,42 +155,59 @@ export function AccountPage() {
 
 function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) {
   const theatre = getTheatre(order.showtimeId.split("~")[0] || "");
+  const movieId = order.showtimeId.split("~")[1] || "";
+  const now = appNow();
   const [showId, setShowId] = useState("");
-  const [seatId, setSeatId] = useState("");
+  const [picked, setPicked] = useState<string[]>([]);
+  const [rows, setRows] = useState<{ label: string; seats: ApiSeat[] }[]>([]);
   const [message, setMessage] = useState("");
   const [open, setOpen] = useState(false);
-  const shows = theatre ? rawShowtimes(theatre, appNow()).filter((show) => show.movieId === order.showtimeId.split("~")[1] && show.id !== order.showtimeId).slice(0, 8) : [];
+  const shows = theatre
+    ? dateWindow(now).slice(0, 4).flatMap((day) => rawShowtimes(theatre, day, now))
+        .filter((show) => show.movieId === movieId && show.id !== order.showtimeId && new Date(show.startsAt).getTime() > now.getTime())
+        .slice(0, 8)
+    : [];
   const chosen = shows.find((show) => show.id === showId);
   const premium = chosen && /imax|dolby|4dx|screenx|prime|laser/i.test(chosen.format) ? 500 : 0;
   const nextCents = chosen ? ((chosen.discount ? 1200 : 1699) + premium) * Math.max(1, order.seats.length) : order.totalCents;
-  if (!open) {
-    return <button type="button" className="text-[var(--c-link)]" onClick={() => setOpen(true)}>Exchange</button>;
-  }
+  if (!open) return <button type="button" className="text-[var(--c-link)]" onClick={() => setOpen(true)}>Exchange</button>;
   return (
     <form className="mt-3 w-full space-y-2 text-sm" onSubmit={(event) => {
       event.preventDefault();
-      paleWrite("reelvane.orders.exchange", { order_id: order.id, showtime_id: showId, seats: [seatId] }).then((result) => {
+      if (picked.length !== order.seats.length) {
+        setMessage(`Choose ${order.seats.length} seats.`);
+        return;
+      }
+      paleWrite("reelvane.orders.exchange", { order_id: order.id, showtime_id: showId, seats: picked }).then((result) => {
         const previous = Number(result.previous_cents ?? order.totalCents);
         const total = Number(result.total_cents ?? nextCents);
         setMessage(`Exchanged. Price difference ${money(total - previous)}.`);
         onDone();
       }).catch((error: Error) => setMessage(error.message));
     }}>
-      <label className="block">Showtime
-        <select className="mt-1 w-full bg-black" value={showId} onChange={(event) => { setShowId(event.target.value); setSeatId(""); paleCall("reelvane.seats.get", { showtime_id: event.target.value }).then((result) => {
-          const rows = (result.rows as Array<{ seats: Array<{ id: string; taken?: boolean }> }>) || [];
-          const openSeat = rows.flatMap((row) => row.seats).find((seat) => !seat.taken);
-          if (openSeat) setSeatId(openSeat.id);
-        }).catch((error: Error) => setMessage(error.message)); }}>
+      <label className="block">Later showing
+        <select className="mt-1 w-full bg-black" value={showId} onChange={(event) => {
+          const id = event.target.value;
+          setShowId(id);
+          setPicked([]);
+          if (!id) return;
+          paleCall("reelvane.seats.get", { showtime_id: id }).then((result) => {
+            const next = (result.rows as Array<{ label: string; seats: ApiSeat[] }>) || [];
+            setRows(next.map((row) => ({ label: row.label, seats: row.seats.map((seat) => ({ id: seat.id, kind: seat.kind || "recliner", taken: Boolean(seat.taken), pair: seat.pair })) })));
+          }).catch((error: Error) => setMessage(error.message));
+        }}>
           <option value="">Choose a showtime</option>
-          {shows.map((show) => <option key={show.id} value={show.id}>{show.format} {show.startsAt.slice(11, 16)}</option>)}
+          {shows.map((show) => <option key={show.id} value={show.id}>{show.format} {formatTimeLower(new Date(show.startsAt))} PT</option>)}
         </select>
       </label>
-      <p>Price difference {money(nextCents - order.totalCents)} (estimate before the exchange).</p>
-      <div className="flex gap-3">
-        <button type="submit" className="text-[var(--c-link)]" disabled={!showId || !seatId}>Exchange seats</button>
-        <button type="button" className="text-[var(--c-link)]" onClick={() => paleWrite("reelvane.orders.exchange", { order_id: order.id, showtime_id: "missing-show", seats: order.seats }).then(() => setMessage("That showtime was accepted.")).catch((error: Error) => setMessage(error.message))}>Try an unknown showtime</button>
-      </div>
+      <p>Price difference {money(nextCents - order.totalCents)}. Pick {order.seats.length} seats. {picked.length} selected.</p>
+      {rows.length > 0 && (
+        <SeatMap rows={rows} selected={picked} onToggle={(seat) => {
+          if (seat.taken) return;
+          setPicked((current) => current.includes(seat.id) ? current.filter((id) => id !== seat.id) : current.length >= order.seats.length ? current : [...current, seat.id]);
+        }} />
+      )}
+      <button type="submit" className="text-[var(--c-link)]" disabled={picked.length !== order.seats.length}>Exchange seats</button>
       {message && <p role="alert">{message}</p>}
     </form>
   );

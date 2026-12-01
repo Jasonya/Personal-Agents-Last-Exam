@@ -9,6 +9,7 @@ import { MovieDetailPage } from "./pages/MovieDetailPage.tsx";
 import { MovieShowtimesPage } from "./pages/MovieShowtimesPage.tsx";
 import { TheatresPage } from "./pages/TheatresPage.tsx";
 import { MarketPage } from "./pages/MarketPage.tsx";
+import { TheatreLandingPage } from "./pages/TheatreLandingPage.tsx";
 import { TheatreShowtimesPage } from "./pages/TheatreShowtimesPage.tsx";
 import {
   ConfirmationPage,
@@ -41,6 +42,7 @@ export function App() {
           <Route path="/sign-in" element={<SignInPage />} />
           <Route path="/join" element={<JoinPage />} />
           <Route path="/account" element={<AccountPage />} />
+          <Route path="/movie-theatres/:market/:theatre" element={<TheatreLandingPage />} />
           {allStaticPages().map((page) => (
             <Route key={page.path} path={page.path} element={<StaticPage />} />
           ))}

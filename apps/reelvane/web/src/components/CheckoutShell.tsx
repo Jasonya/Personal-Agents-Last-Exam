@@ -12,11 +12,10 @@ import { CloseIcon } from "./Icons.tsx";
 import { RewardsBanner } from "./SiteChrome.tsx";
 
 const steps = [
-  { id: "tickets", label: "TICKETS" },
   { id: "seats", label: "SEATS" },
+  { id: "tickets", label: "TICKETS" },
   { id: "food", label: "FOOD & DRINK" },
-  { id: "guest", label: "STUBS" },
-  { id: "purchase", label: "PAYMENT" },
+  { id: "purchase", label: "PURCHASE" },
   { id: "confirmation", label: "CONFIRMATION" },
 ] as const;
 
@@ -44,17 +43,15 @@ export function CheckoutShell({
   const index = steps.findIndex((item) => item.id === step);
   const dateParam = dateToParam(when);
   const back =
-    step === "tickets"
+    step === "seats"
       ? `/movie-theatres/${theatre?.marketSlug}/${theatre?.slug}/showtimes${dateParam ? `?date=${dateParam}` : ""}`
-      : step === "seats"
-        ? `/showtimes/${showtime.id}/tickets`
+      : step === "tickets"
+        ? `/showtimes/${showtime.id}/seats`
         : step === "food"
-          ? `/showtimes/${showtime.id}/seats`
-          : step === "guest"
+          ? `/showtimes/${showtime.id}/tickets`
+          : step === "purchase"
             ? `/showtimes/${showtime.id}/food`
-            : step === "purchase"
-              ? `/showtimes/${showtime.id}/guest`
-              : "/";
+            : "/";
 
   return (
     <div className="min-h-screen bg-black text-white">

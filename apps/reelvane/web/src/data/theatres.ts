@@ -221,10 +221,10 @@ const coreTheatres: Theatre[] = [
     offerings: ["dolby", "prime-3d", "4dx"],
     discountMatinees: true,
     auditoriums: [
-      aud("dolby", "Dolby Cinema 1", "dolby", recliners, "large"),
-      aud("prime3d", "PRIME 3D 2", "prime-3d", recliners, "medium"),
-      aud("4dx", "4DX 3", "4dx", caption, "large"),
-      aud("std", "House 4", "standard", plain, "medium"),
+      aud("dolby", "Dolby Cinema 1", "dolby", recliners, "small"),
+      aud("prime3d", "PRIME 3D 2", "prime-3d", recliners, "small"),
+      aud("4dx", "4DX 3", "4dx", caption, "small"),
+      aud("std", "House 4", "standard", plain, "small"),
     ],
   },
   {

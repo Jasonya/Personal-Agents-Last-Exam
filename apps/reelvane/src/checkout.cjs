@@ -236,7 +236,7 @@ function exchange(ctx, data, args) {
   if (!order) fail('not_found', 'Record does not exist in this account.');
   if (!SOLD.has(order.status)) fail('invalid_state', 'That order cannot be exchanged.');
   const show = showOf(args.showtime_id, ctx.virtual_now);
-  if (!show) fail('showtime_unavailable', 'That showtime is not available.');
+  if (!show || Date.parse(show.starts_at) <= Date.parse(ctx.virtual_now)) fail('showtime_unavailable', 'That showtime is not available.');
   const seats = [...new Set(args.seats)];
   if (seats.length !== order.seats.length) fail('invalid_arguments', 'Exchange the same number of seats.');
   checkPairs(show, seats, ctx.virtual_now);

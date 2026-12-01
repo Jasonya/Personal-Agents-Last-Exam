@@ -69,7 +69,7 @@ export function MarketPage() {
                       </a>
                       <p className="mt-2 text-[11px] uppercase tracking-wide text-white/60">{theatre.featureTags.join(" | ")}</p>
                       <p className="mt-2 flex gap-4 text-sm">
-                        <Link to={`/movie-theatres/${market.slug}/${theatre.slug}/showtimes`} className="text-[var(--c-link)]">
+                        <Link to={`/movie-theatres/${market.slug}/${theatre.slug}`} className="text-[var(--c-link)]">
                           Showtimes ›
                         </Link>
                         <a href="#map" className="text-[var(--c-link)]">

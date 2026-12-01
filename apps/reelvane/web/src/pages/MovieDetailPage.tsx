@@ -55,10 +55,8 @@ export function MovieDetailPage() {
         ) : (
           <img src={movie.poster} alt="" className="absolute inset-0 h-full w-full scale-110 object-cover blur-md" />
         )}
-        {!typeTile && <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-black/20" />}
-        <h1 className={typeTile ? "mt-6 text-4xl font-extrabold tracking-wide md:text-5xl" : "absolute left-1/2 top-[28%] -translate-x-1/2 text-center text-4xl font-extrabold tracking-wide md:text-6xl"}>
-          {movie.title}
-        </h1>
+        {!typeTile && <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30" />}
+        {typeTile ? <h1 className="mt-6 text-4xl font-extrabold tracking-wide md:text-5xl">{movie.title}</h1> : null}
         <div className={typeTile ? "mt-5 flex justify-center gap-3" : "absolute inset-x-0 bottom-6 flex justify-center gap-3"}>
           <Link to={tickets} aria-label={`Get Tickets for ${movie.title}`} className={pillSolid}>
             Get Tickets
@@ -76,13 +74,9 @@ export function MovieDetailPage() {
       {shown.unconfirmed ? (
         <p className="mb-2 text-center text-xs text-white/60">{shown.note}</p>
       ) : null}
-      {movie.amcUrl ? (
-        <p className="mb-2 text-center text-sm">
-          <a href={movie.amcUrl} target="_blank" rel="noopener noreferrer" className="text-[var(--c-link)]">
-            Full details on AMC
-          </a>
-        </p>
-      ) : null}
+      <Link to="/food-and-drink" className="mx-4 mb-4 block rounded-md bg-[#b71c1c] px-4 py-3 text-center text-sm font-bold uppercase tracking-wide">
+        {brand.shortName} fountain drinks — a cool-down with the show
+      </Link>
       {stuck && (
         <div className="sticky z-30 border-y border-white/10 bg-black/95" style={{ top: "var(--header-h)" }}>
           <div className="mx-auto flex max-w-[1100px] items-center gap-4 px-4 py-2">

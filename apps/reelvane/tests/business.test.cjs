@@ -255,10 +255,27 @@ test('cancel and refund follow the legal transitions', () => {
   unchanged(f, () => f.call('reelvane.cancel', {id: order.id}), /already cancelled/);
   unchanged(f, () => f.call('reelvane.orders.refund', {order_id: order.id}), /cannot be refunded/);
 });
+test('exchange refuses a showing that has already started', () => {
+  const f = fixture();
+  const past = showFor(f, (row) => row.format === 'standard' && Date.parse(row.starts_at) < Date.parse(f.ctx.virtual_now) - 60 * 60 * 1000);
+  const futureShow = showFor(f, (row) => row.format === 'standard' && !row.discount && future(f)(row));
+  const seat = openSeats(f, futureShow, 1).seats[0];
+  const hold = f.call('reelvane.holds.create', {showtime_id: futureShow.id, seats: [seat.id]});
+  const order = f.call('reelvane.checkout.confirm', {hold_id: hold.id, guest_name: 'Maya Chen', card: '4242424242424242'});
+  const takenSeat = openSeats(f, past, 1).seats[0];
+  unchanged(f, () => f.call('reelvane.orders.exchange', {order_id: order.id, showtime_id: past.id, seats: [takenSeat.id]}), {code: 'showtime_unavailable'});
+  assert.equal(f.data.orders.find((item) => item.id === order.id).showtime_id, futureShow.id);
+});
+test('tomorrow is the next Los Angeles calendar day', () => {
+  const now = new Date('2026-12-31T20:00:00-08:00');
+  assert.equal(catalogue.formatYmd(catalogue.startOfDay(now)), '2026-12-31');
+  assert.equal(catalogue.formatYmd(catalogue.addDays(catalogue.startOfDay(now), 1)), '2027-01-01');
+});
 test('showtime ids do not depend on the host time zone', () => {
   const {spawnSync} = require('node:child_process');
+const path = require('node:path');
   const script = `const c=require('./apps/reelvane/src/catalogue.cjs'); const now=new Date('2026-12-31T20:00:00-08:00'); const day=c.startOfDay(now); const show=c.rawShowtimes(c.theatres[0], day, now)[0]; const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(new Date(show.starts_at)); const bag={}; for (const p of parts) bag[p.type]=p.value; console.log(show.id+' '+bag.year+bag.month+bag.day+' '+bag.hour+bag.minute);`;
-  const run = (tz) => spawnSync(process.execPath, ['-e', script], {cwd: '/workspace', env: {...process.env, TZ: tz}, encoding: 'utf8'});
+  const run = (tz) => spawnSync(process.execPath, ['-e', script], {cwd: path.resolve(__dirname, '../../..'), env: {...process.env, TZ: tz}, encoding: 'utf8'});
   const utc = run('UTC');
   const la = run('America/Los_Angeles');
   assert.equal(utc.status, 0, utc.stderr);
