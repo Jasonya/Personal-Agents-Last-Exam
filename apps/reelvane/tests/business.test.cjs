@@ -255,6 +255,29 @@ test('cancel and refund follow the legal transitions', () => {
   unchanged(f, () => f.call('reelvane.cancel', {id: order.id}), /already cancelled/);
   unchanged(f, () => f.call('reelvane.orders.refund', {order_id: order.id}), /cannot be refunded/);
 });
+test('an approved refund keeps exchanged status and blocks later changes', () => {
+  const f = fixture();
+  const show = showFor(f, (row) => row.format === 'standard' && !row.discount && future(f)(row));
+  const seat = openSeats(f, show, 1).seats[0];
+  const hold = f.call('reelvane.holds.create', {showtime_id: show.id, seats: [seat.id]});
+  const order = f.call('reelvane.checkout.confirm', {hold_id: hold.id, guest_name: 'Maya Chen', card: '4242424242424242'});
+  const other = showFor(f, (row) => row.id !== show.id && row.format === 'standard' && !row.discount && future(f)(row));
+  const dest = openSeats(f, other, 1).seats[0];
+  f.call('reelvane.orders.exchange', {order_id: order.id, showtime_id: other.id, seats: [dest.id]});
+  f.call('reelvane.orders.refund', {order_id: order.id});
+  const listed = f.call('reelvane.orders.list', {}).items.find((item) => item.id === order.id);
+  assert.equal(listed.status, 'exchanged');
+  assert.equal(listed.refund_state, 'approved');
+  unchanged(f, () => f.call('reelvane.cancel', {id: order.id}), /refund/);
+  unchanged(f, () => f.call('reelvane.orders.refund', {order_id: order.id}), {code: 'already_refunded'});
+  const again = showFor(f, (row) => row.id !== other.id && row.format === 'standard' && !row.discount && future(f)(row));
+  const nextSeat = openSeats(f, again, 1).seats[0];
+  unchanged(f, () => f.call('reelvane.orders.exchange', {order_id: order.id, showtime_id: again.id, seats: [nextSeat.id]}), {code: 'invalid_state'});
+  const saved = f.call('reelvane.orders.get', {id: order.id}).item;
+  assert.equal(saved.status, 'exchanged');
+  assert.equal(saved.refund_state, 'approved');
+  assert.equal(saved.showtime_id, other.id);
+});
 test('exchange refuses a showing that has already started', () => {
   const f = fixture();
   const past = showFor(f, (row) => row.format === 'standard' && Date.parse(row.starts_at) < Date.parse(f.ctx.virtual_now) - 60 * 60 * 1000);

@@ -441,6 +441,7 @@ export function PurchasePage() {
               taxCents: quote.taxCents,
               totalCents: Number(order.total_cents),
               status: String(order.status || ""),
+              ...(typeof order.refund_state === "string" && order.refund_state ? { refundState: order.refund_state } : {}),
             })));
             clearCart();
             navigate(`/showtimes/${showtime.id}/confirmation/${String(result.id)}`);

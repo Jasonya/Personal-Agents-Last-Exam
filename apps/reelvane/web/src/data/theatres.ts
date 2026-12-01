@@ -256,7 +256,7 @@ function uniqueMarkets(list: Market[]): Market[] {
 }
 
 const coreSlugs = new Set(coreTheatres.map((theatre) => theatre.slug));
-export const markets: Market[] = uniqueMarkets([...coreMarkets, ...catalogMarkets]);
+export const markets: Market[] = uniqueMarkets([...coreMarkets, ...catalogMarkets]).sort((a, b) => a.name.localeCompare(b.name));
 export const theatres: Theatre[] = [...coreTheatres, ...catalogTheatres.filter((theatre) => !coreSlugs.has(theatre.slug))];
 
 export function getMarket(slug: string): Market | undefined {

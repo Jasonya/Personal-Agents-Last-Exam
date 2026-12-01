@@ -137,8 +137,8 @@ export function AccountPage() {
                 {order.id}
               </Link>
               <p className="text-sm">{order.movieTitle} · {order.theatreName}</p>
-              <p className="text-sm text-white/70">Seats {order.seats.join(", ")} · {money(order.totalCents)}{order.status ? ` · ${order.status}` : ""}</p>
-              {!["cancelled", "refunded", "used"].includes(order.status || "") && (
+              <p className="text-sm text-white/70">Seats {order.seats.join(", ")} · {money(order.totalCents)}{order.status ? ` · ${order.status}` : ""}{order.refundState ? ` · refund ${order.refundState}` : ""}</p>
+              {!["cancelled", "refunded", "used"].includes(order.status || "") && !["requested", "approved", "paid"].includes(order.refundState || "") && (
                 <div className="mt-2 flex flex-wrap gap-3 text-sm">
                   <button type="button" className="text-[var(--c-link)]" onClick={() => paleWrite("reelvane.cancel", { id: order.id }).then(refresh).catch((error: Error) => window.alert(error.message))}>Cancel</button>
                   <button type="button" className="text-[var(--c-link)]" onClick={() => paleWrite("reelvane.orders.refund", { order_id: order.id }).then(refresh).catch((error: Error) => window.alert(error.message))}>Request refund</button>

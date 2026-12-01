@@ -54,6 +54,7 @@ export interface Order {
   taxCents: number;
   totalCents: number;
   status?: string;
+  refundState?: string;
 }
 
 interface CookiePrefs {

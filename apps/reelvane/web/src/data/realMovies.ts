@@ -6,7 +6,7 @@ export const realMovies: Movie[] = [
     "slug": "disney-s-hexed",
     "title": "Disney's Hexed",
     "status": "now-playing",
-    "runtimeMinutes": 109,
+    "runtimeMinutes": 110,
     "rating": "PG",
     "genres": [
       "Animation"

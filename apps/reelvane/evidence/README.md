@@ -18,7 +18,7 @@ TZ=UTC node --test /workspace/apps/reelvane/tests/business.test.cjs
 TZ=America/Los_Angeles node --test /workspace/apps/reelvane/tests/business.test.cjs
 ```
 
-Both runs: 20 passed, 0 failed. The two additions beyond the previous 18 are `exchange refuses a showing that has already started` and `tomorrow is the next Los Angeles calendar day`.
+Both runs: 21 passed, 0 failed. The additions beyond the previous 18 are `exchange refuses a showing that has already started`, `tomorrow is the next Los Angeles calendar day`, and `an approved refund keeps exchanged status and blocks later changes`.
 
 ```
 TZ=UTC node runtime/cli.cjs verify --app apps/reelvane --with examples/apps/mail
@@ -45,7 +45,7 @@ All of these are from this pass, at 1920×1080 unless noted. They are DOM, SVG, 
 | `implementation/rv-home-narrow-390.jpg` | Home at 390×844. |
 | `implementation/rv-movies.jpg` | Movies grid. |
 | `implementation/rv-movies-empty.jpg` | Movie search with no match. |
-| `implementation/rv-movie-detail.jpg` | Disney's Hexed. No second title over the wordmark. Bar is runtime, rating, release, genre. Red fountain-drink strip under the bar. |
+| `implementation/rv-movie-detail.jpg` | Disney's Hexed. No second title over the wordmark. Bar is 1 HR 50 MIN, rating, release, genre. Red fountain-drink strip under the bar. |
 | `implementation/rv-theatres.jpg` | Theatres. Label and placeholder differ. Markets are alphabetical. |
 | `implementation/rv-theatre-landing.jpg` | River East 21 landing: SVG exterior, Get Tickets, poster rail. |
 | `implementation/rv-theatre-showtimes.jpg` | That theatre's board on Tomorrow. |
@@ -65,6 +65,7 @@ All of these are from this pass, at 1920×1080 unless noted. They are DOM, SVG, 
 | `implementation/wf5-01-confirmation.jpg` | Confirmation. Two seats. Time reads 1:45 PM PT. |
 | `implementation/wf5-02-account-orders.jpg` | Account after the order exists. |
 | `implementation/rv-account.jpg` | Account with the exchange map open. |
+| `implementation/wf-refund-approved.jpg` | An exchanged order after the refund is approved. The row shows `exchanged` and `refund approved`, and Cancel, Request refund, and Exchange are hidden. |
 | `implementation/wf-exchange.jpg` | Exchange. Later showings are labeled in PT. Two new seats are selected. |
 | `implementation/wf-admission-rejected.jpg` | Wrong holder: "Admission does not match the ticket." |
 | `implementation/rv-admission.jpg` | Same admission result. |

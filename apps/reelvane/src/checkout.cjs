@@ -235,6 +235,7 @@ function exchange(ctx, data, args) {
   const order = data.orders.find((item) => item.id === args.order_id);
   if (!order) fail('not_found', 'Record does not exist in this account.');
   if (!SOLD.has(order.status)) fail('invalid_state', 'That order cannot be exchanged.');
+  if (order.refund_state === 'requested' || order.refund_state === 'approved' || order.refund_state === 'paid') fail('invalid_state', 'That order has a refund in progress.');
   const show = showOf(args.showtime_id, ctx.virtual_now);
   if (!show || Date.parse(show.starts_at) <= Date.parse(ctx.virtual_now)) fail('showtime_unavailable', 'That showtime is not available.');
   const seats = [...new Set(args.seats)];
