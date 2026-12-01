@@ -62,7 +62,7 @@ function handleTool(ctx, data, name, args) {
   if (name === 'reelvane.get') return {data, result: {item: copy(findOrder(data, args.id))}};
   if (name === 'reelvane.media' || name === 'reelvane.poster') {
     const rel = String(args.path || '').replace(/^\/+/, '');
-    const allowed = rel.startsWith('posters/') || rel.startsWith('amc/') || rel.startsWith('formats/') || rel === 'favicon.svg';
+    const allowed = rel.startsWith('posters/') || rel.startsWith('amc/') || rel.startsWith('formats/') || rel.startsWith('fonts/') || rel.startsWith('seatmap/') || rel === 'favicon.svg' || rel === 'favicon.ico';
     if (!allowed || rel.split('/').includes('..')) fail('invalid_arguments', 'Media path is outside the catalogue.');
     const root = fs.realpathSync(path.join(__dirname, '..', 'media'));
     const file = path.resolve(root, rel);
@@ -71,7 +71,7 @@ function handleTool(ctx, data, name, args) {
     if (!real.startsWith(root + path.sep)) fail('invalid_arguments', 'Poster path is outside the catalogue.');
     const bytes = fs.readFileSync(real);
     const ext = path.extname(file).toLowerCase();
-    const mime = ext === '.svg' ? 'image/svg+xml' : ext === '.png' ? 'image/png' : 'image/jpeg';
+    const mime = ext === '.svg' ? 'image/svg+xml' : ext === '.png' ? 'image/png' : ext === '.woff2' ? 'font/woff2' : ext === '.woff' ? 'font/woff' : 'image/jpeg';
     return {data, result: {file: {filename: path.basename(file), mime_type: mime, base64: bytes.toString('base64')}}};
   }
   if (name === 'reelvane.food') {
