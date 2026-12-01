@@ -16,7 +16,7 @@ export function FoodPage() {
   return (
     <div>
       <section id="top" className="relative flex h-[450px] items-center">
-        <img src="/amc/assets/food/qj5ztj8csse9p4i3xdbl.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-[center_30%]" />
+        <img src="/amc/assets/food/qj5ztj8csse9p4i3xdbl.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-[center_45%]" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-transparent" />
         <div className="relative mx-auto w-full max-w-[1248px] px-4">
           <h1 className="max-w-xl text-4xl font-black tracking-[-0.03em] md:text-5xl">Food & Drinks at {brand.shortName}</h1>

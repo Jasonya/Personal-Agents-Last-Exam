@@ -88,15 +88,33 @@ export async function paleCall(name: string, args: Record<string, unknown>) {
 }
 
 const weights = ["400", "500", "600", "700", "800"];
+const gordita: Array<[string, string]> = [
+  ["100", "gordita-light.woff2"],
+  ["400", "gordita-regular.woff2"],
+  ["500", "gordita-medium.woff2"],
+  ["700", "gordita-bold.woff2"],
+  ["900", "gordita-black.woff2"],
+];
+
+async function loadFace(family: string, weight: string, path: string) {
+  const result = await paleCall("reelvane.media", { path });
+  const file = result.file as { base64: string };
+  const face = new FontFace(family, bytesOf(file.base64), { weight, style: "normal", display: "swap" });
+  await face.load();
+  document.fonts.add(face);
+}
 
 async function loadFonts() {
-  await Promise.all(weights.map(async (weight) => {
-    const result = await paleCall("reelvane.media", { path: `/fonts/outfit-latin-${weight}-normal.woff2` });
-    const file = result.file as { base64: string };
-    const face = new FontFace("Outfit", bytesOf(file.base64), { weight, style: "normal", display: "swap" });
-    await face.load();
-    document.fonts.add(face);
+  const gorditaLoaded = await Promise.all(gordita.map(async ([weight, file]) => {
+    try {
+      await loadFace("Gordita", weight, `/fonts/${file}`);
+      return true;
+    } catch {
+      return false;
+    }
   }));
+  if (gorditaLoaded.some(Boolean)) return;
+  await Promise.all(weights.map((weight) => loadFace("Outfit", weight, `/fonts/outfit-latin-${weight}-normal.woff2`).catch(() => undefined)));
 }
 
 function installInlineStyles() {

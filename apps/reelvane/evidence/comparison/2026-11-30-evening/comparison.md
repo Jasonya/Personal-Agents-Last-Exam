@@ -95,11 +95,11 @@ Latest pass, still none at or below 5%. The mask is only the header logo and the
 | Movies | 29.99 | 30.76 | 30.50 |
 | Movie detail | 39.56 | 40.83 | 40.56 |
 | Theatres | 10.56 | 11.38 | 11.11 |
-| Theatre landing | 71.31 | 67.07 | 66.81 |
+| Theatre landing | 71.31 | 64.44 | 64.17 |
 | Showtimes index | 21.55 | 22.43 | 21.95 |
 | Showtimes board | 23.03 | 23.11 | 22.76 |
 | Seats | 24.00 | 24.04 | 23.96 |
-| Food | 46.58 | 46.24 | 45.98 |
+| Food | 46.58 | 45.00 | 44.74 |
 | Stubs | 53.57 | 53.67 | 53.40 |
 
 ### Masked rectangles

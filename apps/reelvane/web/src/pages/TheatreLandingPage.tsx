@@ -34,7 +34,7 @@ export function TheatreLandingPage() {
   return (
     <div>
       <section className="relative flex h-[500px] items-center overflow-hidden">
-        <img src="/amc/generated/theatre-exterior.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-[center_42%]" />
+        <img src="/amc/generated/theatre-exterior.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-[center_60%]" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/35 to-transparent" />
         <div className="relative mx-auto w-full max-w-[1248px] px-4">
           <p className="max-w-xl text-xs text-white/80">Reserved seating · recliner auditoriums · {market.name}, {market.stateCode}</p>
