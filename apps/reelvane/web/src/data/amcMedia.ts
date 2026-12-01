@@ -1,11 +1,87 @@
 import { hashString } from "../lib/utils.ts";
 
-export const homeHero = [
-  "/amc/assets/home/hero/grmkjtmogsxtyggreeza.jpg",
-  "/amc/assets/home/hero/c0gi6takmczhnlxx6aig.jpg",
-  "/amc/assets/home/hero/k8fv5u8rqfsmmtvcgtuk.jpg",
-  "/amc/assets/home/hero/ldtshogk45auwo8sqhtd.jpg",
-  "/amc/assets/home/hero/qoxsfdxjxsy5alqtwjv9.jpg"
+export type HeroCta = {
+  label: string;
+  href: string;
+  /** AMC draws the second action, and the genre-quiz action, as a white pill. */
+  tone?: "white";
+};
+
+export type HomeHeroSlide = {
+  image: string;
+  mobileImage?: string;
+  kicker?: string;
+  headline: string;
+  subtext: string;
+  cta: HeroCta;
+  secondaryCta?: HeroCta;
+};
+
+/**
+ * Homepage hero, retrieved 2026-12-01.
+ * www.amctheatres.com returned Cloudflare's block page (not bypassed). Copy,
+ * CTA targets, and Cloudinary public ids are from the 2026-11-29 Wayback
+ * capture of that homepage (20261129021856). The same seven headlines appear
+ * in a same-day public index of the live page. Visible "AMC" is replaced at
+ * render time. CTA hrefs are in-app routes: there is no /sign-up/a-list or
+ * /bonus-points page, and the genre quiz is an external site.
+ */
+export const homeHero: HomeHeroSlide[] = [
+  {
+    image: "/amc/assets/home/hero/vnp0a1rhe4rvfekcef9u.jpg",
+    mobileImage: "/amc/assets/home/hero/uu1aooka4mtrift28fmt.jpg",
+    headline: "Meet Our Family of Offers",
+    subtext: "Order the Circle of Trust Snack Pack and The Focktail when you see FOCKER IN-LAW, now playing. See it by 12/6 to receive gifts from Shutterfly.",
+    cta: { label: "Get Tickets", href: "/movies/focker-in-law-79564/showtimes" },
+    secondaryCta: { label: "See All Offers", href: "/movies/focker-in-law-79564", tone: "white" },
+  },
+  {
+    image: "/amc/assets/home/hero/qcqhsua88tuqfbwt2ogz.jpg",
+    mobileImage: "/amc/assets/home/hero/ogockrnkwfrwji1wyaov.jpg",
+    headline: "Magical Offers Await",
+    subtext: "See Disney’s HEXED, now playing. Enter the world of witches with enchanting offers waiting to be discovered.",
+    cta: { label: "Get Tickets", href: "/movies/disney-s-hexed-72478/showtimes" },
+    secondaryCta: { label: "See All Offers", href: "/movies/disney-s-hexed-72478", tone: "white" },
+  },
+  {
+    image: "/amc/assets/home/hero/icyd1p327wmtg1ql2l9n.jpg",
+    mobileImage: "/amc/assets/home/hero/wzimetpbdduhpz6utmtp.jpg",
+    headline: "Unwrap A-List for Just 99¢",
+    subtext: "Naughty or nice, you deserve more movies. Save up to $29 on your first month of AMC Stubs A-List and enjoy up to 4 movies a week this holiday season.",
+    cta: { label: "Join Now", href: "/amcstubs" },
+  },
+  {
+    image: "/amc/assets/home/hero/df5ut8vvrp3xizrdcwfy.jpg",
+    mobileImage: "/amc/assets/home/hero/f6ma4f4rbfxxdta7et5l.jpg",
+    kicker: "AMC ARTISAN FILMS",
+    headline: "The Fairytale Is Over",
+    subtext: "Get tickets to see THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH in IMAX at AMC, now playing.",
+    cta: { label: "Get Tickets", href: "/movies/the-further-mis-adventures-of-cliff-booth-84204/showtimes" },
+  },
+  {
+    image: "/amc/assets/home/hero/uqbte5nvh1oazcw1q6yb.jpg",
+    mobileImage: "/amc/assets/home/hero/u2mazoleeq6sxi0pxnde.jpg",
+    kicker: "AMC ARTISAN FILMS",
+    headline: "Welcome to the Family",
+    subtext: "Welcome to the family. CLUB KID, the heart-stealing debut from writer-director-star Jordan Firstman is now playing.",
+    cta: { label: "Get Tickets", href: "/movies/club-kid-84493/showtimes" },
+  },
+  {
+    image: "/amc/assets/home/hero/diqctkdvv33cjqjohksp.jpg",
+    mobileImage: "/amc/assets/home/hero/lhx83vb8tloqgsokan0l.jpg",
+    kicker: "AMC STUBS MEMBER EXCLUSIVE",
+    headline: "All Debts Are Paid in Bonus Points",
+    subtext: "Register and get tickets now to see PAPER TIGER by 11/29 and earn 500 AMC Stubs® bonus points.",
+    cta: { label: "Register Now", href: "/amcstubs" },
+    secondaryCta: { label: "Get Tickets", href: "/movies/paper-tiger-84308/showtimes", tone: "white" },
+  },
+  {
+    image: "/amc/assets/home/hero/qoxsfdxjxsy5alqtwjv9.jpg",
+    mobileImage: "/amc/assets/home/hero/y8ffedkqqv78ce5sgmom.jpg",
+    headline: "Game On, Movie Buffs!",
+    subtext: "Play the game, pick your favorite movie genres, and discover your next must-see movie at AMC Theatres this holiday season. Complete the game to score 100 AMC Stubs Bonus Points!",
+    cta: { label: "Play Now", href: "/movies", tone: "white" },
+  },
 ];
 export const homePromos = [
   "/amc/assets/home/promos/lgxpatd7zmosmn6fwr5k.jpg",

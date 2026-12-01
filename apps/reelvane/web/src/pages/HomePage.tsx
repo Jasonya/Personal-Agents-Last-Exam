@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { brand } from "../brand.ts";
+import { brand, brandify } from "../brand.ts";
 import { appImages, homeHero, homePromos } from "../data/amcMedia.ts";
 import { isEventListing, movies } from "../data/movies.ts";
 import type { MovieStatus } from "../data/types.ts";
@@ -35,14 +35,36 @@ export function HomePage() {
 
   return (
     <div>
-      <section aria-roledescription="carousel" aria-label="Promotions" className="relative overflow-hidden bg-black">
+      <section aria-roledescription="carousel" aria-label="Promotions" className="relative overflow-hidden bg-black text-white">
         <div className="overflow-hidden">
           <div className="flex transition-transform duration-500" style={{ transform: `translateX(-${slide * 100}%)` }}>
-            {slides.map((src, index) => (
-              <article key={src} className="w-full shrink-0" aria-hidden={index !== slide}>
-                <Link to="/movies" className="block" aria-label={`Promotion slide ${index + 1}`}>
-                  <img src={src} alt="" className="h-[220px] w-full object-cover sm:h-[320px] lg:h-[420px]" />
-                </Link>
+            {slides.map((item, index) => (
+              <article key={item.image} className="relative h-[280px] w-full shrink-0 sm:h-[380px] md:h-[450px]" aria-hidden={index !== slide} inert={index !== slide}>
+                <img src={item.image} alt="" className="absolute inset-0 hidden h-full w-full object-cover object-right md:block" />
+                <img src={item.mobileImage ?? item.image} alt="" className="absolute inset-0 h-full w-full object-cover md:hidden" />
+                <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
+                <div className="relative mx-auto flex h-full w-full max-w-[1248px] items-end px-4 pb-6 md:pb-10">
+                  <div className="grid w-full gap-2 md:w-[60%]">
+                    {item.kicker ? <p className="text-xs font-semibold uppercase tracking-wide">{brandify(item.kicker)}</p> : null}
+                    <h2 className="text-balance text-3xl font-bold leading-tight md:text-5xl">{brandify(item.headline)}</h2>
+                    <p className="max-w-xl text-sm leading-snug text-white/90 md:text-base">{brandify(item.subtext)}</p>
+                    <div className="mt-2 flex flex-wrap gap-3">
+                      <Link
+                        to={item.cta.href}
+                        className={item.cta.tone === "white"
+                          ? "inline-flex h-12 items-center rounded-full bg-white px-6 text-sm font-bold text-black md:text-base"
+                          : "inline-flex h-12 items-center rounded-full bg-[var(--c-red)] px-6 text-sm font-bold text-white md:text-base"}
+                      >
+                        {item.cta.label}
+                      </Link>
+                      {item.secondaryCta ? (
+                        <Link to={item.secondaryCta.href} className="inline-flex h-12 items-center rounded-full px-6 text-sm font-bold text-white ring-2 ring-white md:text-base">
+                          {item.secondaryCta.label}
+                        </Link>
+                      ) : null}
+                    </div>
+                  </div>
+                </div>
               </article>
             ))}
           </div>
@@ -52,9 +74,9 @@ export function HomePage() {
             ‹
           </button>
           <div className="flex gap-2">
-            {slides.map((promo, index) => (
+            {slides.map((item, index) => (
               <button
-                key={promo}
+                key={item.image}
                 type="button"
                 aria-label={`Show slide ${index + 1}`}
                 aria-current={index === slide}
