@@ -1,0 +1,190 @@
+{
+  "formats": [
+    {
+      "id": "imax",
+      "name": "IMAX",
+      "logo": "logos/imax.svg",
+      "source_kind": "commons",
+      "amc_name": "IMAX at AMC",
+      "amc_text_logo": "logos/imax-at-amc.svg"
+    },
+    {
+      "id": "dolby-cinema",
+      "name": "Dolby Cinema",
+      "logo": "logos/dolby-cinema.svg",
+      "source_kind": "commons",
+      "amc_name": "Dolby Cinema at AMC",
+      "amc_text_logo": "logos/dolby-cinema-at-amc.svg"
+    },
+    {
+      "id": "4dx",
+      "name": "4DX",
+      "logo": "logos/4dx.svg",
+      "source_kind": "commons"
+    },
+    {
+      "id": "screenx",
+      "name": "ScreenX",
+      "logo": "logos/screenx.svg",
+      "source_kind": "commons"
+    },
+    {
+      "id": "reald-3d",
+      "name": "RealD 3D",
+      "logo": "logos/reald-3d.svg",
+      "source_kind": "commons"
+    },
+    {
+      "id": "prime-at-amc",
+      "name": "PRIME at AMC",
+      "logo": "logos/prime-at-amc.svg",
+      "source_kind": "text-wordmark",
+      "note": "No official PRIME at AMC logo was found on Wikimedia Commons. This file is the format name set in type only."
+    },
+    {
+      "id": "laser-at-amc",
+      "name": "Laser at AMC",
+      "logo": "logos/laser-at-amc.svg",
+      "source_kind": "text-wordmark",
+      "note": "No official Laser at AMC logo was found on Wikimedia Commons. This file is the format name set in type only."
+    }
+  ],
+  "files": [
+    {
+      "id": "imax",
+      "file": "logos/imax.svg",
+      "bytes": 1811,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:IMAX.svg",
+      "source_file": "File:IMAX.svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/IMAX.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "imax-blue",
+      "file": "logos/imax-blue.svg",
+      "bytes": 1813,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:IMAX_blue_logo.svg",
+      "source_file": "File:IMAX blue logo.svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/IMAX_blue_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "dolby-cinema",
+      "file": "logos/dolby-cinema.svg",
+      "bytes": 4071,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:Dolby_Cinema_2021_logo.svg",
+      "source_file": "File:Dolby Cinema 2021 logo.svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Dolby_Cinema_2021_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "4dx",
+      "file": "logos/4dx.svg",
+      "bytes": 9618,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:4DX_2019_logo.svg",
+      "source_file": "File:4DX 2019 logo.svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/4DX_2019_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "4dx-png",
+      "file": "logos/4dx-png.png",
+      "bytes": 27608,
+      "mime": "image/png",
+      "source": "https://commons.wikimedia.org/wiki/File:4DXOfficialLogo.png",
+      "source_file": "File:4DXOfficialLogo.png",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/4DXOfficialLogo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "screenx",
+      "file": "logos/screenx.svg",
+      "bytes": 15803,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:SCREENX_Logo_(2024).svg",
+      "source_file": "File:SCREENX Logo (2024).svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/SCREENX_Logo_%282024%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "screenx-2019",
+      "file": "logos/screenx-2019.svg",
+      "bytes": 8036,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:ScreenX_Logo_(2019).svg",
+      "source_file": "File:ScreenX Logo (2019).svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/ScreenX_Logo_%282019%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "reald-3d",
+      "file": "logos/reald-3d.svg",
+      "bytes": 6342,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:RealD_3D_logo.svg",
+      "source_file": "File:RealD 3D logo.svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/RealD_3D_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "reald",
+      "file": "logos/reald.svg",
+      "bytes": 4579,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:RealD_logo.svg",
+      "source_file": "File:RealD logo.svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/RealD_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "amc-theatres",
+      "file": "logos/amc-theatres.svg",
+      "bytes": 5608,
+      "mime": "image/svg+xml",
+      "source": "https://commons.wikimedia.org/wiki/File:AMC_Theatres_logo.svg",
+      "source_file": "File:AMC Theatres logo.svg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/AMC_Theatres_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "commons"
+    },
+    {
+      "id": "dolby-cinema-at-amc",
+      "file": "logos/dolby-cinema-at-amc.svg",
+      "bytes": 471,
+      "mime": "image/svg+xml",
+      "source": "typographic wordmark (format name as text; no official logo found on Wikimedia Commons)",
+      "kind": "text-wordmark",
+      "label": "Dolby Cinema at AMC"
+    },
+    {
+      "id": "imax-at-amc",
+      "file": "logos/imax-at-amc.svg",
+      "bytes": 447,
+      "mime": "image/svg+xml",
+      "source": "typographic wordmark (format name as text; no official logo found on Wikimedia Commons)",
+      "kind": "text-wordmark",
+      "label": "IMAX at AMC"
+    },
+    {
+      "id": "prime-at-amc",
+      "file": "logos/prime-at-amc.svg",
+      "bytes": 450,
+      "mime": "image/svg+xml",
+      "source": "typographic wordmark (format name as text; no official logo found on Wikimedia Commons)",
+      "kind": "text-wordmark",
+      "label": "PRIME at AMC"
+    },
+    {
+      "id": "laser-at-amc",
+      "file": "logos/laser-at-amc.svg",
+      "bytes": 450,
+      "mime": "image/svg+xml",
+      "source": "typographic wordmark (format name as text; no official logo found on Wikimedia Commons)",
+      "kind": "text-wordmark",
+      "label": "Laser at AMC"
+    }
+  ]
+}

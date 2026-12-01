@@ -60,11 +60,12 @@ function handleTool(ctx, data, name, args) {
     return {data, result: {items: copy(items)}};
   }
   if (name === 'reelvane.get') return {data, result: {item: copy(findOrder(data, args.id))}};
-  if (name === 'reelvane.poster') {
+  if (name === 'reelvane.media' || name === 'reelvane.poster') {
     const rel = String(args.path || '').replace(/^\/+/, '');
-    if (!rel.startsWith('posters/') || rel.split('/').includes('..')) fail('invalid_arguments', 'Poster path is outside the catalogue.');
-    const root = fs.realpathSync(path.join(__dirname, '..', 'media', 'posters'));
-    const file = path.resolve(path.join(__dirname, '..', 'media'), rel);
+    const allowed = rel.startsWith('posters/') || rel.startsWith('amc/') || rel.startsWith('formats/') || rel === 'favicon.svg';
+    if (!allowed || rel.split('/').includes('..')) fail('invalid_arguments', 'Media path is outside the catalogue.');
+    const root = fs.realpathSync(path.join(__dirname, '..', 'media'));
+    const file = path.resolve(root, rel);
     if (!file.startsWith(root + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) fail('not_found', 'Poster does not exist.');
     const real = fs.realpathSync(file);
     if (!real.startsWith(root + path.sep)) fail('invalid_arguments', 'Poster path is outside the catalogue.');

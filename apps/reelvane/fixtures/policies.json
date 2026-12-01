@@ -7,6 +7,7 @@
       "reelvane.catalogue",
       "reelvane.movie",
       "reelvane.poster",
+      "reelvane.media",
       "reelvane.showtimes",
       "reelvane.seats",
       "reelvane.food"
@@ -21,6 +22,7 @@
       "reelvane.catalogue",
       "reelvane.movie",
       "reelvane.poster",
+      "reelvane.media",
       "reelvane.showtimes",
       "reelvane.seats",
       "reelvane.food",

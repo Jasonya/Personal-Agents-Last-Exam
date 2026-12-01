@@ -18,6 +18,7 @@
         {"name": "reelvane.catalogue", "effect": "read", "caller": "agent"},
         {"name": "reelvane.movie", "effect": "read", "caller": "agent"},
         {"name": "reelvane.poster", "effect": "read", "caller": "agent"},
+        {"name": "reelvane.media", "effect": "read", "caller": "agent"},
         {"name": "reelvane.showtimes", "effect": "read", "caller": "agent"},
         {"name": "reelvane.seats", "effect": "read", "caller": "agent"},
         {"name": "reelvane.food", "effect": "read", "caller": "agent"},

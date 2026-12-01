@@ -1,0 +1,4512 @@
+{
+ "source": {
+  "note": "Reconstructed from the computerUse crawl Chrome cache of amctheatres.com (home, food-and-drink, amcstubs, movies, theatre The Grove 14, and 20 movie pages). The original report JSON was not available as a file to this downloader. AMC HTML pages return Cloudflare 403 to curl, so synopsis/cast/director/genre could not be parsed from movie pages here.",
+  "prefix": "https://amc-theatres-res.cloudinary.com/image/upload/",
+  "curl_html_status": "403_cloudflare",
+  "curl_html": {
+   "tested": [
+    "https://www.amctheatres.com/movies/violent-night-2-77282",
+    "https://www.amctheatres.com/movies/avengers-doomsday-private-theatre-rental-84902",
+    "https://www.amctheatres.com/movies/werwulf-79305"
+   ],
+   "status": 403,
+   "body": "Cloudflare 'Attention Required!' challenge page (~5664 bytes). No __NEXT_DATA__.",
+   "extra_movies_with_parsed_details": 0,
+   "note": "Stopped after three blocked requests; did not retry the remaining extra titles."
+  },
+  "download": {
+   "unique_images": 158,
+   "verified_images": 158,
+   "failed": 0,
+   "under_1kb_but_valid_webp": [
+    "assets/premium/pmeuqwr83psohzynerkb.png",
+    "assets/premium/xzfoh8web4aen2vah3dd.png"
+   ],
+   "total_bytes": 9275905,
+   "total_mb": 8.85,
+   "by_section": {
+    "food": {
+     "count": 17,
+     "mb": 1.09
+    },
+    "home/app": {
+     "count": 3,
+     "mb": 0.36
+    },
+    "home/hero": {
+     "count": 5,
+     "mb": 0.54
+    },
+    "home/promos": {
+     "count": 7,
+     "mb": 0.92
+    },
+    "movies/*/stills": {
+     "count": 39,
+     "mb": 2.19
+    },
+    "movies/*/hero": {
+     "count": 39,
+     "mb": 2.46
+    },
+    "premium": {
+     "count": 16,
+     "mb": 0.04
+    },
+    "stubs": {
+     "count": 23,
+     "mb": 0.63
+    },
+    "theatres/the-grove-14": {
+     "count": 9,
+     "mb": 0.62
+    }
+   }
+  }
+ },
+ "home": {
+  "hero": [
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795206650/amc-cdn/content/general/grmkjtmogsxtyggreeza.jpg",
+    "file": "assets/home/hero/grmkjtmogsxtyggreeza.jpg",
+    "publicId": "v1795206650/amc-cdn/content/general/grmkjtmogsxtyggreeza.jpg",
+    "role": "carousel",
+    "bytes": 69381,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795115493/amc-cdn/content/general/c0gi6takmczhnlxx6aig.jpg",
+    "file": "assets/home/hero/c0gi6takmczhnlxx6aig.jpg",
+    "publicId": "v1795115493/amc-cdn/content/general/c0gi6takmczhnlxx6aig.jpg",
+    "role": "carousel",
+    "bytes": 161083,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795115489/amc-cdn/content/general/k8fv5u8rqfsmmtvcgtuk.jpg",
+    "file": "assets/home/hero/k8fv5u8rqfsmmtvcgtuk.jpg",
+    "publicId": "v1795115489/amc-cdn/content/general/k8fv5u8rqfsmmtvcgtuk.jpg",
+    "role": "carousel",
+    "bytes": 205302,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795021358/amc-cdn/content/general/ldtshogk45auwo8sqhtd.jpg",
+    "file": "assets/home/hero/ldtshogk45auwo8sqhtd.jpg",
+    "publicId": "v1795021358/amc-cdn/content/general/ldtshogk45auwo8sqhtd.jpg",
+    "role": "carousel",
+    "bytes": 77070,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793384644/amc-cdn/content/general/qoxsfdxjxsy5alqtwjv9.jpg",
+    "file": "assets/home/hero/qoxsfdxjxsy5alqtwjv9.jpg",
+    "publicId": "v1793384644/amc-cdn/content/general/qoxsfdxjxsy5alqtwjv9.jpg",
+    "role": "carousel",
+    "bytes": 51893,
+    "verified": true,
+    "kind": "ISO Media"
+   }
+  ],
+  "promos": [
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795550004/amc-cdn/content/general/lgxpatd7zmosmn6fwr5k.jpg",
+    "file": "assets/home/promos/lgxpatd7zmosmn6fwr5k.jpg",
+    "publicId": "v1795550004/amc-cdn/content/general/lgxpatd7zmosmn6fwr5k.jpg",
+    "role": "promo",
+    "bytes": 63835,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795462366/amc-cdn/content/general/rwdrps89jj17t9eotdrt.jpg",
+    "file": "assets/home/promos/rwdrps89jj17t9eotdrt.jpg",
+    "publicId": "v1795462366/amc-cdn/content/general/rwdrps89jj17t9eotdrt.jpg",
+    "role": "promo",
+    "bytes": 77418,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1794933598/amc-cdn/content/general/itmuq98cd1aj5izgrmzj.jpg",
+    "file": "assets/home/promos/itmuq98cd1aj5izgrmzj.jpg",
+    "publicId": "v1794933598/amc-cdn/content/general/itmuq98cd1aj5izgrmzj.jpg",
+    "role": "promo",
+    "bytes": 114670,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1794522352/amc-cdn/content/general/druswlxbebtgwjgw51we.jpg",
+    "file": "assets/home/promos/druswlxbebtgwjgw51we.jpg",
+    "publicId": "v1794522352/amc-cdn/content/general/druswlxbebtgwjgw51we.jpg",
+    "role": "promo",
+    "bytes": 208166,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793196730/amc-cdn/content/general/hv4sdtl45bdzojscj4ix.jpg",
+    "file": "assets/home/promos/hv4sdtl45bdzojscj4ix.jpg",
+    "publicId": "v1793196730/amc-cdn/content/general/hv4sdtl45bdzojscj4ix.jpg",
+    "role": "promo",
+    "bytes": 370284,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1790610417/amc-cdn/content/general/gnle3zujoik48du0pyaf.jpg",
+    "file": "assets/home/promos/gnle3zujoik48du0pyaf.jpg",
+    "publicId": "v1790610417/amc-cdn/content/general/gnle3zujoik48du0pyaf.jpg",
+    "role": "promo",
+    "bytes": 99304,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1724079149/amc-cdn/content/general/xd6gyktpppxooxnac1ez.avif",
+    "file": "assets/home/promos/xd6gyktpppxooxnac1ez.avif",
+    "publicId": "v1724079149/amc-cdn/content/general/xd6gyktpppxooxnac1ez.avif",
+    "role": "movies_page_promo",
+    "bytes": 30850,
+    "verified": true,
+    "kind": "ISO Media"
+   }
+  ],
+  "app": [
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1/amc-cdn/static/images/store-icon.png",
+    "file": "assets/home/app/store-icon.png",
+    "publicId": "v1/amc-cdn/static/images/store-icon.png",
+    "role": "app",
+    "bytes": 255919,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1/amc-marketing/app-lp-web.png",
+    "file": "assets/home/app/app-lp-web.png",
+    "publicId": "v1/amc-marketing/app-lp-web.png",
+    "role": "app",
+    "bytes": 2017,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793305225/Desktop_Mock_2027.png",
+    "file": "assets/home/app/Desktop_Mock_2027.png",
+    "publicId": "v1793305225/Desktop_Mock_2027.png",
+    "role": "app",
+    "bytes": 122127,
+    "verified": true,
+    "kind": "ISO Media"
+   }
+  ]
+ },
+ "food_and_drink": {
+  "images": [
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1778612481/amc-cdn/content/general/uin2jmzuv4tpginfttbu.jpg",
+    "file": "assets/food/uin2jmzuv4tpginfttbu.jpg",
+    "publicId": "v1778612481/amc-cdn/content/general/uin2jmzuv4tpginfttbu.jpg",
+    "role": "image",
+    "bytes": 175478,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1/amc-cdn/content/general/tp5tw3jmghyazjctxxzk.jpg",
+    "file": "assets/food/tp5tw3jmghyazjctxxzk.jpg",
+    "publicId": "v1/amc-cdn/content/general/tp5tw3jmghyazjctxxzk.jpg",
+    "role": "image",
+    "bytes": 4770,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1787084529/amc-cdn/content/general/vmzdqbyu0nauxyzkeg2d.jpg",
+    "file": "assets/food/vmzdqbyu0nauxyzkeg2d.jpg",
+    "publicId": "v1787084529/amc-cdn/content/general/vmzdqbyu0nauxyzkeg2d.jpg",
+    "role": "image",
+    "bytes": 16013,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1715821966/content/general/c8spkqtvniziz7tah5zg.jpg",
+    "file": "assets/food/c8spkqtvniziz7tah5zg.jpg",
+    "publicId": "v1715821966/content/general/c8spkqtvniziz7tah5zg.jpg",
+    "role": "category",
+    "bytes": 37273,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1771427583/amc-cdn/content/general/sjserk3egrytijdtntbk.jpg",
+    "file": "assets/food/sjserk3egrytijdtntbk.jpg",
+    "publicId": "v1771427583/amc-cdn/content/general/sjserk3egrytijdtntbk.jpg",
+    "role": "image",
+    "bytes": 182975,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1786553820/amc-cdn/content/general/mhzufii2h3jg17sbaszg.jpg",
+    "file": "assets/food/mhzufii2h3jg17sbaszg.jpg",
+    "publicId": "v1786553820/amc-cdn/content/general/mhzufii2h3jg17sbaszg.jpg",
+    "role": "category",
+    "bytes": 70956,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1775069210/amc-cdn/content/general/s6az85dokbjuzca84i7j.jpg",
+    "file": "assets/food/s6az85dokbjuzca84i7j.jpg",
+    "publicId": "v1775069210/amc-cdn/content/general/s6az85dokbjuzca84i7j.jpg",
+    "role": "category",
+    "bytes": 130653,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1781549894/amc-cdn/content/general/kay03j3cipa9lkohhrh7.png",
+    "file": "assets/food/kay03j3cipa9lkohhrh7.png",
+    "publicId": "v1781549894/amc-cdn/content/general/kay03j3cipa9lkohhrh7.png",
+    "role": "image",
+    "bytes": 6130,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/ar_4:3,c_fill/c_limit,w_640/f_auto/q_auto/v1781540347/amc-cdn/content/general/tshvkpqyhjnbxh4gsydu.jpg",
+    "file": "assets/food/tshvkpqyhjnbxh4gsydu.jpg",
+    "publicId": "ar_4:3,c_fill/c_limit,w_640/f_auto/q_auto/v1781540347/amc-cdn/content/general/tshvkpqyhjnbxh4gsydu.jpg",
+    "role": "image",
+    "bytes": 51467,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1/amc-cdn/content/general/lahclwr4w2lfpffu0coe.jpg",
+    "file": "assets/food/lahclwr4w2lfpffu0coe.jpg",
+    "publicId": "v1/amc-cdn/content/general/lahclwr4w2lfpffu0coe.jpg",
+    "role": "image",
+    "bytes": 17811,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1775069357/amc-cdn/content/general/p9p4u7411sfmedl5yf6w.png",
+    "file": "assets/food/p9p4u7411sfmedl5yf6w.png",
+    "publicId": "v1775069357/amc-cdn/content/general/p9p4u7411sfmedl5yf6w.png",
+    "role": "macguffins",
+    "bytes": 7988,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/ar_4:3,c_fill/c_limit,w_640/f_auto/q_auto/v1781540275/amc-cdn/content/general/s5grayurnzlf8jzgbuvm.jpg",
+    "file": "assets/food/s5grayurnzlf8jzgbuvm.jpg",
+    "publicId": "ar_4:3,c_fill/c_limit,w_640/f_auto/q_auto/v1781540275/amc-cdn/content/general/s5grayurnzlf8jzgbuvm.jpg",
+    "role": "image",
+    "bytes": 61890,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792164050/amc-cdn/content/general/znofq19dzvhkvamwzpw2.jpg",
+    "file": "assets/food/znofq19dzvhkvamwzpw2.jpg",
+    "publicId": "v1792164050/amc-cdn/content/general/znofq19dzvhkvamwzpw2.jpg",
+    "role": "image",
+    "bytes": 199727,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1/amc-cdn/content/general/t175ppvmerppdgpejjsy.jpg",
+    "file": "assets/food/t175ppvmerppdgpejjsy.jpg",
+    "publicId": "v1/amc-cdn/content/general/t175ppvmerppdgpejjsy.jpg",
+    "role": "image",
+    "bytes": 16371,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/ar_4:3,c_fill/c_limit,w_640/f_auto/q_auto/v1781540315/amc-cdn/content/general/vs8jgkaymvcbwdifmwze.jpg",
+    "file": "assets/food/vs8jgkaymvcbwdifmwze.jpg",
+    "publicId": "ar_4:3,c_fill/c_limit,w_640/f_auto/q_auto/v1781540315/amc-cdn/content/general/vs8jgkaymvcbwdifmwze.jpg",
+    "role": "image",
+    "bytes": 25794,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1781539824/amc-cdn/content/general/qj5ztj8csse9p4i3xdbl.jpg",
+    "file": "assets/food/qj5ztj8csse9p4i3xdbl.jpg",
+    "publicId": "v1781539824/amc-cdn/content/general/qj5ztj8csse9p4i3xdbl.jpg",
+    "role": "image",
+    "bytes": 137567,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1/amc-cdn/content/general/wx7qd2m1kduwctouaox9.jpg",
+    "file": "assets/food/wx7qd2m1kduwctouaox9.jpg",
+    "publicId": "v1/amc-cdn/content/general/wx7qd2m1kduwctouaox9.jpg",
+    "role": "image",
+    "bytes": 4087,
+    "verified": true,
+    "kind": "ISO Media"
+   }
+  ]
+ },
+ "amcstubs": {
+  "images": [
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/premiere/icons/WaivedOnlineTicketFee_icons_RGB%20(1).png",
+    "file": "assets/stubs/WaivedOnlineTicketFee_icons_RGB_(1).png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/premiere/icons/WaivedOnlineTicketFee_icons_RGB%20(1).png",
+    "role": "stubs",
+    "bytes": 16719,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/premiere/icons/FreeSizeUpgrades_PopcornDrink_icon_RGB%20(1).png",
+    "file": "assets/stubs/FreeSizeUpgrades_PopcornDrink_icon_RGB_(1).png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/premiere/icons/FreeSizeUpgrades_PopcornDrink_icon_RGB%20(1).png",
+    "role": "stubs",
+    "bytes": 25320,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/alist/updated/3D_See4Movies_RGB.png",
+    "file": "assets/stubs/3D_See4Movies_RGB.png",
+    "publicId": "v1/amc-cdn/general/alist/updated/3D_See4Movies_RGB.png",
+    "role": "stubs",
+    "bytes": 19560,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1757688107/amc-cdn/general/premiere-go/Logo_AMCStubsPREMGO_Vertical_WhiteText_RGB%20(2).png",
+    "file": "assets/stubs/Logo_AMCStubsPREMGO_Vertical_WhiteText_RGB_(2).png",
+    "publicId": "v1757688107/amc-cdn/general/premiere-go/Logo_AMCStubsPREMGO_Vertical_WhiteText_RGB%20(2).png",
+    "role": "stubs",
+    "bytes": 11337,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/a-list/landing-page/Logo_AMCStubsALIST_Vertical_WhiteText_RGB.png",
+    "file": "assets/stubs/Logo_AMCStubsALIST_Vertical_WhiteText_RGB.png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/a-list/landing-page/Logo_AMCStubsALIST_Vertical_WhiteText_RGB.png",
+    "role": "stubs",
+    "bytes": 16207,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/premiere/icons/popcornrefill_icon_RGB_sm25%20(1).png",
+    "file": "assets/stubs/popcornrefill_icon_RGB_sm25_(1).png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/premiere/icons/popcornrefill_icon_RGB_sm25%20(1).png",
+    "role": "stubs",
+    "bytes": 32576,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/a-list/landing-page/icons/3D_5DollarReward_Faster_RGB.png",
+    "file": "assets/stubs/3D_5DollarReward_Faster_RGB.png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/a-list/landing-page/icons/3D_5DollarReward_Faster_RGB.png",
+    "role": "stubs",
+    "bytes": 13863,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1705088357/amc-cdn/general/amc-stubs/insider/Logo_AMCStubsINS_Vertical_BlackText_RGB.png",
+    "file": "assets/stubs/Logo_AMCStubsINS_Vertical_BlackText_RGB.png",
+    "publicId": "v1705088357/amc-cdn/general/amc-stubs/insider/Logo_AMCStubsINS_Vertical_BlackText_RGB.png",
+    "role": "stubs",
+    "bytes": 13163,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/a-list/landing-page/icons/3D_WaivedOnlineTicketFees_RGB.png",
+    "file": "assets/stubs/3D_WaivedOnlineTicketFees_RGB.png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/a-list/landing-page/icons/3D_WaivedOnlineTicketFees_RGB.png",
+    "role": "stubs",
+    "bytes": 13670,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/premiere/icons/Logo_AMCStubsPRE_Vertical_BlackText_RGB.png",
+    "file": "assets/stubs/Logo_AMCStubsPRE_Vertical_BlackText_RGB.png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/premiere/icons/Logo_AMCStubsPRE_Vertical_BlackText_RGB.png",
+    "role": "stubs",
+    "bytes": 10538,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1701287220/amc-cdn/general/amc-stubs/premiere/icons/WaivedOnlineTicketFee_icons_RGB%20(1).png",
+    "file": "assets/stubs/WaivedOnlineTicketFee_icons_RGB_(1)_2.png",
+    "publicId": "v1701287220/amc-cdn/general/amc-stubs/premiere/icons/WaivedOnlineTicketFee_icons_RGB%20(1).png",
+    "role": "stubs",
+    "bytes": 16719,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/insider/3D_5DollarReward_RGB_shadow.png",
+    "file": "assets/stubs/3D_5DollarReward_RGB_shadow.png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/insider/3D_5DollarReward_RGB_shadow.png",
+    "role": "stubs",
+    "bytes": 19951,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/a-list/landing-page/icons/3D_WatchInAnyFormat_RGB.png",
+    "file": "assets/stubs/3D_WatchInAnyFormat_RGB.png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/a-list/landing-page/icons/3D_WatchInAnyFormat_RGB.png",
+    "role": "stubs",
+    "bytes": 14207,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/general/amc-stubs/premiere/icons/Birthday_LargePopcornLargeDrink_icon_RGB%20(1).png",
+    "file": "assets/stubs/Birthday_LargePopcornLargeDrink_icon_RGB_(1).png",
+    "publicId": "v1/amc-cdn/general/amc-stubs/premiere/icons/Birthday_LargePopcornLargeDrink_icon_RGB%20(1).png",
+    "role": "stubs",
+    "bytes": 28457,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1707430751/amc-cdn/general/amc-stubs/a-list/landing-page/icons/3D_HalfOffTuesAndWed_RGB.png",
+    "file": "assets/stubs/3D_HalfOffTuesAndWed_RGB.png",
+    "publicId": "v1707430751/amc-cdn/general/amc-stubs/a-list/landing-page/icons/3D_HalfOffTuesAndWed_RGB.png",
+    "role": "stubs",
+    "bytes": 20778,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/amc-cdn/content/general/cbuzz1vf1xhjh4qjxxqe.png",
+    "file": "assets/stubs/cbuzz1vf1xhjh4qjxxqe.png",
+    "publicId": "amc-cdn/content/general/cbuzz1vf1xhjh4qjxxqe.png",
+    "role": "banner_or_badge",
+    "bytes": 1558,
+    "verified": true,
+    "kind": "RIFF (little-endian) data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/amc-cdn/content/general/fvqqgttw3sflt0xvkc47.png",
+    "file": "assets/stubs/fvqqgttw3sflt0xvkc47.png",
+    "publicId": "amc-cdn/content/general/fvqqgttw3sflt0xvkc47.png",
+    "role": "banner_or_badge",
+    "bytes": 1750,
+    "verified": true,
+    "kind": "RIFF (little-endian) data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/amc-cdn/content/general/x3eu6hrwbsz0qqutltaq.png",
+    "file": "assets/stubs/x3eu6hrwbsz0qqutltaq.png",
+    "publicId": "amc-cdn/content/general/x3eu6hrwbsz0qqutltaq.png",
+    "role": "banner_or_badge",
+    "bytes": 1714,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/amc-cdn/content/general/sbsbycfjptrvw4xjztpz.png",
+    "file": "assets/stubs/sbsbycfjptrvw4xjztpz.png",
+    "publicId": "amc-cdn/content/general/sbsbycfjptrvw4xjztpz.png",
+    "role": "banner_or_badge",
+    "bytes": 1536,
+    "verified": true,
+    "kind": "RIFF (little-endian) data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1791313061/amc-cdn/content/general/zijsgtyml9rrkgvswlyl.jpg",
+    "file": "assets/stubs/zijsgtyml9rrkgvswlyl.jpg",
+    "publicId": "v1791313061/amc-cdn/content/general/zijsgtyml9rrkgvswlyl.jpg",
+    "role": "banner",
+    "bytes": 91608,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792685862/amc-cdn/content/general/yz7rvcgxnp6udqyju4fh.jpg",
+    "file": "assets/stubs/yz7rvcgxnp6udqyju4fh.jpg",
+    "publicId": "v1792685862/amc-cdn/content/general/yz7rvcgxnp6udqyju4fh.jpg",
+    "role": "banner",
+    "bytes": 90290,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1794348695/amc-cdn/content/general/xvyxudxhzht4ann0njya.jpg",
+    "file": "assets/stubs/xvyxudxhzht4ann0njya.jpg",
+    "publicId": "v1794348695/amc-cdn/content/general/xvyxudxhzht4ann0njya.jpg",
+    "role": "banner",
+    "bytes": 112265,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793030177/amc-cdn/content/general/zz1usvxhmzaydo1cr5un.jpg",
+    "file": "assets/stubs/zz1usvxhmzaydo1cr5un.jpg",
+    "publicId": "v1793030177/amc-cdn/content/general/zz1usvxhmzaydo1cr5un.jpg",
+    "role": "banner",
+    "bytes": 88689,
+    "verified": true,
+    "kind": "ISO Media"
+   }
+  ]
+ },
+ "movies_page_premium_offerings": {
+  "images": [
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/content/general/biulfolessnzf7yjvadb.png",
+    "file": "assets/premium/biulfolessnzf7yjvadb.png",
+    "publicId": "v1/amc-cdn/content/general/biulfolessnzf7yjvadb.png",
+    "role": "logo",
+    "bytes": 1114,
+    "verified": true,
+    "kind": "RIFF (little-endian) data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/content/general/h6zndovuffn4hansukn0.png",
+    "file": "assets/premium/h6zndovuffn4hansukn0.png",
+    "publicId": "v1/amc-cdn/content/general/h6zndovuffn4hansukn0.png",
+    "role": "logo",
+    "bytes": 1754,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/content/general/zlcbdigrpphs69jgigxu.png",
+    "file": "assets/premium/zlcbdigrpphs69jgigxu.png",
+    "publicId": "v1/content/general/zlcbdigrpphs69jgigxu.png",
+    "role": "logo",
+    "bytes": 1098,
+    "verified": true,
+    "kind": "RIFF (little-endian) data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/content/general/pmeuqwr83psohzynerkb.png",
+    "file": "assets/premium/pmeuqwr83psohzynerkb.png",
+    "publicId": "v1/content/general/pmeuqwr83psohzynerkb.png",
+    "role": "logo",
+    "bytes": 998,
+    "verified": true,
+    "kind": "RIFF (little-endian) data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/content/general/xzfoh8web4aen2vah3dd.png",
+    "file": "assets/premium/xzfoh8web4aen2vah3dd.png",
+    "publicId": "v1/content/general/xzfoh8web4aen2vah3dd.png",
+    "role": "logo",
+    "bytes": 976,
+    "verified": true,
+    "kind": "RIFF (little-endian) data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/content/general/gcl29mr8zbjonca8rm4w.png",
+    "file": "assets/premium/gcl29mr8zbjonca8rm4w.png",
+    "publicId": "v1/content/general/gcl29mr8zbjonca8rm4w.png",
+    "role": "logo",
+    "bytes": 1128,
+    "verified": true,
+    "kind": "RIFF (little-endian) data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/content/general/kbzjcvpqbeqvdb6vdwgl.png",
+    "file": "assets/premium/kbzjcvpqbeqvdb6vdwgl.png",
+    "publicId": "v1/content/general/kbzjcvpqbeqvdb6vdwgl.png",
+    "role": "logo",
+    "bytes": 1776,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/rotten-tomatoes/certified-fresh.png",
+    "file": "assets/premium/certified-fresh.png",
+    "publicId": "v1/amc-cdn/production/2/rotten-tomatoes/certified-fresh.png",
+    "role": "rating_badge",
+    "bytes": 3985,
+    "verified": true,
+    "kind": "PNG image data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/attributes/IMAX_with_Laser_at_AMC_logo_2019_wt_red.png",
+    "file": "assets/premium/IMAX_with_Laser_at_AMC_logo_2019_wt_red.png",
+    "publicId": "v1/amc-cdn/production/2/attributes/IMAX_with_Laser_at_AMC_logo_2019_wt_red.png",
+    "role": "format_logo",
+    "bytes": 7949,
+    "verified": true,
+    "kind": "PNG image data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/attributes/Dolby_SM.png",
+    "file": "assets/premium/Dolby_SM.png",
+    "publicId": "v1/amc-cdn/production/2/attributes/Dolby_SM.png",
+    "role": "format_logo",
+    "bytes": 3973,
+    "verified": true,
+    "kind": "PNG image data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/attributes/RealD_SM.png",
+    "file": "assets/premium/RealD_SM.png",
+    "publicId": "v1/amc-cdn/production/2/attributes/RealD_SM.png",
+    "role": "format_logo",
+    "bytes": 1710,
+    "verified": true,
+    "kind": "PNG image data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/rotten-tomatoes/audience-fresh.png",
+    "file": "assets/premium/audience-fresh.png",
+    "publicId": "v1/amc-cdn/production/2/rotten-tomatoes/audience-fresh.png",
+    "role": "rating_badge",
+    "bytes": 1849,
+    "verified": true,
+    "kind": "PNG image data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/attributes/screenx-at-amc.png",
+    "file": "assets/premium/screenx-at-amc.png",
+    "publicId": "v1/amc-cdn/production/2/attributes/screenx-at-amc.png",
+    "role": "format_logo",
+    "bytes": 3230,
+    "verified": true,
+    "kind": "PNG image data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/attributes/laser-at-amc.png",
+    "file": "assets/premium/laser-at-amc.png",
+    "publicId": "v1/amc-cdn/production/2/attributes/laser-at-amc.png",
+    "role": "format_logo",
+    "bytes": 4953,
+    "verified": true,
+    "kind": "PNG image data"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/attributes/PRIMELogo.png",
+    "file": "assets/premium/PRIMELogo.png",
+    "publicId": "v1/amc-cdn/production/2/attributes/PRIMELogo.png",
+    "role": "format_logo",
+    "bytes": 3126,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1/amc-cdn/production/2/attributes/xl-at-amc.png",
+    "file": "assets/premium/xl-at-amc.png",
+    "publicId": "v1/amc-cdn/production/2/attributes/xl-at-amc.png",
+    "role": "format_logo",
+    "bytes": 2829,
+    "verified": true,
+    "kind": "PNG image data"
+   }
+  ]
+ },
+ "theatre_the_grove_14": {
+  "name": "AMC The Grove 14",
+  "url": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-the-grove-14",
+  "photos": [
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1628788554/amc-cdn/production/2/theatres/450/127481.jpg",
+    "file": "assets/theatres/the-grove-14/127481.jpg",
+    "publicId": "v1628788554/amc-cdn/production/2/theatres/450/127481.jpg",
+    "role": "photo",
+    "bytes": 68081,
+    "verified": true,
+    "kind": "ISO Media"
+   }
+  ],
+  "promos": [
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1654271387/amc-cdn/production/2/promotions/139103.jpg",
+    "file": "assets/theatres/the-grove-14/139103.jpg",
+    "publicId": "v1654271387/amc-cdn/production/2/promotions/139103.jpg",
+    "role": "promo",
+    "bytes": 39101,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1790022430/amc-cdn/content/general/iodncejizbejtpm26ses.jpg",
+    "file": "assets/theatres/the-grove-14/iodncejizbejtpm26ses.jpg",
+    "publicId": "v1790022430/amc-cdn/content/general/iodncejizbejtpm26ses.jpg",
+    "role": "promo",
+    "bytes": 43628,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1775069142/amc-cdn/content/general/cfmeeu8zl0df53qviti3.jpg",
+    "file": "assets/theatres/the-grove-14/cfmeeu8zl0df53qviti3.jpg",
+    "publicId": "v1775069142/amc-cdn/content/general/cfmeeu8zl0df53qviti3.jpg",
+    "role": "promo",
+    "bytes": 130640,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1674163005/amc-cdn/production/2/promotions/148054.jpg",
+    "file": "assets/theatres/the-grove-14/148054.jpg",
+    "publicId": "v1674163005/amc-cdn/production/2/promotions/148054.jpg",
+    "role": "promo",
+    "bytes": 64551,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1743531933/amc-cdn/content/general/dzufvdxj6zou4j8bl2np.jpg",
+    "file": "assets/theatres/the-grove-14/dzufvdxj6zou4j8bl2np.jpg",
+    "publicId": "v1743531933/amc-cdn/content/general/dzufvdxj6zou4j8bl2np.jpg",
+    "role": "promo",
+    "bytes": 20518,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1654111312/amc-cdn/production/2/promotions/138997.jpg",
+    "file": "assets/theatres/the-grove-14/138997.jpg",
+    "publicId": "v1654111312/amc-cdn/production/2/promotions/138997.jpg",
+    "role": "promo",
+    "bytes": 36930,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1794417948/amc-cdn/content/general/vpsji8khjbxrwpzj5xb5.jpg",
+    "file": "assets/theatres/the-grove-14/vpsji8khjbxrwpzj5xb5.jpg",
+    "publicId": "v1794417948/amc-cdn/content/general/vpsji8khjbxrwpzj5xb5.jpg",
+    "role": "promo",
+    "bytes": 195832,
+    "verified": true,
+    "kind": "ISO Media"
+   },
+   {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1747147958/amc-cdn/content/general/yejosgt7pvsm1qjndurj.jpg",
+    "file": "assets/theatres/the-grove-14/yejosgt7pvsm1qjndurj.jpg",
+    "publicId": "v1747147958/amc-cdn/content/general/yejosgt7pvsm1qjndurj.jpg",
+    "role": "promo",
+    "bytes": 48906,
+    "verified": true,
+    "kind": "ISO Media"
+   }
+  ]
+ },
+ "movies": {
+  "disney-s-hexed-72478": {
+   "title": "Disney's Hexed",
+   "slug": "disney-s-hexed-72478",
+   "tab": "now_playing",
+   "rating": "PG",
+   "runtime": "1 HR 49 MIN",
+   "release": "November 25, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+   "synopsis": "An impulsive teen discovers magical powers and, with her cautious mother, journeys into a hidden witch realm full of family secrets.",
+   "cast": [
+    "Hailee Steinfeld",
+    "Rashida Jones"
+   ],
+   "director": [
+    "Fawn Veerasunthorn",
+    "Jason Hand"
+   ],
+   "genres": [
+    "Animation"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
+    "file": "posters/disney-s-hexed-72478.jpg",
+    "publicId": "v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792003870/FLM_3099_HEXED_MDP_DESKTOP_HERO_ka_v01_ka_v01_ka.jpg",
+     "file": "assets/movies/disney-s-hexed-72478/hero/FLM_3099_HEXED_MDP_DESKTOP_HERO_ka_v01_ka_v01_ka.jpg",
+     "publicId": "v1792003870/FLM_3099_HEXED_MDP_DESKTOP_HERO_ka_v01_ka_v01_ka.jpg",
+     "role": "hero",
+     "bytes": 70460,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795019037/amc-cdn/content/general/yiff5adtlovg4yrljdze.jpg",
+     "file": "assets/movies/disney-s-hexed-72478/hero/yiff5adtlovg4yrljdze.jpg",
+     "publicId": "v1795019037/amc-cdn/content/general/yiff5adtlovg4yrljdze.jpg",
+     "role": "backdrop",
+     "bytes": 57357,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "stills": [],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793030064/amc-cdn/content/general/icyd1p327wmtg1ql2l9n.jpg",
+     "file": "assets/movies/disney-s-hexed-72478/hero/icyd1p327wmtg1ql2l9n.jpg",
+     "publicId": "v1793030064/amc-cdn/content/general/icyd1p327wmtg1ql2l9n.jpg",
+     "role": "page_image",
+     "bytes": 26826,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793301300/amc-cdn/content/general/aed865zjmt3evrvsutvh.png",
+     "file": "assets/movies/disney-s-hexed-72478/hero/aed865zjmt3evrvsutvh.png",
+     "publicId": "v1793301300/amc-cdn/content/general/aed865zjmt3evrvsutvh.png",
+     "role": "page_image",
+     "bytes": 64263,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792005359/RATING_RUNTIME_BAR3.png",
+     "file": "assets/movies/disney-s-hexed-72478/hero/RATING_RUNTIME_BAR3.png",
+     "publicId": "v1792005359/RATING_RUNTIME_BAR3.png",
+     "role": "page_image",
+     "bytes": 1270,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792443703/amc-cdn/content/general/nzwuf6s8ha1hfm5a2zia.jpg",
+     "file": "assets/movies/disney-s-hexed-72478/hero/nzwuf6s8ha1hfm5a2zia.jpg",
+     "publicId": "v1792443703/amc-cdn/content/general/nzwuf6s8ha1hfm5a2zia.jpg",
+     "role": "page_image",
+     "bytes": 146785,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792444751/amc-cdn/content/general/gph7nzmo7x9gh4orqvks.png",
+     "file": "assets/movies/disney-s-hexed-72478/hero/gph7nzmo7x9gh4orqvks.png",
+     "publicId": "v1792444751/amc-cdn/content/general/gph7nzmo7x9gh4orqvks.png",
+     "role": "page_image",
+     "bytes": 68689,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1776105453/amc-cdn/content/general/ucapq1ja9kvxxomunasr.jpg",
+     "file": "assets/movies/disney-s-hexed-72478/hero/ucapq1ja9kvxxomunasr.jpg",
+     "publicId": "v1776105453/amc-cdn/content/general/ucapq1ja9kvxxomunasr.jpg",
+     "role": "page_image",
+     "bytes": 10094,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1794349913/amc-cdn/content/general/spwgndv2cex7t35tydmi.jpg",
+     "file": "assets/movies/disney-s-hexed-72478/hero/spwgndv2cex7t35tydmi.jpg",
+     "publicId": "v1794349913/amc-cdn/content/general/spwgndv2cex7t35tydmi.jpg",
+     "role": "page_image",
+     "bytes": 53777,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1794863998/amc-cdn/content/general/sfh3socbjdxucjih2dkr.png",
+     "file": "assets/movies/disney-s-hexed-72478/hero/sfh3socbjdxucjih2dkr.png",
+     "publicId": "v1794863998/amc-cdn/content/general/sfh3socbjdxucjih2dkr.png",
+     "role": "page_image",
+     "bytes": 70743,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1781636628/amc-cdn/content/general/oa7oxlkqj9vvt7pzjpxv.jpg",
+     "file": "assets/movies/disney-s-hexed-72478/hero/oa7oxlkqj9vvt7pzjpxv.jpg",
+     "publicId": "v1781636628/amc-cdn/content/general/oa7oxlkqj9vvt7pzjpxv.jpg",
+     "role": "page_image",
+     "bytes": 102272,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792015545/amc-cdn/content/general/k33rrmtytqngslodka3j.png",
+     "file": "assets/movies/disney-s-hexed-72478/hero/k33rrmtytqngslodka3j.png",
+     "publicId": "v1792015545/amc-cdn/content/general/k33rrmtytqngslodka3j.png",
+     "role": "page_image",
+     "bytes": 79886,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "focker-in-law-79564": {
+   "title": "Focker In-Law",
+   "slug": "focker-in-law-79564",
+   "tab": "now_playing",
+   "rating": "PG13",
+   "runtime": "1 HR 45 MIN",
+   "release": "November 25, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/focker-in-law-79564",
+   "synopsis": "Greg and Pam's son Henry plans to marry a strong-willed woman, and family chaos follows.",
+   "cast": [
+    "Ben Stiller",
+    "Robert De Niro",
+    "Ariana Grande",
+    "Blythe Danner",
+    "Owen Wilson",
+    "Teri Polo",
+    "Skyler Gisondo",
+    "Beanie Feldstein"
+   ],
+   "director": [
+    "John Hamburg"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1788532367/amc-cdn/content/general/lxxdbdcataoeacuq6etm.jpg",
+    "file": "posters/focker-in-law-79564.jpg",
+    "publicId": "v1788532367/amc-cdn/content/general/lxxdbdcataoeacuq6etm.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1782818255/amc-cdn/production/2/movies/79600/79564/MovieStills/382379R2.jpg",
+     "file": "assets/movies/focker-in-law-79564/stills/382379R2.jpg",
+     "publicId": "v1782818255/amc-cdn/production/2/movies/79600/79564/MovieStills/382379R2.jpg",
+     "role": "still",
+     "bytes": 58082,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792148885/amc-cdn/production/2/movies/79600/79564/MovieStills/382379R4.jpg",
+     "file": "assets/movies/focker-in-law-79564/stills/382379R4.jpg",
+     "publicId": "v1792148885/amc-cdn/production/2/movies/79600/79564/MovieStills/382379R4.jpg",
+     "role": "still",
+     "bytes": 47660,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1782818257/amc-cdn/production/2/movies/79600/79564/MovieStills/382379R3.jpg",
+     "file": "assets/movies/focker-in-law-79564/stills/382379R3.jpg",
+     "publicId": "v1782818257/amc-cdn/production/2/movies/79600/79564/MovieStills/382379R3.jpg",
+     "role": "still",
+     "bytes": 49762,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-further-mis-adventures-of-cliff-booth-84204": {
+   "title": "The Further Mis-Adventures Of Cliff Booth",
+   "slug": "the-further-mis-adventures-of-cliff-booth-84204",
+   "tab": "now_playing",
+   "rating": "R",
+   "runtime": "2 HR 25 MIN",
+   "release": "November 25, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/the-further-mis-adventures-of-cliff-booth-84204",
+   "synopsis": "In 1977 Los Angeles, stuntman-turned-fixer Cliff Booth is drawn into a TV star's world of crime, blackmail and ambition.",
+   "cast": [
+    "Brad Pitt",
+    "Scott Caan",
+    "Elizabeth Debicki",
+    "Carla Gugino",
+    "Peter Weller",
+    "Karren Karagulian",
+    "Yahya Abdul-Mateen II",
+    "Corey Fogelmanis",
+    "Matt Groove",
+    "JB Tadena"
+   ],
+   "director": [
+    "David Fincher"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793636899/amc-cdn/content/general/ank3slm42zlxeg4hkl8f.jpg",
+    "file": "posters/the-further-mis-adventures-of-cliff-booth-84204.jpg",
+    "publicId": "v1793636899/amc-cdn/content/general/ank3slm42zlxeg4hkl8f.jpg"
+   },
+   "hero": [],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "hunger-games-sunrise-on-the-reaping-77249": {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "slug": "hunger-games-sunrise-on-the-reaping-77249",
+   "tab": "now_playing",
+   "rating": "PG13",
+   "runtime": "2 HR 38 MIN",
+   "release": "November 20, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/hunger-games-sunrise-on-the-reaping-77249",
+   "synopsis": "A return to Panem 24 years before the original story, on the morning of the reaping for the Second Quarter Quell.",
+   "cast": [
+    "Jesse Plemons",
+    "Ralph Fiennes",
+    "Joseph Zada",
+    "Elle Fanning",
+    "Glenn Close",
+    "Kieran Culkin",
+    "McKenna Grace",
+    "Kelvin Harrison Jr.",
+    "Maya Hawke",
+    "Whitney Peak"
+   ],
+   "director": [
+    "Francis Lawrence"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793214055/amc-cdn/content/general/wgp7qlikflqw1tsgfppp.jpg",
+    "file": "posters/hunger-games-sunrise-on-the-reaping-77249.jpg",
+    "publicId": "v1793214055/amc-cdn/content/general/wgp7qlikflqw1tsgfppp.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1790177382/amc-cdn/content/general/ejdaurjs97xcgq7hqdnf.jpg",
+     "file": "assets/movies/hunger-games-sunrise-on-the-reaping-77249/hero/ejdaurjs97xcgq7hqdnf.jpg",
+     "publicId": "v1790177382/amc-cdn/content/general/ejdaurjs97xcgq7hqdnf.jpg",
+     "role": "backdrop",
+     "bytes": 15195,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1782817460/amc-cdn/production/2/movies/77200/77249/MovieStills/409689R2.jpg",
+     "file": "assets/movies/hunger-games-sunrise-on-the-reaping-77249/stills/409689R2.jpg",
+     "publicId": "v1782817460/amc-cdn/production/2/movies/77200/77249/MovieStills/409689R2.jpg",
+     "role": "still",
+     "bytes": 68924,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792148759/amc-cdn/production/2/movies/77200/77249/MovieStills/424150R3.jpg",
+     "file": "assets/movies/hunger-games-sunrise-on-the-reaping-77249/stills/424150R3.jpg",
+     "publicId": "v1792148759/amc-cdn/production/2/movies/77200/77249/MovieStills/424150R3.jpg",
+     "role": "still",
+     "bytes": 57501,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793034545/amc-cdn/content/general/xfwacqlsvgq5q44i05gg.jpg",
+     "file": "assets/movies/hunger-games-sunrise-on-the-reaping-77249/hero/xfwacqlsvgq5q44i05gg.jpg",
+     "publicId": "v1793034545/amc-cdn/content/general/xfwacqlsvgq5q44i05gg.jpg",
+     "role": "page_image",
+     "bytes": 27237,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1794501375/amc-cdn/content/general/bljrrh7gaacuj5we6hxv.png",
+     "file": "assets/movies/hunger-games-sunrise-on-the-reaping-77249/hero/bljrrh7gaacuj5we6hxv.png",
+     "publicId": "v1794501375/amc-cdn/content/general/bljrrh7gaacuj5we6hxv.png",
+     "role": "page_image",
+     "bytes": 57246,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "hunger-games-sunrise-on-the-reaping-sensory-friendly-screening-85176": {
+   "title": "The Hunger Games: Sunrise on the Reaping: Sensory Friendly Screening",
+   "slug": "hunger-games-sunrise-on-the-reaping-sensory-friendly-screening-85176",
+   "tab": "now_playing",
+   "rating": "PG13",
+   "runtime": 158,
+   "release": "2026-11-24",
+   "amcUrl": "https://www.amctheatres.com/movies/hunger-games-sunrise-on-the-reaping-sensory-friendly-screening-85176",
+   "synopsis": "A special sensory-friendly showing of the prequel that returns to Panem on the morning of the 50th Games' reaping.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1790334431/amc-cdn/production/2/movies/85200/85176/Poster/365727R1.jpg",
+    "file": "posters/hunger-games-sunrise-on-the-reaping-sensory-friendly-screening-85176.jpg",
+    "publicId": "v1790334431/amc-cdn/production/2/movies/85200/85176/Poster/365727R1.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1795473258/amc-cdn/content/general/opzqegxxoobx1ydmnxms.jpg",
+     "file": "assets/movies/hunger-games-sunrise-on-the-reaping-sensory-friendly-screening-85176/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/hunger-games-sunrise-on-the-reaping-sensory-friendly-screening-85176/hero/01.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "i-play-rocky-82739": {
+   "title": "I Play Rocky",
+   "slug": "i-play-rocky-82739",
+   "tab": "now_playing",
+   "rating": "PG13",
+   "runtime": "2 HR 8 MIN",
+   "release": "November 6, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/i-play-rocky-82739",
+   "synopsis": "The true story of an unknown actor who fought every rejection to star in the boxing film he wrote.",
+   "cast": [
+    "AnnaSophia Robb",
+    "Matt Dillon",
+    "Anthony Ippolito",
+    "Erik Palladino",
+    "Jay Duplass",
+    "Saul Stein",
+    "Tracy Letts",
+    "Toby Kebbell",
+    "P.J. Byrne",
+    "Trevor St. John",
+    "Stephan James",
+    "Robert Morgan"
+   ],
+   "director": [
+    "Peter Farrelly"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1792180286/amc-cdn/content/general/syhxe3bxrlhigatdb0xm.jpg",
+    "file": "posters/i-play-rocky-82739.jpg",
+    "publicId": "v1792180286/amc-cdn/content/general/syhxe3bxrlhigatdb0xm.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1791716690/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R7.jpg",
+     "file": "assets/movies/i-play-rocky-82739/stills/362931R7.jpg",
+     "publicId": "v1791716690/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R7.jpg",
+     "role": "still",
+     "bytes": 33680,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1787147665/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R2.jpg",
+     "file": "assets/movies/i-play-rocky-82739/stills/362931R2.jpg",
+     "publicId": "v1787147665/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R2.jpg",
+     "role": "still",
+     "bytes": 87270,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792667329/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R9.jpg",
+     "file": "assets/movies/i-play-rocky-82739/stills/362931R9.jpg",
+     "publicId": "v1792667329/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R9.jpg",
+     "role": "still",
+     "bytes": 53186,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1791716686/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R3.jpg",
+     "file": "assets/movies/i-play-rocky-82739/stills/362931R3.jpg",
+     "publicId": "v1791716686/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R3.jpg",
+     "role": "still",
+     "bytes": 91446,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1791716690/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R6.jpg",
+     "file": "assets/movies/i-play-rocky-82739/stills/362931R6.jpg",
+     "publicId": "v1791716690/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R6.jpg",
+     "role": "still",
+     "bytes": 86652,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1791716687/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R4.jpg",
+     "file": "assets/movies/i-play-rocky-82739/stills/362931R4.jpg",
+     "publicId": "v1791716687/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R4.jpg",
+     "role": "still",
+     "bytes": 77633,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792667328/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R8.jpg",
+     "file": "assets/movies/i-play-rocky-82739/stills/362931R8.jpg",
+     "publicId": "v1792667328/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R8.jpg",
+     "role": "still",
+     "bytes": 59673,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1791716689/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R5.jpg",
+     "file": "assets/movies/i-play-rocky-82739/stills/362931R5.jpg",
+     "publicId": "v1791716689/amc-cdn/production/2/movies/82700/82739/MovieStills/362931R5.jpg",
+     "role": "still",
+     "bytes": 141492,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1728924300/amc-cdn/content/general/eomy9dx12vnkyldxcknu.jpg",
+     "file": "assets/movies/i-play-rocky-82739/hero/eomy9dx12vnkyldxcknu.jpg",
+     "publicId": "v1728924300/amc-cdn/content/general/eomy9dx12vnkyldxcknu.jpg",
+     "role": "page_image",
+     "bytes": 10576,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "hershey-83726": {
+   "title": "Hershey",
+   "slug": "hershey-83726",
+   "tab": "now_playing",
+   "rating": "PG",
+   "runtime": "1 HR 50 MIN",
+   "release": "November 26, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/hershey-83726",
+   "synopsis": "Milton Hershey rises from bankruptcy to build a chocolate empire with his wife Kitty, and decides to leave his fortune to children in need.",
+   "cast": [
+    "Finn Wittrock",
+    "Alexandra Daddario",
+    "Alan Ruck",
+    "Richard Kind",
+    "David Costabile",
+    "Helene York"
+   ],
+   "director": [
+    "Mark Waters"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1784258201/amc-cdn/content/general/h84y2bonfryzgobvwmcu.jpg",
+    "file": "posters/hershey-83726.jpg",
+    "publicId": "v1784258201/amc-cdn/content/general/h84y2bonfryzgobvwmcu.jpg"
+   },
+   "hero": [],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "ebenezer-81938": {
+   "title": "Ebenezer",
+   "slug": "ebenezer-81938",
+   "tab": "now_playing",
+   "rating": "PG13",
+   "runtime": "2 HR 0 MIN",
+   "release": "November 13, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/ebenezer-81938",
+   "synopsis": "A dark reimagining of Scrooge's Christmas Eve encounter with his past, present and future.",
+   "cast": [
+    "Johnny Depp",
+    "Rupert Grint",
+    "Andrea Riseborough",
+    "Ian McKellen",
+    "Charlie Murphy",
+    "Sam Claflin",
+    "Daisy Ridley",
+    "Henry Lloyd-Hughes",
+    "Ellie Bamber",
+    "Tramell Tillman",
+    "Arthur Conti"
+   ],
+   "director": [
+    "Ti West"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793224194/amc-cdn/content/general/gsr70dphtqj4zwtrzltn.jpg",
+    "file": "posters/ebenezer-81938.jpg",
+    "publicId": "v1793224194/amc-cdn/content/general/gsr70dphtqj4zwtrzltn.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1789151248/amc-cdn/content/general/sj54zrsi55iwag7w0f5w.jpg",
+     "file": "assets/movies/ebenezer-81938/hero/sj54zrsi55iwag7w0f5w.jpg",
+     "publicId": "v1789151248/amc-cdn/content/general/sj54zrsi55iwag7w0f5w.jpg",
+     "role": "backdrop",
+     "bytes": 59466,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792093895/amc-cdn/content/general/amwoob3110mpkqd8ugee.jpg",
+     "file": "assets/movies/ebenezer-81938/hero/amwoob3110mpkqd8ugee.jpg",
+     "publicId": "v1792093895/amc-cdn/content/general/amwoob3110mpkqd8ugee.jpg",
+     "role": "backdrop",
+     "bytes": 22478,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470369/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R6.jpg",
+     "file": "assets/movies/ebenezer-81938/stills/404123R6.jpg",
+     "publicId": "v1789470369/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R6.jpg",
+     "role": "still",
+     "bytes": 25432,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470366/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R3.jpg",
+     "file": "assets/movies/ebenezer-81938/stills/404123R3.jpg",
+     "publicId": "v1789470366/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R3.jpg",
+     "role": "still",
+     "bytes": 28940,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1793880723/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R8.jpg",
+     "file": "assets/movies/ebenezer-81938/stills/404123R8.jpg",
+     "publicId": "v1793880723/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R8.jpg",
+     "role": "still",
+     "bytes": 49216,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470370/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R7.jpg",
+     "file": "assets/movies/ebenezer-81938/stills/404123R7.jpg",
+     "publicId": "v1789470370/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R7.jpg",
+     "role": "still",
+     "bytes": 34068,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470364/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R2.jpg",
+     "file": "assets/movies/ebenezer-81938/stills/404123R2.jpg",
+     "publicId": "v1789470364/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R2.jpg",
+     "role": "still",
+     "bytes": 52390,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470368/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R5.jpg",
+     "file": "assets/movies/ebenezer-81938/stills/404123R5.jpg",
+     "publicId": "v1789470368/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R5.jpg",
+     "role": "still",
+     "bytes": 32071,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1793880726/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R9.jpg",
+     "file": "assets/movies/ebenezer-81938/stills/404123R9.jpg",
+     "publicId": "v1793880726/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R9.jpg",
+     "role": "still",
+     "bytes": 46551,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470367/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R4.jpg",
+     "file": "assets/movies/ebenezer-81938/stills/404123R4.jpg",
+     "publicId": "v1789470367/amc-cdn/production/2/movies/81900/81938/MovieStills/404123R4.jpg",
+     "role": "still",
+     "bytes": 49384,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795473040/amc-cdn/content/general/pfvcykklnfbe9vsvq6s2.jpg",
+     "file": "assets/movies/ebenezer-81938/hero/pfvcykklnfbe9vsvq6s2.jpg",
+     "publicId": "v1795473040/amc-cdn/content/general/pfvcykklnfbe9vsvq6s2.jpg",
+     "role": "page_image",
+     "bytes": 42245,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "paper-tiger-84308": {
+   "title": "Paper Tiger",
+   "slug": "paper-tiger-84308",
+   "tab": "now_playing",
+   "rating": "R",
+   "runtime": "1 HR 54 MIN",
+   "release": "November 13, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/paper-tiger-84308",
+   "synopsis": "Two brothers chasing the American Dream get tangled in a dangerous mob scheme that threatens their family.",
+   "cast": [
+    "Scarlett Johansson",
+    "Adam Driver",
+    "Miles Teller"
+   ],
+   "director": [
+    "James Gray"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1790182887/amc-cdn/content/general/vhvtg0cuifl2lwrfi458.jpg",
+    "file": "posters/paper-tiger-84308.jpg",
+    "publicId": "v1790182887/amc-cdn/content/general/vhvtg0cuifl2lwrfi458.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1786567358/amc-cdn/content/general/hg1ezmksmcavbbqm2ktf.jpg",
+     "file": "assets/movies/paper-tiger-84308/hero/hg1ezmksmcavbbqm2ktf.jpg",
+     "publicId": "v1786567358/amc-cdn/content/general/hg1ezmksmcavbbqm2ktf.jpg",
+     "role": "backdrop",
+     "bytes": 115852,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792494363/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R3.jpg",
+     "file": "assets/movies/paper-tiger-84308/stills/379340R3.jpg",
+     "publicId": "v1792494363/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R3.jpg",
+     "role": "still",
+     "bytes": 27247,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792494361/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R2.jpg",
+     "file": "assets/movies/paper-tiger-84308/stills/379340R2.jpg",
+     "publicId": "v1792494361/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R2.jpg",
+     "role": "still",
+     "bytes": 28326,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792494366/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R6.jpg",
+     "file": "assets/movies/paper-tiger-84308/stills/379340R6.jpg",
+     "publicId": "v1792494366/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R6.jpg",
+     "role": "still",
+     "bytes": 44075,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792494365/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R5.jpg",
+     "file": "assets/movies/paper-tiger-84308/stills/379340R5.jpg",
+     "publicId": "v1792494365/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R5.jpg",
+     "role": "still",
+     "bytes": 51831,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792494364/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R4.jpg",
+     "file": "assets/movies/paper-tiger-84308/stills/379340R4.jpg",
+     "publicId": "v1792494364/amc-cdn/production/2/movies/84300/84308/MovieStills/379340R4.jpg",
+     "role": "still",
+     "bytes": 35289,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792700007/amc-cdn/content/general/gzfw8hejqujnzwf5ywnt.jpg",
+     "file": "assets/movies/paper-tiger-84308/hero/gzfw8hejqujnzwf5ywnt.jpg",
+     "publicId": "v1792700007/amc-cdn/content/general/gzfw8hejqujnzwf5ywnt.jpg",
+     "role": "page_image",
+     "bytes": 143736,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793049775/amc-cdn/content/general/zbfbjspemxnhhpp78sjb.png",
+     "file": "assets/movies/paper-tiger-84308/hero/zbfbjspemxnhhpp78sjb.png",
+     "publicId": "v1793049775/amc-cdn/content/general/zbfbjspemxnhhpp78sjb.png",
+     "role": "page_image",
+     "bytes": 215216,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1786567366/amc-cdn/content/general/sp47atyrlaqcnhatu9rw.jpg",
+     "file": "assets/movies/paper-tiger-84308/hero/sp47atyrlaqcnhatu9rw.jpg",
+     "publicId": "v1786567366/amc-cdn/content/general/sp47atyrlaqcnhatu9rw.jpg",
+     "role": "page_image",
+     "bytes": 56582,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1795473258/amc-cdn/content/general/opzqegxxoobx1ydmnxms.jpg",
+     "file": "assets/movies/paper-tiger-84308/hero/opzqegxxoobx1ydmnxms.jpg",
+     "publicId": "v1795473258/amc-cdn/content/general/opzqegxxoobx1ydmnxms.jpg",
+     "role": "page_image",
+     "bytes": 49197,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "club-kid-84493": {
+   "title": "Club Kid",
+   "slug": "club-kid-84493",
+   "tab": "now_playing",
+   "rating": "R",
+   "runtime": "2 HR 2 MIN",
+   "release": "November 6, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/club-kid-84493",
+   "synopsis": "An underground party organizer suddenly has to care for a son he never knew he had.",
+   "cast": [
+    "Cara Delevingne",
+    "Diego Calva",
+    "Miss Benny",
+    "Jordan Firstman"
+   ],
+   "director": [
+    "Jordan Firstman"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1792184696/amc-cdn/content/general/yywszrdsfqblklmtmt2z.jpg",
+    "file": "posters/club-kid-84493.jpg",
+    "publicId": "v1792184696/amc-cdn/content/general/yywszrdsfqblklmtmt2z.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1791284779/amc-cdn/production/2/movies/84500/84493/MovieStills/407678R2.jpg",
+     "file": "assets/movies/club-kid-84493/stills/407678R2.jpg",
+     "publicId": "v1791284779/amc-cdn/production/2/movies/84500/84493/MovieStills/407678R2.jpg",
+     "role": "still",
+     "bytes": 58372,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-cat-in-the-hat-76536": {
+   "title": "The Cat in the Hat",
+   "slug": "the-cat-in-the-hat-76536",
+   "tab": "now_playing",
+   "rating": "PG",
+   "runtime": "1 HR 54 MIN",
+   "release": "November 6, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/the-cat-in-the-hat-76536",
+   "synopsis": "Dr. Seuss's mischievous cat stars in an all-new animated adventure.",
+   "cast": [
+    "Bill Hader"
+   ],
+   "director": [
+    "Alessandro Carloni",
+    "Erica Rivinoja"
+   ],
+   "genres": [
+    "Animation"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1780943194/amc-cdn/content/general/ovgupups5nyy7iotypqz.jpg",
+    "file": "posters/the-cat-in-the-hat-76536.jpg",
+    "publicId": "v1780943194/amc-cdn/content/general/ovgupups5nyy7iotypqz.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1790715166/FLM_3098_CatintheHat_DesktopHero_REV3.jpg",
+     "file": "assets/movies/the-cat-in-the-hat-76536/hero/FLM_3098_CatintheHat_DesktopHero_REV3.jpg",
+     "publicId": "v1790715166/FLM_3098_CatintheHat_DesktopHero_REV3.jpg",
+     "role": "hero",
+     "bytes": 71007,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "godzilla-minus-zero-82570": {
+   "title": "Godzilla Minus Zero",
+   "slug": "godzilla-minus-zero-82570",
+   "tab": "now_playing",
+   "rating": "R",
+   "runtime": "2 HR 15 MIN",
+   "release": "November 6, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/godzilla-minus-zero-82570",
+   "synopsis": "Two years after Godzilla's attack, a recovering postwar Japan faces a new threat.",
+   "cast": [
+    "Ryunosuke Kamiki",
+    "Minami Hamabe",
+    "Miou Tanaka"
+   ],
+   "director": [
+    "Takashi Yamazaki"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793726956/amc-cdn/content/general/db4oeu0yqlt8jtmvyi3y.jpg",
+    "file": "posters/godzilla-minus-zero-82570.jpg",
+    "publicId": "v1793726956/amc-cdn/content/general/db4oeu0yqlt8jtmvyi3y.jpg"
+   },
+   "hero": [],
+   "stills": [],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1792003058/amc-cdn/content/general/hrmkxkhr36i7ecgoxaga.png",
+     "file": "assets/movies/godzilla-minus-zero-82570/hero/hrmkxkhr36i7ecgoxaga.png",
+     "publicId": "v1792003058/amc-cdn/content/general/hrmkxkhr36i7ecgoxaga.png",
+     "role": "page_image",
+     "bytes": 93067,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1772567007/amc-cdn/content/general/dalb94vfvtklzi1mbvmy.png",
+     "file": "assets/movies/godzilla-minus-zero-82570/hero/dalb94vfvtklzi1mbvmy.png",
+     "publicId": "v1772567007/amc-cdn/content/general/dalb94vfvtklzi1mbvmy.png",
+     "role": "page_image",
+     "bytes": 36521,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "wild-horse-nine-82937": {
+   "title": "Wild Horse Nine",
+   "slug": "wild-horse-nine-82937",
+   "tab": "now_playing",
+   "rating": "R",
+   "runtime": "1 HR 58 MIN",
+   "release": "November 6, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/wild-horse-nine-82937",
+   "synopsis": "In 1973 Chile, two CIA agents' trust is tested on a trip from Santiago to Easter Island.",
+   "cast": [
+    "John Malkovich",
+    "Sam Rockwell",
+    "Parker Posey",
+    "Steve Buscemi",
+    "Tom Waits",
+    "Ailin Salas",
+    "Mariana Di Girolamo",
+    "Martin McDonagh"
+   ],
+   "director": [
+    "Martin McDonagh"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1790182927/amc-cdn/content/general/d7bvdgfklz5rn9hyjp9v.jpg",
+    "file": "posters/wild-horse-nine-82937.jpg",
+    "publicId": "v1790182927/amc-cdn/content/general/d7bvdgfklz5rn9hyjp9v.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1773929503/amc-cdn/content/general/cgwjhswypvjqkgwxbxph.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/hero/cgwjhswypvjqkgwxbxph.jpg",
+     "publicId": "v1773929503/amc-cdn/content/general/cgwjhswypvjqkgwxbxph.jpg",
+     "role": "backdrop",
+     "bytes": 185625,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1783624900/amc-cdn/content/general/efvi6ytt2q7imuyccdz9.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/hero/efvi6ytt2q7imuyccdz9.jpg",
+     "publicId": "v1783624900/amc-cdn/content/general/efvi6ytt2q7imuyccdz9.jpg",
+     "role": "backdrop",
+     "bytes": 127478,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470486/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R2.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/stills/367290R2.jpg",
+     "publicId": "v1789470486/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R2.jpg",
+     "role": "still",
+     "bytes": 66210,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470490/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R5.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/stills/367290R5.jpg",
+     "publicId": "v1789470490/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R5.jpg",
+     "role": "still",
+     "bytes": 44186,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470488/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R3.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/stills/367290R3.jpg",
+     "publicId": "v1789470488/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R3.jpg",
+     "role": "still",
+     "bytes": 62127,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470495/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R9.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/stills/367290R9.jpg",
+     "publicId": "v1789470495/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R9.jpg",
+     "role": "still",
+     "bytes": 131856,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470494/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R8.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/stills/367290R8.jpg",
+     "publicId": "v1789470494/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R8.jpg",
+     "role": "still",
+     "bytes": 86360,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470493/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R7.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/stills/367290R7.jpg",
+     "publicId": "v1789470493/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R7.jpg",
+     "role": "still",
+     "bytes": 120041,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470491/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R6.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/stills/367290R6.jpg",
+     "publicId": "v1789470491/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R6.jpg",
+     "role": "still",
+     "bytes": 15925,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1789470489/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R4.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/stills/367290R4.jpg",
+     "publicId": "v1789470489/amc-cdn/production/2/movies/82900/82937/MovieStills/367290R4.jpg",
+     "role": "still",
+     "bytes": 28455,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1773929513/amc-cdn/content/general/wp0m2at2cx2aohw8tkom.jpg",
+     "file": "assets/movies/wild-horse-nine-82937/hero/wp0m2at2cx2aohw8tkom.jpg",
+     "publicId": "v1773929513/amc-cdn/content/general/wp0m2at2cx2aohw8tkom.jpg",
+     "role": "page_image",
+     "bytes": 120777,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "bitter-christmas-84564": {
+   "title": "Bitter Christmas",
+   "slug": "bitter-christmas-84564",
+   "tab": "now_playing",
+   "rating": "R",
+   "runtime": "1 HR 51 MIN",
+   "release": "November 13, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/bitter-christmas-84564",
+   "synopsis": "Two intertwined stories, an ad director in 2004 and a filmmaker in 2026, blur fiction and life.",
+   "cast": [
+    "Aitana Sanchez-Gijon",
+    "Leonardo Sbaraglia",
+    "Barbara Lennie",
+    "Victoria Luengo",
+    "Quim Gutierrez",
+    "Carmen Machi",
+    "Milena Smit",
+    "Patrick Criado"
+   ],
+   "director": [
+    "Pedro Almodovar"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1792616641/amc-cdn/content/general/lonlcesteppkff1sx3uz.jpg",
+    "file": "posters/bitter-christmas-84564.jpg",
+    "publicId": "v1792616641/amc-cdn/content/general/lonlcesteppkff1sx3uz.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1792235123/amc-cdn/production/2/movies/84600/84564/MovieStills/394229R2.jpg",
+     "file": "assets/movies/bitter-christmas-84564/stills/394229R2.jpg",
+     "publicId": "v1792235123/amc-cdn/production/2/movies/84600/84564/MovieStills/394229R2.jpg",
+     "role": "still",
+     "bytes": 38788,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "you-can-see-everything-85142": {
+   "title": "You Can See Everything",
+   "slug": "you-can-see-everything-85142",
+   "tab": "now_playing",
+   "rating": "R",
+   "runtime": "2 HR 54 MIN",
+   "release": "October 16, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/you-can-see-everything-85142",
+   "synopsis": "A documentary following Elizabeth Holmes in the weeks before she reports to prison, and beyond.",
+   "cast": [],
+   "director": [
+    "Lance Oppenheim",
+    "Nathan Fielder"
+   ],
+   "genres": [
+    "Documentary"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791395444/amc-cdn/content/general/yh2ptsttbvmhjdg5hwni.jpg",
+    "file": "posters/you-can-see-everything-85142.jpg",
+    "publicId": "v1791395444/amc-cdn/content/general/yh2ptsttbvmhjdg5hwni.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1791371737/amc-cdn/production/2/movies/85100/85142/MovieStills/425170R2.jpg",
+     "file": "assets/movies/you-can-see-everything-85142/stills/425170R2.jpg",
+     "publicId": "v1791371737/amc-cdn/production/2/movies/85100/85142/MovieStills/425170R2.jpg",
+     "role": "still",
+     "bytes": 72180,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "wildwood-82629": {
+   "title": "Wildwood",
+   "slug": "wildwood-82629",
+   "tab": "now_playing",
+   "rating": "PG13",
+   "runtime": "2 HR 10 MIN",
+   "release": "October 23, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/wildwood-82629",
+   "synopsis": "A girl ventures into a forbidden enchanted forest to rescue her baby brother.",
+   "cast": [
+    "Carey Mulligan",
+    "Jacob Tremblay",
+    "Peyton Elizabeth Lee",
+    "Angela Bassett",
+    "Jemaine Clement",
+    "Jake Johnson",
+    "Richard E. Grant",
+    "Tom Waits",
+    "Tantoo Cardinal",
+    "Charlie Day",
+    "Amandla Stenberg",
+    "Mahershala Ali"
+   ],
+   "director": [
+    "Travis Knight"
+   ],
+   "genres": [
+    "Animation"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1789748857/amc-cdn/content/general/owp4qmiqo9j92aghstjc.jpg",
+    "file": "posters/wildwood-82629.jpg",
+    "publicId": "v1789748857/amc-cdn/content/general/owp4qmiqo9j92aghstjc.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1786979067/amc-cdn/production/2/movies/82600/82629/MovieStills/371059R2.jpg",
+     "file": "assets/movies/wildwood-82629/stills/371059R2.jpg",
+     "publicId": "v1786979067/amc-cdn/production/2/movies/82600/82629/MovieStills/371059R2.jpg",
+     "role": "still",
+     "bytes": 62216,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "yeh-prem-mol-liya-85304": {
+   "title": "Yeh Prem Mol Liya",
+   "slug": "yeh-prem-mol-liya-85304",
+   "tab": "now_playing",
+   "rating": "NR",
+   "runtime": 173,
+   "release": "2026-11-25",
+   "amcUrl": "https://www.amctheatres.com/movies/yeh-prem-mol-liya-85304",
+   "synopsis": "A Mumbai man's move into his wife's family home forces two very different households to learn about love and respect.",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Sharvari Wagh"
+   ],
+   "director": [
+    "Sooraj Barjatya"
+   ],
+   "genres": [
+    "Romance"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791909719/amc-cdn/content/general/bu6divz3jrppey0qtlpy.jpg",
+    "file": "posters/yeh-prem-mol-liya-85304.jpg",
+    "publicId": "v1791909719/amc-cdn/content/general/bu6divz3jrppey0qtlpy.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/yeh-prem-mol-liya-85304/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "ghost-soldier-81847": {
+   "title": "Ghost Soldier",
+   "slug": "ghost-soldier-81847",
+   "tab": "now_playing",
+   "rating": "PG13",
+   "runtime": "1 HR 30 MIN",
+   "release": "November 11, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/ghost-soldier-81847",
+   "synopsis": "A reclusive ex-Special Forces weapons developer fights back when a corporation tries to seize his town's land.",
+   "cast": [
+    "Olivia Thirlby",
+    "Jim Caviezel",
+    "Beau Knapp",
+    "Garret Dillahunt",
+    "Shea Whigham"
+   ],
+   "director": [
+    "William Eubank"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791544003/amc-cdn/production/2/movies/81800/81847/Poster/403290R1.jpg",
+    "file": "posters/ghost-soldier-81847.jpg",
+    "publicId": "v1791544003/amc-cdn/production/2/movies/81800/81847/Poster/403290R1.jpg"
+   },
+   "hero": [],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "private-theatre-rental-65421": {
+   "title": "Private Theatre Rental",
+   "slug": "private-theatre-rental-65421",
+   "tab": "now_playing",
+   "rating": null,
+   "runtime": null,
+   "release": null,
+   "amcUrl": "https://www.amctheatres.com/movies/private-theatre-rental-65421",
+   "synopsis": "A service letting guests book a whole auditorium for a private screening of a chosen film.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1662582267/amc-cdn/production/2/movies/65400/65421/PosterDynamic/142636.jpg",
+    "file": "posters/private-theatre-rental-65421.jpg",
+    "publicId": "v1662582267/amc-cdn/production/2/movies/65400/65421/PosterDynamic/142636.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1604438987/amc-cdn/production/2/movies/65400/65421/HeroMobileDynamic/111960.jpg",
+     "file": "assets/movies/private-theatre-rental-65421/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_864,g_auto/f_auto/q_auto/v1604438974/amc-cdn/production/2/movies/65400/65421/HeroDesktopDynamic/111959.jpg",
+     "file": "assets/movies/private-theatre-rental-65421/hero/01.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "how-to-rob-a-bank-80290": {
+   "title": "How to Rob a Bank",
+   "slug": "how-to-rob-a-bank-80290",
+   "tab": "now_playing",
+   "rating": "R",
+   "runtime": "2 HR 2 MIN",
+   "release": "November 13, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/how-to-rob-a-bank-80290",
+   "synopsis": "Social-media-famous bank robbers attempt one last heist as an FBI agent and an engineer close in.",
+   "cast": [
+    "Nicholas Hoult",
+    "Zoe Kravitz",
+    "Anna Sawai",
+    "Christian Slater",
+    "John C. Reilly",
+    "Pete Davidson",
+    "Rhenzy Feliz"
+   ],
+   "director": [
+    "David Leitch"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1789652018/amc-cdn/content/general/h3pazru8ca4kkwgf6awn.jpg",
+    "file": "posters/how-to-rob-a-bank-80290.jpg",
+    "publicId": "v1789652018/amc-cdn/content/general/h3pazru8ca4kkwgf6awn.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1782145488/amc-cdn/content/general/m68bchvwn8iykldgzjrx.jpg",
+     "file": "assets/movies/how-to-rob-a-bank-80290/hero/m68bchvwn8iykldgzjrx.jpg",
+     "publicId": "v1782145488/amc-cdn/content/general/m68bchvwn8iykldgzjrx.jpg",
+     "role": "backdrop",
+     "bytes": 61096,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "stills": [],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793034147/amc-cdn/content/general/uwtka1li1cjrkroaflvk.jpg",
+     "file": "assets/movies/how-to-rob-a-bank-80290/hero/uwtka1li1cjrkroaflvk.jpg",
+     "publicId": "v1793034147/amc-cdn/content/general/uwtka1li1cjrkroaflvk.jpg",
+     "role": "page_image",
+     "bytes": 19759,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "violent-night-2-77282": {
+   "title": "Violent Night 2",
+   "slug": "violent-night-2-77282",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 110,
+   "release": "2026-12-03",
+   "amcUrl": "https://www.amctheatres.com/movies/violent-night-2-77282",
+   "synopsis": "Santa Claus, stripped of his magic, defends a shopping mall from a ruthless gangster with help from Mrs. Claus.",
+   "cast": [
+    "Jared Harris",
+    "Kristen Bell",
+    "David Harbour",
+    "Joe Pantoliano",
+    "Andrew Bachelor",
+    "Daniela Melchior",
+    "Maxwell Friedman"
+   ],
+   "director": [
+    "Tommy Wirkola"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1785856288/amc-cdn/content/general/qrs01kirjviebcjocv0n.jpg",
+    "file": "posters/violent-night-2-77282.jpg",
+    "publicId": "v1785856288/amc-cdn/content/general/qrs01kirjviebcjocv0n.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1794429998/amc-cdn/content/general/wntxck0gq4gzsz3mdd61.jpg",
+     "file": "assets/movies/violent-night-2-77282/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1794933598/amc-cdn/content/general/itmuq98cd1aj5izgrmzj.jpg",
+     "file": "assets/movies/violent-night-2-77282/hero/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_crop,w_800,h_400,e_blur:2000/c_limit,w_3840/f_auto/q_auto/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
+     "file": "assets/movies/violent-night-2-77282/hero/02.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1786532811/amc-cdn/production/2/movies/77300/77282/MovieStills/394392R2.jpg",
+     "file": "assets/movies/violent-night-2-77282/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571829/amc-cdn/production/2/movies/77300/77282/MovieStills/394392R8.jpg",
+     "file": "assets/movies/violent-night-2-77282/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571830/amc-cdn/production/2/movies/77300/77282/MovieStills/394392R9.jpg",
+     "file": "assets/movies/violent-night-2-77282/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1786532812/amc-cdn/production/2/movies/77300/77282/MovieStills/394392R3.jpg",
+     "file": "assets/movies/violent-night-2-77282/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571825/amc-cdn/production/2/movies/77300/77282/MovieStills/394392R4.jpg",
+     "file": "assets/movies/violent-night-2-77282/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571826/amc-cdn/production/2/movies/77300/77282/MovieStills/394392R5.jpg",
+     "file": "assets/movies/violent-night-2-77282/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571827/amc-cdn/production/2/movies/77300/77282/MovieStills/394392R6.jpg",
+     "file": "assets/movies/violent-night-2-77282/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571828/amc-cdn/production/2/movies/77300/77282/MovieStills/394392R7.jpg",
+     "file": "assets/movies/violent-night-2-77282/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "behemoth-84505": {
+   "title": "Behemoth!",
+   "slug": "behemoth-84505",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 127,
+   "release": "2026-12-03",
+   "amcUrl": "https://www.amctheatres.com/movies/behemoth-84505",
+   "synopsis": "A gifted cellist returns to Los Angeles after two decades touring and is swept into a life-changing journey through music.",
+   "cast": [
+    "Olivia Wilde",
+    "Pedro Pascal",
+    "Eva Victor",
+    "Hank Azaria",
+    "Jobeth Williams",
+    "Margarita Levieva",
+    "Will Arnett",
+    "Erik Griffin",
+    "Alexa Swinton",
+    "Kaya Ralls"
+   ],
+   "director": [
+    "Tony Gilroy"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793293158/amc-cdn/content/general/wzkectt20asjjilfwzsg.jpg",
+    "file": "posters/behemoth-84505.jpg",
+    "publicId": "v1793293158/amc-cdn/content/general/wzkectt20asjjilfwzsg.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789556779/amc-cdn/production/2/movies/84500/84505/MovieStills/389075R3.jpg",
+     "file": "assets/movies/behemoth-84505/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571972/amc-cdn/production/2/movies/84500/84505/MovieStills/389075R8.jpg",
+     "file": "assets/movies/behemoth-84505/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571973/amc-cdn/production/2/movies/84500/84505/MovieStills/389075R9.jpg",
+     "file": "assets/movies/behemoth-84505/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789556780/amc-cdn/production/2/movies/84500/84505/MovieStills/389075R4.jpg",
+     "file": "assets/movies/behemoth-84505/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789556781/amc-cdn/production/2/movies/84500/84505/MovieStills/389075R5.jpg",
+     "file": "assets/movies/behemoth-84505/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789556783/amc-cdn/production/2/movies/84500/84505/MovieStills/389075R6.jpg",
+     "file": "assets/movies/behemoth-84505/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789556784/amc-cdn/production/2/movies/84500/84505/MovieStills/389075R7.jpg",
+     "file": "assets/movies/behemoth-84505/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1789556777/amc-cdn/production/2/movies/84500/84505/MovieStills/389075R2.jpg",
+     "file": "assets/movies/behemoth-84505/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "spider-man-brand-new-brand-new-day-85698": {
+   "title": "Spider-Man: (Brand New) Brand New Day",
+   "slug": "spider-man-brand-new-brand-new-day-85698",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": "2 HR 32 MIN",
+   "release": "December 4, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/spider-man-brand-new-brand-new-day-85698",
+   "synopsis": "Peter Parker fights crime full-time in a world that has forgotten him, as an invisible new villain emerges.",
+   "cast": [],
+   "director": [],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795018639/amc-cdn/content/general/ih7t1upilp1ew9ltf5ht.jpg",
+    "file": "posters/spider-man-brand-new-brand-new-day-85698.jpg",
+    "publicId": "v1795018639/amc-cdn/content/general/ih7t1upilp1ew9ltf5ht.jpg"
+   },
+   "hero": [],
+   "stills": [],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793826352/amc-cdn/content/general/qip8egfgpudkvcyviphx.png",
+     "file": "assets/movies/spider-man-brand-new-brand-new-day-85698/hero/qip8egfgpudkvcyviphx.png",
+     "publicId": "v1793826352/amc-cdn/content/general/qip8egfgpudkvcyviphx.png",
+     "role": "page_image",
+     "bytes": 34359,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793993821/amc-cdn/content/general/akuy5qqea6ahuwprt4cj.png",
+     "file": "assets/movies/spider-man-brand-new-brand-new-day-85698/hero/akuy5qqea6ahuwprt4cj.png",
+     "publicId": "v1793993821/amc-cdn/content/general/akuy5qqea6ahuwprt4cj.png",
+     "role": "page_image",
+     "bytes": 65262,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793826474/amc-cdn/content/general/pvntgwtttufxhgl3jghz.png",
+     "file": "assets/movies/spider-man-brand-new-brand-new-day-85698/hero/pvntgwtttufxhgl3jghz.png",
+     "publicId": "v1793826474/amc-cdn/content/general/pvntgwtttufxhgl3jghz.png",
+     "role": "page_image",
+     "bytes": 38739,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "zero-a-d-the-birth-of-christ-early-access-event-85376": {
+   "title": "ZERO A.D.: The Birth of Christ Early Access Event",
+   "slug": "zero-a-d-the-birth-of-christ-early-access-event-85376",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 115,
+   "release": "2026-12-05",
+   "amcUrl": "https://www.amctheatres.com/movies/zero-a-d-the-birth-of-christ-early-access-event-85376",
+   "synopsis": "A paranoid tyrant, fearing a prophecy, orders a child killed, a child destined to alter history.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791889623/amc-cdn/production/2/movies/85400/85376/Poster/380002R1.jpg",
+    "file": "posters/zero-a-d-the-birth-of-christ-early-access-event-85376.jpg",
+    "publicId": "v1791889623/amc-cdn/production/2/movies/85400/85376/Poster/380002R1.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793823506/amc-cdn/content/general/zgcyuy6pifxvazobobbx.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/hero/00.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485580/amc-cdn/production/2/movies/85400/85376/MovieStills/380002R2.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485581/amc-cdn/production/2/movies/85400/85376/MovieStills/380002R3.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485582/amc-cdn/production/2/movies/85400/85376/MovieStills/380002R4.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485583/amc-cdn/production/2/movies/85400/85376/MovieStills/380002R5.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485583/amc-cdn/production/2/movies/85400/85376/MovieStills/380002R6.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485585/amc-cdn/production/2/movies/85400/85376/MovieStills/380002R7.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485586/amc-cdn/production/2/movies/85400/85376/MovieStills/380002R8.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485588/amc-cdn/production/2/movies/85400/85376/MovieStills/380002R9.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-early-access-event-85376/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "zero-a-d-the-birth-of-christ-79935": {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "slug": "zero-a-d-the-birth-of-christ-79935",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 115,
+   "release": "2026-12-10",
+   "amcUrl": "https://www.amctheatres.com/movies/zero-a-d-the-birth-of-christ-79935",
+   "synopsis": "A paranoid tyrant, fearing a prophecy, orders a child killed, a child destined to alter history.",
+   "cast": [
+    "Ben Mendelsohn",
+    "Gael Garcia Bernal",
+    "Sam Worthington",
+    "Deva Cassel",
+    "Jim Caviezel",
+    "Marco Khan",
+    "Akin Gazi",
+    "Jamie Ward",
+    "James Oliver Wheatley"
+   ],
+   "director": [
+    "Alejandro Monteverde"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1746666970/amc-cdn/production/2/movies/79900/79935/PosterDynamic/171288.jpg",
+    "file": "posters/zero-a-d-the-birth-of-christ-79935.jpg",
+    "publicId": "v1746666970/amc-cdn/production/2/movies/79900/79935/PosterDynamic/171288.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793809476/amc-cdn/content/general/ppaqinyel87f2rlgei69.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/hero/00.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485281/amc-cdn/production/2/movies/79900/79935/MovieStills/380002R9.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485272/amc-cdn/production/2/movies/79900/79935/MovieStills/380002R2.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485274/amc-cdn/production/2/movies/79900/79935/MovieStills/380002R3.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485275/amc-cdn/production/2/movies/79900/79935/MovieStills/380002R4.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485276/amc-cdn/production/2/movies/79900/79935/MovieStills/380002R5.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485277/amc-cdn/production/2/movies/79900/79935/MovieStills/380002R6.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485279/amc-cdn/production/2/movies/79900/79935/MovieStills/380002R7.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794485280/amc-cdn/production/2/movies/79900/79935/MovieStills/380002R8.jpg",
+     "file": "assets/movies/zero-a-d-the-birth-of-christ-79935/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "rbo-nutcracker-2026-85431": {
+   "title": "RBO - Nutcracker (2026)",
+   "slug": "rbo-nutcracker-2026-85431",
+   "tab": "coming_soon",
+   "rating": "NR",
+   "runtime": 130,
+   "release": "2026-12-01",
+   "amcUrl": "https://www.amctheatres.com/movies/rbo-nutcracker-2026-85431",
+   "synopsis": "The Royal Ballet's filmed-live staging of the festive Nutcracker ballet to Tchaikovsky's score.",
+   "cast": [
+    "Reece Clarke",
+    "Mayara Magri",
+    "James Hay",
+    "Taisuke Nakao"
+   ],
+   "director": [
+    "Peter Wright"
+   ],
+   "genres": [
+    "Dance"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1792443658/amc-cdn/content/general/nwma1fxkd5pdri5rhai8.jpg",
+    "file": "posters/rbo-nutcracker-2026-85431.jpg",
+    "publicId": "v1792443658/amc-cdn/content/general/nwma1fxkd5pdri5rhai8.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/rbo-nutcracker-2026-85431/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_864,g_auto/f_auto/q_auto/v1792443664/amc-cdn/content/general/pk8bw8xougy08aszds7r.jpg",
+     "file": "assets/movies/rbo-nutcracker-2026-85431/hero/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_crop,w_800,h_400,e_blur:2000/c_limit,w_3840/f_auto/q_auto/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
+     "file": "assets/movies/rbo-nutcracker-2026-85431/hero/02.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "prince-3121-las-vegas-live-85597": {
+   "title": "Prince 3121 Las Vegas Live",
+   "slug": "prince-3121-las-vegas-live-85597",
+   "tab": "coming_soon",
+   "rating": "NR",
+   "runtime": 115,
+   "release": "2026-12-02",
+   "amcUrl": "https://www.amctheatres.com/movies/prince-3121-las-vegas-live-85597",
+   "synopsis": "A concert film of Prince performing during his Las Vegas residency.",
+   "cast": [
+    "Prince"
+   ],
+   "director": [
+    "Event Director"
+   ],
+   "genres": [
+    "Rock/Pop Concert"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793377803/amc-cdn/content/general/ucehbfihncitaejxdnak.jpg",
+    "file": "posters/prince-3121-las-vegas-live-85597.jpg",
+    "publicId": "v1793377803/amc-cdn/content/general/ucehbfihncitaejxdnak.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/prince-3121-las-vegas-live-85597/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "above-the-below-83952": {
+   "title": "Above the Below",
+   "slug": "above-the-below-83952",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 87,
+   "release": "2026-12-03",
+   "amcUrl": "https://www.amctheatres.com/movies/above-the-below-83952",
+   "synopsis": "Three astronauts return from space and find that surviving is only starting.",
+   "cast": [
+    "Idris Elba",
+    "Caitlin Fitzgerald",
+    "Hero Fiennes Tiffin"
+   ],
+   "director": [
+    "Idris Elba",
+    "Martin Owen"
+   ],
+   "genres": [
+    "Suspense"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793996216/amc-cdn/content/general/dg8msaorrhg3suxaxsep.jpg",
+    "file": "posters/above-the-below-83952.jpg",
+    "publicId": "v1793996216/amc-cdn/content/general/dg8msaorrhg3suxaxsep.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793996237/amc-cdn/content/general/sucyof2zfjq8xrrzeuy4.jpg",
+     "file": "assets/movies/above-the-below-83952/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_crop,w_800,h_400,e_blur:2000/c_limit,w_3840/f_auto/q_auto/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
+     "file": "assets/movies/above-the-below-83952/hero/01.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917309/amc-cdn/production/2/movies/84000/83952/MovieStills/366812R2.jpg",
+     "file": "assets/movies/above-the-below-83952/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917311/amc-cdn/production/2/movies/84000/83952/MovieStills/366812R3.jpg",
+     "file": "assets/movies/above-the-below-83952/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917312/amc-cdn/production/2/movies/84000/83952/MovieStills/366812R4.jpg",
+     "file": "assets/movies/above-the-below-83952/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917313/amc-cdn/production/2/movies/84000/83952/MovieStills/366812R5.jpg",
+     "file": "assets/movies/above-the-below-83952/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917315/amc-cdn/production/2/movies/84000/83952/MovieStills/366812R6.jpg",
+     "file": "assets/movies/above-the-below-83952/stills/04.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "elsinore-84636": {
+   "title": "Elsinore",
+   "slug": "elsinore-84636",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 104,
+   "release": "2026-11-19",
+   "amcUrl": "https://www.amctheatres.com/movies/elsinore-84636",
+   "synopsis": "The true story of actor Ian Charleson confronting mortality while giving the performance of his career.",
+   "cast": [
+    "Olivia Colman",
+    "Andrew Scott",
+    "Billie Piper",
+    "Juliet Stevenson",
+    "Peter Mullan",
+    "Matthew Beard",
+    "Adeel Akhtar",
+    "Monica Dolan",
+    "Johnny Flynn",
+    "David Dawson",
+    "Luke Thompson",
+    "Sadie Soverall"
+   ],
+   "director": [
+    "Simon Stone"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791917597/amc-cdn/content/general/uvxf4xxr0zglwtw3g1ds.jpg",
+    "file": "posters/elsinore-84636.jpg",
+    "publicId": "v1791917597/amc-cdn/content/general/uvxf4xxr0zglwtw3g1ds.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1787769935/amc-cdn/content/general/yh6v2j4ubf6wph4xmepz.jpg",
+     "file": "assets/movies/elsinore-84636/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_crop,w_800,h_400,e_blur:2000/c_limit,w_3840/f_auto/q_auto/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
+     "file": "assets/movies/elsinore-84636/hero/01.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1789816168/amc-cdn/production/2/movies/84600/84636/MovieStills/408276R2.jpg",
+     "file": "assets/movies/elsinore-84636/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1790075612/amc-cdn/production/2/movies/84600/84636/MovieStills/408276R3.jpg",
+     "file": "assets/movies/elsinore-84636/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1790075614/amc-cdn/production/2/movies/84600/84636/MovieStills/408276R4.jpg",
+     "file": "assets/movies/elsinore-84636/stills/02.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "flavia-girl-detective-84118": {
+   "title": "Flavia Girl Detective",
+   "slug": "flavia-girl-detective-84118",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 97,
+   "release": "2026-12-03",
+   "amcUrl": "https://www.amctheatres.com/movies/flavia-girl-detective-84118",
+   "synopsis": "An eleven-year-old amateur sleuth with a talent for poisons tries to clear her father of a murder at their manor.",
+   "cast": [
+    "Jonathan Pryce",
+    "Martin Freeman",
+    "Molly Belle Wright",
+    "Annette Badland",
+    "Toby Jones"
+   ],
+   "director": [
+    "Bharat Nalluri"
+   ],
+   "genres": [
+    "Family"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794863654/amc-cdn/content/general/sfahvvxultrykwi3fqxp.jpg",
+    "file": "posters/flavia-girl-detective-84118.jpg",
+    "publicId": "v1794863654/amc-cdn/content/general/sfahvvxultrykwi3fqxp.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/flavia-girl-detective-84118/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "josephine-84880": {
+   "title": "Josephine",
+   "slug": "josephine-84880",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 114,
+   "release": "2026-11-19",
+   "amcUrl": "https://www.amctheatres.com/movies/josephine-84880",
+   "synopsis": "After witnessing a crime in a park, a young girl acts out to regain a sense of safety while adults fail to help.",
+   "cast": [
+    "Channing Tatum",
+    "Philip Ettinger",
+    "Gemma Chan",
+    "Mason Reeves"
+   ],
+   "director": [
+    "Beth de Araujo"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794345733/amc-cdn/content/general/cwuffvm57va0k1zy70md.jpg",
+    "file": "posters/josephine-84880.jpg",
+    "publicId": "v1794345733/amc-cdn/content/general/cwuffvm57va0k1zy70md.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1792667337/amc-cdn/production/2/movies/84900/84880/MovieStills/373739R3.jpg",
+     "file": "assets/movies/josephine-84880/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1792667339/amc-cdn/production/2/movies/84900/84880/MovieStills/373739R4.jpg",
+     "file": "assets/movies/josephine-84880/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1792667340/amc-cdn/production/2/movies/84900/84880/MovieStills/373739R5.jpg",
+     "file": "assets/movies/josephine-84880/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1792667336/amc-cdn/production/2/movies/84900/84880/MovieStills/373739R2.jpg",
+     "file": "assets/movies/josephine-84880/stills/03.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "november-1963-83683": {
+   "title": "November 1963",
+   "slug": "november-1963-83683",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 120,
+   "release": "2026-12-03",
+   "amcUrl": "https://www.amctheatres.com/movies/november-1963-83683",
+   "synopsis": "A real-time account of the JFK assassination as recalled by a mobster's brother.",
+   "cast": [
+    "Dermot Mulroney",
+    "John Travolta",
+    "Robert Carlyle",
+    "Mandy Patinkin"
+   ],
+   "director": [
+    "Roland Joffe"
+   ],
+   "genres": [
+    "Suspense"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1792541312/amc-cdn/content/general/my0xtluqlnfqqwgry9mc.jpg",
+    "file": "posters/november-1963-83683.jpg",
+    "publicId": "v1792541312/amc-cdn/content/general/my0xtluqlnfqqwgry9mc.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793973946/amc-cdn/content/general/wpjjoqazclqogvdsji97.jpg",
+     "file": "assets/movies/november-1963-83683/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-departed-20th-anniversary-85630": {
+   "title": "The Departed: 20th Anniversary",
+   "slug": "the-departed-20th-anniversary-85630",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 152,
+   "release": "2026-12-03",
+   "amcUrl": "https://www.amctheatres.com/movies/the-departed-20th-anniversary-85630",
+   "synopsis": "An anniversary re-release of the crime thriller in which an undercover cop and a mob mole infiltrate opposing sides in Boston.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793890733/amc-cdn/content/general/eqjxy58cnmiuc3mdj1kr.jpg",
+    "file": "posters/the-departed-20th-anniversary-85630.jpg",
+    "publicId": "v1793890733/amc-cdn/content/general/eqjxy58cnmiuc3mdj1kr.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793890810/amc-cdn/content/general/aozzqols88gb2nxkxtgb.jpg",
+     "file": "assets/movies/the-departed-20th-anniversary-85630/hero/00.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_750,h_416,g_center/f_auto/q_auto/v1794312502/amc-cdn/production/2/movies/85600/85630/MovieStills/054582R8.jpg",
+     "file": "assets/movies/the-departed-20th-anniversary-85630/stills/00.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-gallerist-85318": {
+   "title": "The Gallerist",
+   "slug": "the-gallerist-85318",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 94,
+   "release": "2026-12-03",
+   "amcUrl": "https://www.amctheatres.com/movies/the-gallerist-85318",
+   "synopsis": "An ambitious gallerist tries to pass a dead body off as avant-garde art at a Miami art fair.",
+   "cast": [
+    "Natalie Portman",
+    "Jenna Ortega",
+    "Sterling K. Brown",
+    "Catherine Zeta-Jones",
+    "Daniel Bruhl",
+    "Zach Galifianakis",
+    "Da'vine Joy Randolph",
+    "Charli Xcx"
+   ],
+   "director": [
+    "Cathy Yan"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794863702/amc-cdn/content/general/w1872mwdsg6mngjkyrzb.jpg",
+    "file": "posters/the-gallerist-85318.jpg",
+    "publicId": "v1794863702/amc-cdn/content/general/w1872mwdsg6mngjkyrzb.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1794917502/amc-cdn/production/2/movies/85300/85318/MovieStills/378989R2.jpg",
+     "file": "assets/movies/the-gallerist-85318/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917509/amc-cdn/production/2/movies/85300/85318/MovieStills/378989R6.jpg",
+     "file": "assets/movies/the-gallerist-85318/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917511/amc-cdn/production/2/movies/85300/85318/MovieStills/378989R7.jpg",
+     "file": "assets/movies/the-gallerist-85318/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917504/amc-cdn/production/2/movies/85300/85318/MovieStills/378989R3.jpg",
+     "file": "assets/movies/the-gallerist-85318/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917506/amc-cdn/production/2/movies/85300/85318/MovieStills/378989R4.jpg",
+     "file": "assets/movies/the-gallerist-85318/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794917507/amc-cdn/production/2/movies/85300/85318/MovieStills/378989R5.jpg",
+     "file": "assets/movies/the-gallerist-85318/stills/05.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "romeo-juliet-30th-anniversary-85538": {
+   "title": "Romeo + Juliet 30th Anniversary",
+   "slug": "romeo-juliet-30th-anniversary-85538",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 130,
+   "release": "2026-12-04",
+   "amcUrl": "https://www.amctheatres.com/movies/romeo-juliet-30th-anniversary-85538",
+   "synopsis": "An anniversary re-release of Baz Luhrmann's modern-day, stylized take on the star-crossed lovers.",
+   "cast": [
+    "Claire Danes",
+    "John Leguizamo",
+    "Leonardo Dicaprio",
+    "Brian Dennehy",
+    "Diane Venora",
+    "Harold Perrineau",
+    "M. Emmet Walsh",
+    "Paul Sorvino",
+    "Pete Postlethwaite",
+    "Paul Rudd",
+    "Vondie Curtis-Hall"
+   ],
+   "director": [
+    "Baz Luhrmann"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794842862/amc-cdn/content/general/kvvk68nuwd9vfjuavc8p.jpg",
+    "file": "posters/romeo-juliet-30th-anniversary-85538.jpg",
+    "publicId": "v1794842862/amc-cdn/content/general/kvvk68nuwd9vfjuavc8p.jpg"
+   },
+   "hero": [],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-maltese-falcon-85th-anniversary-82779": {
+   "title": "The Maltese Falcon 85th Anniversary",
+   "slug": "the-maltese-falcon-85th-anniversary-82779",
+   "tab": "coming_soon",
+   "rating": "NR",
+   "runtime": 105,
+   "release": "2026-12-05",
+   "amcUrl": "https://www.amctheatres.com/movies/the-maltese-falcon-85th-anniversary-82779",
+   "synopsis": "An anniversary re-release of the classic noir where a San Francisco detective gets tangled in a hunt for a priceless statuette.",
+   "cast": [
+    "Gladys George",
+    "Humphrey Bogart",
+    "Mary Astor",
+    "Lee Patrick",
+    "Peter Lorre",
+    "Sydney Greenstreet",
+    "Barton MacLane"
+   ],
+   "director": [
+    "John Huston"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1773264787/amc-cdn/content/general/lickr51kgnukdsbpqbxs.jpg",
+    "file": "posters/the-maltese-falcon-85th-anniversary-82779.jpg",
+    "publicId": "v1773264787/amc-cdn/content/general/lickr51kgnukdsbpqbxs.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/the-maltese-falcon-85th-anniversary-82779/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1786375797/amc-cdn/content/general/f8crxux0hkqeo4m2l8pw.jpg",
+     "file": "assets/movies/the-maltese-falcon-85th-anniversary-82779/hero/01.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "gotta-have-faith-george-michael-imax-early-access-85337": {
+   "title": "Gotta Have Faith: George Michael IMAX Early Access",
+   "slug": "gotta-have-faith-george-michael-imax-early-access-85337",
+   "tab": "coming_soon",
+   "rating": "NR",
+   "runtime": 114,
+   "release": "2026-12-08",
+   "amcUrl": "https://www.amctheatres.com/movies/gotta-have-faith-george-michael-imax-early-access-85337",
+   "synopsis": "A concert film of newly rediscovered footage of George Michael on his European tour in Paris, shown as an IMAX early-access event.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791294679/amc-cdn/content/general/blr2phpafjg5xdce8sgb.jpg",
+    "file": "posters/gotta-have-faith-george-michael-imax-early-access-85337.jpg",
+    "publicId": "v1791294679/amc-cdn/content/general/blr2phpafjg5xdce8sgb.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/gotta-have-faith-george-michael-imax-early-access-85337/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "violent-night-2-sensory-friendly-screening-85178": {
+   "title": "Violent Night 2: Sensory Friendly Screening",
+   "slug": "violent-night-2-sensory-friendly-screening-85178",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 110,
+   "release": "2026-12-08",
+   "amcUrl": "https://www.amctheatres.com/movies/violent-night-2-sensory-friendly-screening-85178",
+   "synopsis": "A sensory-friendly showing of the holiday action sequel with a powerless Santa fighting mall-terrorizing gangsters.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1790334323/amc-cdn/production/2/movies/85200/85178/Poster/394392R1.jpg",
+    "file": "posters/violent-night-2-sensory-friendly-screening-85178.jpg",
+    "publicId": "v1790334323/amc-cdn/production/2/movies/85200/85178/Poster/394392R1.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1794571993/amc-cdn/production/2/movies/85200/85178/MovieStills/394392R4.jpg",
+     "file": "assets/movies/violent-night-2-sensory-friendly-screening-85178/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571998/amc-cdn/production/2/movies/85200/85178/MovieStills/394392R8.jpg",
+     "file": "assets/movies/violent-night-2-sensory-friendly-screening-85178/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571999/amc-cdn/production/2/movies/85200/85178/MovieStills/394392R9.jpg",
+     "file": "assets/movies/violent-night-2-sensory-friendly-screening-85178/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571995/amc-cdn/production/2/movies/85200/85178/MovieStills/394392R5.jpg",
+     "file": "assets/movies/violent-night-2-sensory-friendly-screening-85178/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571997/amc-cdn/production/2/movies/85200/85178/MovieStills/394392R6.jpg",
+     "file": "assets/movies/violent-night-2-sensory-friendly-screening-85178/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571998/amc-cdn/production/2/movies/85200/85178/MovieStills/394392R7.jpg",
+     "file": "assets/movies/violent-night-2-sensory-friendly-screening-85178/stills/05.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "george-michael-the-faith-tour-84602": {
+   "title": "George Michael: The Faith Tour",
+   "slug": "george-michael-the-faith-tour-84602",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": 113,
+   "release": "2026-12-10",
+   "amcUrl": "https://www.amctheatres.com/movies/george-michael-the-faith-tour-84602",
+   "synopsis": "A concert film of newly rediscovered footage of George Michael on his European tour in Paris.",
+   "cast": [],
+   "director": [
+    "David Austin",
+    "Andy Morahan"
+   ],
+   "genres": [
+    "Rock/Pop Concert"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791294585/amc-cdn/content/general/qazowesawwrr7hhi3e2r.jpg",
+    "file": "posters/george-michael-the-faith-tour-84602.jpg",
+    "publicId": "v1791294585/amc-cdn/content/general/qazowesawwrr7hhi3e2r.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1791457774/amc-cdn/production/2/movies/84600/84602/MovieStills/424759R2.jpg",
+     "file": "assets/movies/george-michael-the-faith-tour-84602/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_750,h_416,g_center/f_auto/q_auto/v1791543948/amc-cdn/production/2/movies/84600/84602/MovieStills/413488R2.jpg",
+     "file": "assets/movies/george-michael-the-faith-tour-84602/stills/01.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "ink-84741": {
+   "title": "Ink",
+   "slug": "ink-84741",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 117,
+   "release": "2026-12-10",
+   "amcUrl": "https://www.amctheatres.com/movies/ink-84741",
+   "synopsis": "A dramatization of the Sun's tabloid revolution in 1960s London told through a rival-newspaper rivalry.",
+   "cast": [
+    "Guy Pearce",
+    "Jack O'Connell",
+    "Claire Foy",
+    "Lucy Russell",
+    "Patrick Kennedy",
+    "Brian Gleeson"
+   ],
+   "director": [
+    "Danny Boyle"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1790870462/amc-cdn/content/general/a8nbssttkhedodsnkfeu.jpg",
+    "file": "posters/ink-84741.jpg",
+    "publicId": "v1790870462/amc-cdn/content/general/a8nbssttkhedodsnkfeu.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1728924300/amc-cdn/content/general/eomy9dx12vnkyldxcknu.jpg",
+     "file": "assets/movies/ink-84741/hero/00.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1790680035/amc-cdn/production/2/movies/84700/84741/MovieStills/398803R3.jpg",
+     "file": "assets/movies/ink-84741/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1791889649/amc-cdn/production/2/movies/84700/84741/MovieStills/398803R4.jpg",
+     "file": "assets/movies/ink-84741/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1791889651/amc-cdn/production/2/movies/84700/84741/MovieStills/398803R5.jpg",
+     "file": "assets/movies/ink-84741/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1791889652/amc-cdn/production/2/movies/84700/84741/MovieStills/398803R6.jpg",
+     "file": "assets/movies/ink-84741/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1791889653/amc-cdn/production/2/movies/84700/84741/MovieStills/398803R7.jpg",
+     "file": "assets/movies/ink-84741/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1791889655/amc-cdn/production/2/movies/84700/84741/MovieStills/398803R8.jpg",
+     "file": "assets/movies/ink-84741/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1791889656/amc-cdn/production/2/movies/84700/84741/MovieStills/398803R9.jpg",
+     "file": "assets/movies/ink-84741/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1790680034/amc-cdn/production/2/movies/84700/84741/MovieStills/398803R2.jpg",
+     "file": "assets/movies/ink-84741/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "project-hail-mary-re26-85592": {
+   "title": "Project Hail Mary (RE26)",
+   "slug": "project-hail-mary-re26-85592",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 156,
+   "release": "2026-12-10",
+   "amcUrl": "https://www.amctheatres.com/movies/project-hail-mary-re26-85592",
+   "synopsis": "An amnesiac teacher wakes alone on a spaceship and must recall his mission to save Earth from a dying sun.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793707654/amc-cdn/production/2/movies/85600/85592/Poster/359371R1.jpg",
+    "file": "posters/project-hail-mary-re26-85592.jpg",
+    "publicId": "v1793707654/amc-cdn/production/2/movies/85600/85592/Poster/359371R1.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793707648/amc-cdn/production/2/movies/85600/85592/MovieStills/359371R2.jpg",
+     "file": "assets/movies/project-hail-mary-re26-85592/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1793707650/amc-cdn/production/2/movies/85600/85592/MovieStills/359371R4.jpg",
+     "file": "assets/movies/project-hail-mary-re26-85592/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1793707652/amc-cdn/production/2/movies/85600/85592/MovieStills/359371R5.jpg",
+     "file": "assets/movies/project-hail-mary-re26-85592/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1793707649/amc-cdn/production/2/movies/85600/85592/MovieStills/359371R3.jpg",
+     "file": "assets/movies/project-hail-mary-re26-85592/stills/03.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-holiday-20th-anniversary-85358": {
+   "title": "The Holiday - 20th Anniversary",
+   "slug": "the-holiday-20th-anniversary-85358",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 135,
+   "release": "2026-12-10",
+   "amcUrl": "https://www.amctheatres.com/movies/the-holiday-20th-anniversary-85358",
+   "synopsis": "An anniversary re-release of the romcom where two women swap homes across the Atlantic and find love.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1792605982/amc-cdn/content/general/buipcg6vftsxuq7v7iwk.jpg",
+    "file": "posters/the-holiday-20th-anniversary-85358.jpg",
+    "publicId": "v1792605982/amc-cdn/content/general/buipcg6vftsxuq7v7iwk.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1794851813/amc-cdn/content/general/e8gtgqcvadivdptdrcj4.jpg",
+     "file": "assets/movies/the-holiday-20th-anniversary-85358/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-odyssey-85695": {
+   "title": "The Odyssey",
+   "slug": "the-odyssey-85695",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 172,
+   "release": "2026-12-10",
+   "amcUrl": "https://www.amctheatres.com/movies/the-odyssey-85695",
+   "synopsis": "Christopher Nolan adapts Homer's epic of a king's long voyage home.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795021288/amc-cdn/content/general/ftb7rcuxbz2nn0l43rsn.jpg",
+    "file": "posters/the-odyssey-85695.jpg",
+    "publicId": "v1795021288/amc-cdn/content/general/ftb7rcuxbz2nn0l43rsn.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1795021305/amc-cdn/content/general/akctmia5fkfjqozife1w.jpg",
+     "file": "assets/movies/the-odyssey-85695/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_crop,w_800,h_400,e_blur:2000/c_limit,w_3840/f_auto/q_auto/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
+     "file": "assets/movies/the-odyssey-85695/hero/01.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "disney-s-hexed-sensory-friendly-screening-85179": {
+   "title": "Disney's Hexed: Sensory Friendly Screening",
+   "slug": "disney-s-hexed-sensory-friendly-screening-85179",
+   "tab": "coming_soon",
+   "rating": "PG",
+   "runtime": 99,
+   "release": "2026-12-11",
+   "amcUrl": "https://www.amctheatres.com/movies/disney-s-hexed-sensory-friendly-screening-85179",
+   "synopsis": "A sensory-friendly showing of the animated film about a teen who discovers she has magical powers.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1790334399/amc-cdn/production/2/movies/85200/85179/Poster/399781R1.jpg",
+    "file": "posters/disney-s-hexed-sensory-friendly-screening-85179.jpg",
+    "publicId": "v1790334399/amc-cdn/production/2/movies/85200/85179/Poster/399781R1.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/disney-s-hexed-sensory-friendly-screening-85179/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1794349913/amc-cdn/content/general/spwgndv2cex7t35tydmi.jpg",
+     "file": "assets/movies/disney-s-hexed-sensory-friendly-screening-85179/hero/01.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "moulin-rouge-25th-anniversary-85529": {
+   "title": "Moulin Rouge! 25th Anniversary",
+   "slug": "moulin-rouge-25th-anniversary-85529",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 133,
+   "release": "2026-12-11",
+   "amcUrl": "https://www.amctheatres.com/movies/moulin-rouge-25th-anniversary-85529",
+   "synopsis": "An anniversary re-release of the musical romance between a poet and a nightclub star in Paris.",
+   "cast": [
+    "Ewan McGregor",
+    "John Leguizamo",
+    "Nicole Kidman",
+    "David Wenham",
+    "Garry McDonald",
+    "Jim Broadbent",
+    "Richard Roxburgh"
+   ],
+   "director": [
+    "Baz Luhrmann"
+   ],
+   "genres": [
+    "Musical"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794842449/amc-cdn/content/general/xtsdtbmzyiv7xfwt0cn3.jpg",
+    "file": "posters/moulin-rouge-25th-anniversary-85529.jpg",
+    "publicId": "v1794842449/amc-cdn/content/general/xtsdtbmzyiv7xfwt0cn3.jpg"
+   },
+   "hero": [],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "andre-rieu-s-2026-christmas-concert-let-it-snow-85107": {
+   "title": "Andre Rieu's 2026 Christmas Concert: Let it Snow!",
+   "slug": "andre-rieu-s-2026-christmas-concert-let-it-snow-85107",
+   "tab": "coming_soon",
+   "rating": "NR",
+   "runtime": 165,
+   "release": "2026-12-12",
+   "amcUrl": "https://www.amctheatres.com/movies/andre-rieu-s-2026-christmas-concert-let-it-snow-85107",
+   "synopsis": "A holiday concert event with violinist Andre Rieu and his orchestra.",
+   "cast": [],
+   "director": [
+    "Event Director"
+   ],
+   "genres": [
+    "Classical Concert"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793634830/amc-cdn/content/general/fyliainow5mulnxt16e3.jpg",
+    "file": "posters/andre-rieu-s-2026-christmas-concert-let-it-snow-85107.jpg",
+    "publicId": "v1793634830/amc-cdn/content/general/fyliainow5mulnxt16e3.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793635234/amc-cdn/content/general/hguf95m2ayh2hctsnvto.jpg",
+     "file": "assets/movies/andre-rieu-s-2026-christmas-concert-let-it-snow-85107/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "mars-attacks-30th-anniversary-85659": {
+   "title": "Mars Attacks! - 30th Anniversary",
+   "slug": "mars-attacks-30th-anniversary-85659",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 106,
+   "release": "2026-12-12",
+   "amcUrl": "https://www.amctheatres.com/movies/mars-attacks-30th-anniversary-85659",
+   "synopsis": "An anniversary re-release of Tim Burton's comedy in which cartoonish Martians invade Earth.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794312626/amc-cdn/production/2/movies/85700/85659/Poster/007337R1.jpg",
+    "file": "posters/mars-attacks-30th-anniversary-85659.jpg",
+    "publicId": "v1794312626/amc-cdn/production/2/movies/85700/85659/Poster/007337R1.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/mars-attacks-30th-anniversary-85659/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "crunchyroll-anime-nights-sneak-peek-december-26-85660": {
+   "title": "Crunchyroll Anime Nights Sneak Peek - December '26",
+   "slug": "crunchyroll-anime-nights-sneak-peek-december-26-85660",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": 143,
+   "release": "2026-12-13",
+   "amcUrl": "https://www.amctheatres.com/movies/crunchyroll-anime-nights-sneak-peek-december-26-85660",
+   "synopsis": "A fan event giving anime fans an early look at upcoming Crunchyroll titles.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794399256/amc-cdn/production/2/movies/85700/85660/Poster/403590R1.jpg",
+    "file": "posters/crunchyroll-anime-nights-sneak-peek-december-26-85660.jpg",
+    "publicId": "v1794399256/amc-cdn/production/2/movies/85700/85660/Poster/403590R1.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/crunchyroll-anime-nights-sneak-peek-december-26-85660/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "amc-screen-unseen-december-14-85614": {
+   "title": "AMC Screen Unseen: December 14",
+   "slug": "amc-screen-unseen-december-14-85614",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 129,
+   "release": "2026-12-13",
+   "amcUrl": "https://www.amctheatres.com/movies/amc-screen-unseen-december-14-85614",
+   "synopsis": "A mystery-screening event where the film is secret until showtime.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795541117/amc-cdn/content/general/ybirovhb4nubvezn2pgl.jpg",
+    "file": "posters/amc-screen-unseen-december-14-85614.jpg",
+    "publicId": "v1795541117/amc-cdn/content/general/ybirovhb4nubvezn2pgl.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1795541143/amc-cdn/content/general/w5s9ycrmv0tywxjbclg0.jpg",
+     "file": "assets/movies/amc-screen-unseen-december-14-85614/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_864,g_auto/f_auto/q_auto/v1795541161/amc-cdn/content/general/fdo3dxpfxg9h69fknanf.jpg",
+     "file": "assets/movies/amc-screen-unseen-december-14-85614/hero/01.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "avengers-doomsday-70533": {
+   "title": "Avengers: Doomsday",
+   "slug": "avengers-doomsday-70533",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": "2 HR 31 MIN",
+   "release": "December 18, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/avengers-doomsday-70533",
+   "synopsis": "Heroes from three universes collide against an existential threat in the Multiverse Saga's final chapter.",
+   "cast": [
+    "Alan Cumming",
+    "Anthony Mackie",
+    "Channing Tatum",
+    "Ebon Moss-Bachrach",
+    "James Marsden",
+    "Ian McKellen",
+    "Kelsey Grammer",
+    "Patrick Stewart",
+    "Paul Rudd",
+    "Rebecca Romijn",
+    "Robert Downey Jr.",
+    "Sebastian Stan"
+   ],
+   "director": [
+    "Anthony Russo",
+    "Joe Russo"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795448116/amc-cdn/content/general/x63zhd3n3ixhizlniewq.jpg",
+    "file": "posters/avengers-doomsday-70533.jpg",
+    "publicId": "v1795448116/amc-cdn/content/general/x63zhd3n3ixhizlniewq.jpg"
+   },
+   "hero": [],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "avengers-doomsday-private-theatre-rental-84902": {
+   "title": "Avengers: Doomsday: Private Theatre Rental",
+   "slug": "avengers-doomsday-private-theatre-rental-84902",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 151,
+   "release": "2026-12-17",
+   "amcUrl": "https://www.amctheatres.com/movies/avengers-doomsday-private-theatre-rental-84902",
+   "synopsis": "A private rental of a full auditorium to see Avengers: Doomsday.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795448095/amc-cdn/content/general/b48jxvwxwmh0tqxg8pbh.jpg",
+    "file": "posters/avengers-doomsday-private-theatre-rental-84902.jpg",
+    "publicId": "v1795448095/amc-cdn/content/general/b48jxvwxwmh0tqxg8pbh.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/avengers-doomsday-private-theatre-rental-84902/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "dune-part-three-insider-screenings-84768": {
+   "title": "Dune: Part Three Insider Screenings",
+   "slug": "dune-part-three-insider-screenings-84768",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": 150,
+   "release": "2026-12-14",
+   "amcUrl": "https://www.amctheatres.com/movies/dune-part-three-insider-screenings-84768",
+   "synopsis": "An early fan screening of the new Dune film for members of its Insider program.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1788872835/amc-cdn/content/general/jtpeehpwl27swllnux94.jpg",
+    "file": "posters/dune-part-three-insider-screenings-84768.jpg",
+    "publicId": "v1788872835/amc-cdn/content/general/jtpeehpwl27swllnux94.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1728924300/amc-cdn/content/general/eomy9dx12vnkyldxcknu.jpg",
+     "file": "assets/movies/dune-part-three-insider-screenings-84768/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1786997017/amc-cdn/content/general/riag8vtvyomgbwjynw6y.jpg",
+     "file": "assets/movies/dune-part-three-insider-screenings-84768/hero/01.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "dune-part-three-77032": {
+   "title": "Dune: Part Three",
+   "slug": "dune-part-three-77032",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": "2 HR 30 MIN",
+   "release": "December 18, 2026",
+   "amcUrl": "https://www.amctheatres.com/movies/dune-part-three-77032",
+   "synopsis": "Nearly twenty years into Paul Atreides' reign, old allies, new threats and betrayal close in on the Emperor.",
+   "cast": [],
+   "director": [
+    "Denis Villeneuve"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1787153928/amc-cdn/content/general/ead46xb5ldbpuac51raj.jpg",
+    "file": "posters/dune-part-three-77032.jpg",
+    "publicId": "v1787153928/amc-cdn/content/general/ead46xb5ldbpuac51raj.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793825696/FLM_4058_DUNE3_Desktop-HeaderImage.jpg",
+     "file": "assets/movies/dune-part-three-77032/hero/FLM_4058_DUNE3_Desktop-HeaderImage.jpg",
+     "publicId": "v1793825696/FLM_4058_DUNE3_Desktop-HeaderImage.jpg",
+     "role": "hero",
+     "bytes": 17858,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1920,h_1066,g_center/f_auto/q_auto/v1782817696/amc-cdn/production/2/movies/77000/77032/MovieStills/409691R3.jpg",
+     "file": "assets/movies/dune-part-three-77032/stills/409691R3.jpg",
+     "publicId": "v1782817696/amc-cdn/production/2/movies/77000/77032/MovieStills/409691R3.jpg",
+     "role": "still",
+     "bytes": 86699,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "extra": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1793982951/FLM_4058_DUNE3_Desktop-Synopsis_2.png",
+     "file": "assets/movies/dune-part-three-77032/hero/FLM_4058_DUNE3_Desktop-Synopsis_2.png",
+     "publicId": "v1793982951/FLM_4058_DUNE3_Desktop-Synopsis_2.png",
+     "role": "synopsis_image",
+     "bytes": 19126,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1/amc-cdn/general/9ac49f75-a48d-4a37-9dbf-8279425153a9/AMC_Scene_WMMB_MCUtimeline_10-5.jpg",
+     "file": "assets/movies/dune-part-three-77032/hero/AMC_Scene_WMMB_MCUtimeline_10-5.jpg",
+     "publicId": "v1/amc-cdn/general/9ac49f75-a48d-4a37-9dbf-8279425153a9/AMC_Scene_WMMB_MCUtimeline_10-5.jpg",
+     "role": "page_image",
+     "bytes": 93945,
+     "verified": true,
+     "kind": "ISO Media"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_1920/f_auto/q_auto/v1784554165/amc-cdn/content/general/szr2ophyfthxk4jzd74v.jpg",
+     "file": "assets/movies/dune-part-three-77032/hero/szr2ophyfthxk4jzd74v.jpg",
+     "publicId": "v1784554165/amc-cdn/content/general/szr2ophyfthxk4jzd74v.jpg",
+     "role": "page_image",
+     "bytes": 23263,
+     "verified": true,
+     "kind": "ISO Media"
+    }
+   ],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "dune-part-three-private-theatre-rental-84899": {
+   "title": "Dune: Part Three: Private Theatre Rental",
+   "slug": "dune-part-three-private-theatre-rental-84899",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": 150,
+   "release": "2026-12-17",
+   "amcUrl": "https://www.amctheatres.com/movies/dune-part-three-private-theatre-rental-84899",
+   "synopsis": "A private rental of a full auditorium to see Dune: Part Three.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791902191/amc-cdn/content/general/ev1f9c8yhqehhgb9xahx.jpg",
+    "file": "posters/dune-part-three-private-theatre-rental-84899.jpg",
+    "publicId": "v1791902191/amc-cdn/content/general/ev1f9c8yhqehhgb9xahx.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/dune-part-three-private-theatre-rental-84899/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "it-s-a-wonderful-life-80th-anniversary-82788": {
+   "title": "It's a Wonderful Life 80th Anniversary",
+   "slug": "it-s-a-wonderful-life-80th-anniversary-82788",
+   "tab": "coming_soon",
+   "rating": "PG",
+   "runtime": 135,
+   "release": "2026-12-17",
+   "amcUrl": "https://www.amctheatres.com/movies/it-s-a-wonderful-life-80th-anniversary-82788",
+   "synopsis": "An anniversary re-release of the holiday classic about a despairing man shown what the world would be like without him.",
+   "cast": [
+    "Donna Reed",
+    "James Stewart",
+    "Lionel Barrymore",
+    "Beulah Bondi",
+    "Henry Travers",
+    "Thomas Mitchell",
+    "Ward Bond"
+   ],
+   "director": [
+    "Frank Capra"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1782817743/amc-cdn/production/2/movies/82800/82788/Poster/003836R1.jpg",
+    "file": "posters/it-s-a-wonderful-life-80th-anniversary-82788.jpg",
+    "publicId": "v1782817743/amc-cdn/production/2/movies/82800/82788/Poster/003836R1.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1786375797/amc-cdn/content/general/f8crxux0hkqeo4m2l8pw.jpg",
+     "file": "assets/movies/it-s-a-wonderful-life-80th-anniversary-82788/hero/00.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1782817740/amc-cdn/production/2/movies/82800/82788/MovieStills/003836R7.jpg",
+     "file": "assets/movies/it-s-a-wonderful-life-80th-anniversary-82788/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_750,h_416,g_center/f_auto/q_auto/v1782817742/amc-cdn/production/2/movies/82800/82788/MovieStills/003836R9.jpg",
+     "file": "assets/movies/it-s-a-wonderful-life-80th-anniversary-82788/stills/01.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "avengers-doomsday-reald-3d-fan-event-84722": {
+   "title": "Avengers: Doomsday RealD 3D Fan Event",
+   "slug": "avengers-doomsday-reald-3d-fan-event-84722",
+   "tab": "coming_soon",
+   "rating": "PG13",
+   "runtime": 151,
+   "release": "2026-12-19",
+   "amcUrl": "https://www.amctheatres.com/movies/avengers-doomsday-reald-3d-fan-event-84722",
+   "synopsis": "A special 3D fan event screening of Avengers: Doomsday.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1786724778/amc-cdn/content/general/db1vmjzmu3y37lmjbssv.jpg",
+    "file": "posters/avengers-doomsday-reald-3d-fan-event-84722.jpg",
+    "publicId": "v1786724778/amc-cdn/content/general/db1vmjzmu3y37lmjbssv.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1786457245/amc-cdn/content/general/oedke0eliajmvjdlme4r.jpg",
+     "file": "assets/movies/avengers-doomsday-reald-3d-fan-event-84722/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "amc-scream-unseen-december-21-85615": {
+   "title": "AMC Scream Unseen: December 21",
+   "slug": "amc-scream-unseen-december-21-85615",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 115,
+   "release": "2026-12-20",
+   "amcUrl": "https://www.amctheatres.com/movies/amc-scream-unseen-december-21-85615",
+   "synopsis": "A secret-film screening event with a scary or thrilling surprise.",
+   "cast": [],
+   "director": null,
+   "genres": [],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795464751/amc-cdn/content/general/qb8j2winygkyojfmvdhi.jpg",
+    "file": "posters/amc-scream-unseen-december-21-85615.jpg",
+    "publicId": "v1795464751/amc-cdn/content/general/qb8j2winygkyojfmvdhi.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/amc-scream-unseen-december-21-85615/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_864,g_auto/f_auto/q_auto/v1795464774/amc-cdn/content/general/d8byakhg86gjak8seccb.jpg",
+     "file": "assets/movies/amc-scream-unseen-december-21-85615/hero/01.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-angry-birds-movie-3-79467": {
+   "title": "The Angry Birds Movie 3",
+   "slug": "the-angry-birds-movie-3-79467",
+   "tab": "coming_soon",
+   "rating": "PG",
+   "runtime": 98,
+   "release": "2026-12-22",
+   "amcUrl": "https://www.amctheatres.com/movies/the-angry-birds-movie-3-79467",
+   "synopsis": "An angry bird faces new fatherhood while still trying to save the world.",
+   "cast": [
+    "Josh Gad",
+    "Jason Sudeikis",
+    "Danny McBride",
+    "Keke Palmer",
+    "Lily James",
+    "Sam Richardson",
+    "Rachel Bloom",
+    "Walker Scobell",
+    "Maitreyi Ramakrishnan",
+    "Emma Myers",
+    "Tim Robinson",
+    "James Austin Johnson"
+   ],
+   "director": [
+    "John Rice"
+   ],
+   "genres": [
+    "Animation"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1789643093/amc-cdn/production/2/movies/79500/79467/Poster/365700R1.jpg",
+    "file": "posters/the-angry-birds-movie-3-79467.jpg",
+    "publicId": "v1789643093/amc-cdn/production/2/movies/79500/79467/Poster/365700R1.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1789643082/amc-cdn/production/2/movies/79500/79467/MovieStills/365700R2.jpg",
+     "file": "assets/movies/the-angry-birds-movie-3-79467/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643090/amc-cdn/production/2/movies/79500/79467/MovieStills/365700R7.jpg",
+     "file": "assets/movies/the-angry-birds-movie-3-79467/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643092/amc-cdn/production/2/movies/79500/79467/MovieStills/163925R9.jpg",
+     "file": "assets/movies/the-angry-birds-movie-3-79467/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643083/amc-cdn/production/2/movies/79500/79467/MovieStills/365700R3.jpg",
+     "file": "assets/movies/the-angry-birds-movie-3-79467/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643085/amc-cdn/production/2/movies/79500/79467/MovieStills/365700R4.jpg",
+     "file": "assets/movies/the-angry-birds-movie-3-79467/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643087/amc-cdn/production/2/movies/79500/79467/MovieStills/365700R5.jpg",
+     "file": "assets/movies/the-angry-birds-movie-3-79467/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643088/amc-cdn/production/2/movies/79500/79467/MovieStills/365700R6.jpg",
+     "file": "assets/movies/the-angry-birds-movie-3-79467/stills/06.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "jumanji-open-world-78614": {
+   "title": "Jumanji: Open World",
+   "slug": "jumanji-open-world-78614",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": 126,
+   "release": "2026-12-24",
+   "amcUrl": "https://www.amctheatres.com/movies/jumanji-open-world-78614",
+   "synopsis": "The adventure game crew returns for a final, comedic adventure in Jumanji.",
+   "cast": [
+    "Jack Black",
+    "Kevin Hart",
+    "Dwayne Johnson",
+    "Bebe Neuwirth",
+    "Danny Devito",
+    "Marin Hinkle",
+    "Nick Jonas",
+    "Rhys Darby",
+    "Karen Gillan",
+    "Lamorne Morris",
+    "Dan Hildebrand",
+    "Jack Jewkes"
+   ],
+   "director": [
+    "Jake Kasdan"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1792422460/amc-cdn/content/general/q6wpkur7pebq0apo40r1.jpg",
+    "file": "posters/jumanji-open-world-78614.jpg",
+    "publicId": "v1792422460/amc-cdn/content/general/q6wpkur7pebq0apo40r1.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793880508/amc-cdn/production/2/movies/78600/78614/MovieStills/409520R2.jpg",
+     "file": "assets/movies/jumanji-open-world-78614/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1793880510/amc-cdn/production/2/movies/78600/78614/MovieStills/409520R3.jpg",
+     "file": "assets/movies/jumanji-open-world-78614/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1793880511/amc-cdn/production/2/movies/78600/78614/MovieStills/378863R2.jpg",
+     "file": "assets/movies/jumanji-open-world-78614/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1793880512/amc-cdn/production/2/movies/78600/78614/MovieStills/378863R3.jpg",
+     "file": "assets/movies/jumanji-open-world-78614/stills/03.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "werwulf-79305": {
+   "title": "Werwulf",
+   "slug": "werwulf-79305",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 120,
+   "release": "2026-12-24",
+   "amcUrl": "https://www.amctheatres.com/movies/werwulf-79305",
+   "synopsis": "A dark, atmospheric horror tale of devotion and the devil from Robert Eggers.",
+   "cast": [
+    "Aaron Taylor-Johnson",
+    "Willem Dafoe",
+    "Lily-Rose Depp"
+   ],
+   "director": [
+    "Robert Eggers"
+   ],
+   "genres": [
+    "Horror"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1785350020/amc-cdn/content/general/jelxmnowicylqitv1rcz.jpg",
+    "file": "posters/werwulf-79305.jpg",
+    "publicId": "v1785350020/amc-cdn/content/general/jelxmnowicylqitv1rcz.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1782845933/amc-cdn/content/general/kzd8m4dqm4jioiik1obk.jpg",
+     "file": "assets/movies/werwulf-79305/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1787769935/amc-cdn/content/general/yh6v2j4ubf6wph4xmepz.jpg",
+     "file": "assets/movies/werwulf-79305/hero/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1794589572/amc-cdn/content/general/c1qulpos3pxzakznblbw.jpg",
+     "file": "assets/movies/werwulf-79305/hero/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_3840/f_auto/q_auto/v1728924300/amc-cdn/content/general/eomy9dx12vnkyldxcknu.jpg",
+     "file": "assets/movies/werwulf-79305/hero/03.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643189/amc-cdn/production/2/movies/79300/79305/MovieStills/385177R8.jpg",
+     "file": "assets/movies/werwulf-79305/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643191/amc-cdn/production/2/movies/79300/79305/MovieStills/385177R9.jpg",
+     "file": "assets/movies/werwulf-79305/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643179/amc-cdn/production/2/movies/79300/79305/MovieStills/385177R2.jpg",
+     "file": "assets/movies/werwulf-79305/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643180/amc-cdn/production/2/movies/79300/79305/MovieStills/385177R3.jpg",
+     "file": "assets/movies/werwulf-79305/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643181/amc-cdn/production/2/movies/79300/79305/MovieStills/385177R4.jpg",
+     "file": "assets/movies/werwulf-79305/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643183/amc-cdn/production/2/movies/79300/79305/MovieStills/385177R5.jpg",
+     "file": "assets/movies/werwulf-79305/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643185/amc-cdn/production/2/movies/79300/79305/MovieStills/385177R6.jpg",
+     "file": "assets/movies/werwulf-79305/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643187/amc-cdn/production/2/movies/79300/79305/MovieStills/385177R7.jpg",
+     "file": "assets/movies/werwulf-79305/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "mr-irrelevant-82875": {
+   "title": "Mr. Irrelevant",
+   "slug": "mr-irrelevant-82875",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": 125,
+   "release": "2026-12-24",
+   "amcUrl": "https://www.amctheatres.com/movies/mr-irrelevant-82875",
+   "synopsis": "The true story of the last player picked in the 1983 NFL draft.",
+   "cast": [
+    "Michael Shannon",
+    "David Corenswet",
+    "Isabel May"
+   ],
+   "director": [
+    "Jonathan Levine"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1789643311/amc-cdn/production/2/movies/82900/82875/Poster/377984R1.jpg",
+    "file": "posters/mr-irrelevant-82875.jpg",
+    "publicId": "v1789643311/amc-cdn/production/2/movies/82900/82875/Poster/377984R1.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1789643307/amc-cdn/production/2/movies/82900/82875/MovieStills/377984R2.jpg",
+     "file": "assets/movies/mr-irrelevant-82875/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643308/amc-cdn/production/2/movies/82900/82875/MovieStills/377984R3.jpg",
+     "file": "assets/movies/mr-irrelevant-82875/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1789643310/amc-cdn/production/2/movies/82900/82875/MovieStills/377984R4.jpg",
+     "file": "assets/movies/mr-irrelevant-82875/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1790075213/amc-cdn/production/2/movies/82900/82875/MovieStills/377984R5.jpg",
+     "file": "assets/movies/mr-irrelevant-82875/stills/03.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "artificial-85018": {
+   "title": "Artificial",
+   "slug": "artificial-85018",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": null,
+   "release": "2026-12-24",
+   "amcUrl": "https://www.amctheatres.com/movies/artificial-85018",
+   "synopsis": null,
+   "cast": [
+    "Andrew Garfield",
+    "Monica Barbaro",
+    "Yura Borisov",
+    "Jason Schwartzman",
+    "Mark Rylance",
+    "Chris O'Dowd",
+    "Ike Barinholtz",
+    "Cooper Hoffman"
+   ],
+   "director": [
+    "Luca Guadagnino"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795120231/amc-cdn/content/general/wg4l1utymqgrqo3jnbfz.jpg",
+    "file": "posters/artificial-85018.jpg",
+    "publicId": "v1795120231/amc-cdn/content/general/wg4l1utymqgrqo3jnbfz.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1790075587/amc-cdn/production/2/movies/85000/85018/MovieStills/393872R2.jpg",
+     "file": "assets/movies/artificial-85018/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1793358610/amc-cdn/production/2/movies/85000/85018/MovieStills/393872R3.jpg",
+     "file": "assets/movies/artificial-85018/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1793358611/amc-cdn/production/2/movies/85000/85018/MovieStills/393872R4.jpg",
+     "file": "assets/movies/artificial-85018/stills/02.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "pendulum-82510": {
+   "title": "Pendulum",
+   "slug": "pendulum-82510",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": 109,
+   "release": "2026-12-31",
+   "amcUrl": "https://www.amctheatres.com/movies/pendulum-82510",
+   "synopsis": "A married couple seeks healing at a remote New Mexico retreat, but the wife grows increasingly unsettled.",
+   "cast": [
+    "Joseph Gordon-Levitt",
+    "Norman Reedus",
+    "Phoebe Dynevor",
+    "Jacki Weaver",
+    "Jena Malone"
+   ],
+   "director": [
+    "Mark Heyman"
+   ],
+   "genres": [
+    "Horror"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791919286/amc-cdn/content/general/pkqobueftsu6iwtd4fao.jpg",
+    "file": "posters/pendulum-82510.jpg",
+    "publicId": "v1791919286/amc-cdn/content/general/pkqobueftsu6iwtd4fao.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1791919305/amc-cdn/content/general/t1ckhvnjkrtokvkgxasf.jpg",
+     "file": "assets/movies/pendulum-82510/hero/00.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_750,h_416,g_center/f_auto/q_auto/v1794053492/amc-cdn/production/2/movies/82500/82510/MovieStills/379126R2.jpg",
+     "file": "assets/movies/pendulum-82510/stills/00.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "children-of-blood-and-bone-79095": {
+   "title": "Children of Blood and Bone",
+   "slug": "children-of-blood-and-bone-79095",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": null,
+   "release": "2027-01-14",
+   "amcUrl": "https://www.amctheatres.com/movies/children-of-blood-and-bone-79095",
+   "synopsis": "A young woman in a fantasy land fights to take back magic stolen from her people.",
+   "cast": [
+    "Amandla Stenberg",
+    "Thuso Mbedu",
+    "Tosin Cole",
+    "Damson Idris"
+   ],
+   "director": [
+    "Gina Prince-Bythewood"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794863683/amc-cdn/content/general/cdqftvgnwgnwgpva2k6v.jpg",
+    "file": "posters/children-of-blood-and-bone-79095.jpg",
+    "publicId": "v1794863683/amc-cdn/content/general/cdqftvgnwgnwgpva2k6v.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_crop,w_800,h_400,e_blur:2000/c_limit,w_3840/f_auto/q_auto/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/hero/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1784229054/amc-cdn/content/general/yjuvzd8oynxsvygzazgx.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/hero/01.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571961/amc-cdn/production/2/movies/79100/79095/MovieStills/385161R8.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571963/amc-cdn/production/2/movies/79100/79095/MovieStills/385161R9.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571952/amc-cdn/production/2/movies/79100/79095/MovieStills/385161R2.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571953/amc-cdn/production/2/movies/79100/79095/MovieStills/385161R3.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571955/amc-cdn/production/2/movies/79100/79095/MovieStills/385161R4.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571956/amc-cdn/production/2/movies/79100/79095/MovieStills/385161R5.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571958/amc-cdn/production/2/movies/79100/79095/MovieStills/385161R6.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794571959/amc-cdn/production/2/movies/79100/79095/MovieStills/385161R7.jpg",
+     "file": "assets/movies/children-of-blood-and-bone-79095/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "the-beekeeper-2-82697": {
+   "title": "The Beekeeper 2",
+   "slug": "the-beekeeper-2-82697",
+   "tab": "coming_soon",
+   "rating": "R",
+   "runtime": null,
+   "release": "2027-01-14",
+   "amcUrl": "https://www.amctheatres.com/movies/the-beekeeper-2-82697",
+   "synopsis": "A hunted ex-government assassin continues his revenge on those who wronged him.",
+   "cast": [
+    "Jason Statham",
+    "Jemma Redgrave",
+    "Jeremy Irons",
+    "Yara Shahidi",
+    "Bobby Naderi",
+    "Adam Copeland",
+    "Pom Klementieff",
+    "Emmy Raver-Lampman"
+   ],
+   "director": [
+    "Timo Tjahjanto"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795027893/amc-cdn/content/general/uihej52noxmmnhkayxrn.jpg",
+    "file": "posters/the-beekeeper-2-82697.jpg",
+    "publicId": "v1795027893/amc-cdn/content/general/uihej52noxmmnhkayxrn.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1689297956/content/general/ga77qsatemd65jyqzfnc.jpg",
+     "file": "assets/movies/the-beekeeper-2-82697/hero/00.jpg"
+    }
+   ],
+   "stills": [],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "remain-80301": {
+   "title": "Remain",
+   "slug": "remain-80301",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": null,
+   "release": "2027-02-04",
+   "amcUrl": "https://www.amctheatres.com/movies/remain-80301",
+   "synopsis": null,
+   "cast": [
+    "Jake Gyllenhaal",
+    "Phoebe Dynevor",
+    "Jay O. Sanders",
+    "Julie Hagerty",
+    "Ashley Walters",
+    "Maria Dizzia",
+    "Kieran Mulcare",
+    "Hannah James",
+    "Tracy Ifeachor",
+    "Caleb Ruminer"
+   ],
+   "director": [
+    "M. Night Shyamalan"
+   ],
+   "genres": [
+    "Romance"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1794860303/amc-cdn/content/general/oa9nb6scgxqq6vbuoirp.jpg",
+    "file": "posters/remain-80301.jpg",
+    "publicId": "v1794860303/amc-cdn/content/general/oa9nb6scgxqq6vbuoirp.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1793890179/amc-cdn/content/general/bhz56sbjjrlppqbjgbyb.jpg",
+     "file": "assets/movies/remain-80301/hero/00.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794053157/amc-cdn/production/2/movies/80300/80301/MovieStills/375183R8.jpg",
+     "file": "assets/movies/remain-80301/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794053158/amc-cdn/production/2/movies/80300/80301/MovieStills/375183R9.jpg",
+     "file": "assets/movies/remain-80301/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794053151/amc-cdn/production/2/movies/80300/80301/MovieStills/375183R2.jpg",
+     "file": "assets/movies/remain-80301/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794053152/amc-cdn/production/2/movies/80300/80301/MovieStills/375183R3.jpg",
+     "file": "assets/movies/remain-80301/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794053153/amc-cdn/production/2/movies/80300/80301/MovieStills/375183R4.jpg",
+     "file": "assets/movies/remain-80301/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794053154/amc-cdn/production/2/movies/80300/80301/MovieStills/375183R5.jpg",
+     "file": "assets/movies/remain-80301/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794053155/amc-cdn/production/2/movies/80300/80301/MovieStills/375183R6.jpg",
+     "file": "assets/movies/remain-80301/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1794053156/amc-cdn/production/2/movies/80300/80301/MovieStills/375183R7.jpg",
+     "file": "assets/movies/remain-80301/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "ice-age-boiling-point-78770": {
+   "title": "Ice Age: Boiling Point",
+   "slug": "ice-age-boiling-point-78770",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": null,
+   "release": "2027-02-04",
+   "amcUrl": "https://www.amctheatres.com/movies/ice-age-boiling-point-78770",
+   "synopsis": "Manny, Sid and Diego face a chaotic prehistoric adventure full of dinosaurs and lava.",
+   "cast": [
+    "Denis Leary",
+    "Ray Romano",
+    "John Leguizamo",
+    "Queen Latifah",
+    "Simon Pegg"
+   ],
+   "director": [
+    "John C. Donkin"
+   ],
+   "genres": [
+    "Animation"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795466715/amc-cdn/content/general/xz6xqilbambjckxp9ro3.jpg",
+    "file": "posters/ice-age-boiling-point-78770.jpg",
+    "publicId": "v1795466715/amc-cdn/content/general/xz6xqilbambjckxp9ro3.jpg"
+   },
+   "hero": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1784563175/amc-cdn/content/general/geroviwtxydc1ocfi8di.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/hero/00.jpg"
+    }
+   ],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795695008/amc-cdn/production/2/movies/78800/78770/MovieStills/379870R8.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795695009/amc-cdn/production/2/movies/78800/78770/MovieStills/379870R9.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795522147/amc-cdn/production/2/movies/78800/78770/MovieStills/379870R2.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795522150/amc-cdn/production/2/movies/78800/78770/MovieStills/379870R3.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795522153/amc-cdn/production/2/movies/78800/78770/MovieStills/379870R4.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795695005/amc-cdn/production/2/movies/78800/78770/MovieStills/379870R5.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795695006/amc-cdn/production/2/movies/78800/78770/MovieStills/379870R6.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795695007/amc-cdn/production/2/movies/78800/78770/MovieStills/379870R7.jpg",
+     "file": "assets/movies/ice-age-boiling-point-78770/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "karoshi-84178": {
+   "title": "Karoshi",
+   "slug": "karoshi-84178",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": null,
+   "release": "2027-02-04",
+   "amcUrl": "https://www.amctheatres.com/movies/karoshi-84178",
+   "synopsis": "An action thriller in near-future Manhattan about corporate overwork turned deadly.",
+   "cast": [
+    "Teo Yoo",
+    "Takehiro Hira",
+    "Isabel May",
+    "Giancarlo Esposito",
+    "Bill Camp",
+    "Cynthia Erivo",
+    "Show Kasamatsu"
+   ],
+   "director": [
+    "Takashi Doscher"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1793816568/amc-cdn/content/general/bevubzn9gu0x5k5ldwfs.jpg",
+    "file": "posters/karoshi-84178.jpg",
+    "publicId": "v1793816568/amc-cdn/content/general/bevubzn9gu0x5k5ldwfs.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1795176489/amc-cdn/production/2/movies/84200/84178/MovieStills/373581R2.jpg",
+     "file": "assets/movies/karoshi-84178/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176493/amc-cdn/production/2/movies/84200/84178/MovieStills/373581R5.jpg",
+     "file": "assets/movies/karoshi-84178/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176494/amc-cdn/production/2/movies/84200/84178/MovieStills/373581R6.jpg",
+     "file": "assets/movies/karoshi-84178/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176490/amc-cdn/production/2/movies/84200/84178/MovieStills/373581R3.jpg",
+     "file": "assets/movies/karoshi-84178/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176491/amc-cdn/production/2/movies/84200/84178/MovieStills/373581R4.jpg",
+     "file": "assets/movies/karoshi-84178/stills/04.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "narnia-the-magician-s-nephew-83830": {
+   "title": "Narnia: The Magician's Nephew",
+   "slug": "narnia-the-magician-s-nephew-83830",
+   "tab": "coming_soon",
+   "rating": "PG",
+   "runtime": null,
+   "release": "2027-02-11",
+   "amcUrl": "https://www.amctheatres.com/movies/narnia-the-magician-s-nephew-83830",
+   "synopsis": "Greta Gerwig adapts the origin story of Narnia.",
+   "cast": [
+    "David McKenna",
+    "Emma Mackey",
+    "Beatrice Campbell",
+    "Daniel Craig",
+    "Ciaran Hinds",
+    "Meryl Streep",
+    "Carey Mulligan",
+    "Denise Gough",
+    "Kobna Holdbrook-Smith",
+    "Susan Wokoma"
+   ],
+   "director": [
+    "Greta Gerwig"
+   ],
+   "genres": [
+    "Adventure"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1791858578/amc-cdn/content/general/qsr9pisiszjqx1lnqi1h.jpg",
+    "file": "posters/narnia-the-magician-s-nephew-83830.jpg",
+    "publicId": "v1791858578/amc-cdn/content/general/qsr9pisiszjqx1lnqi1h.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176324/amc-cdn/production/2/movies/83800/83830/MovieStills/373989R3.jpg",
+     "file": "assets/movies/narnia-the-magician-s-nephew-83830/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176325/amc-cdn/production/2/movies/83800/83830/MovieStills/373989R4.jpg",
+     "file": "assets/movies/narnia-the-magician-s-nephew-83830/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176327/amc-cdn/production/2/movies/83800/83830/MovieStills/373989R5.jpg",
+     "file": "assets/movies/narnia-the-magician-s-nephew-83830/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176328/amc-cdn/production/2/movies/83800/83830/MovieStills/373989R6.jpg",
+     "file": "assets/movies/narnia-the-magician-s-nephew-83830/stills/03.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176329/amc-cdn/production/2/movies/83800/83830/MovieStills/373989R7.jpg",
+     "file": "assets/movies/narnia-the-magician-s-nephew-83830/stills/04.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176330/amc-cdn/production/2/movies/83800/83830/MovieStills/373989R8.jpg",
+     "file": "assets/movies/narnia-the-magician-s-nephew-83830/stills/05.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176331/amc-cdn/production/2/movies/83800/83830/MovieStills/373989R9.jpg",
+     "file": "assets/movies/narnia-the-magician-s-nephew-83830/stills/06.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1795176323/amc-cdn/production/2/movies/83800/83830/MovieStills/373989R2.jpg",
+     "file": "assets/movies/narnia-the-magician-s-nephew-83830/stills/07.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  },
+  "k-pop-the-debut-80942": {
+   "title": "K-Pop: The Debut",
+   "slug": "k-pop-the-debut-80942",
+   "tab": "coming_soon",
+   "rating": null,
+   "runtime": null,
+   "release": "2027-02-25",
+   "amcUrl": "https://www.amctheatres.com/movies/k-pop-the-debut-80942",
+   "synopsis": "A Korean-American woman defies her family to enter a TV contest to form a K-pop group.",
+   "cast": [
+    "Ji-Young Yoo",
+    "Eric Nam",
+    "Tony Revolori",
+    "Yoo Ji-Tae",
+    "Renata Vaca",
+    "Ahin Lee",
+    "Hyongchol Lee",
+    "Kang Sora",
+    "Sung Jun",
+    "Aliyah Turner",
+    "Gia Kim",
+    "Park Jubi"
+   ],
+   "director": [
+    "Benson Lee"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "poster": {
+    "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_limit,w_640/f_auto/q_auto/v1795522358/amc-cdn/production/2/movies/80900/80942/Poster/396863R1.jpg",
+    "file": "posters/k-pop-the-debut-80942.jpg",
+    "publicId": "v1795522358/amc-cdn/production/2/movies/80900/80942/Poster/396863R1.jpg"
+   },
+   "hero": [],
+   "stills": [
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1795176518/amc-cdn/production/2/movies/80900/80942/MovieStills/396863R2.jpg",
+     "file": "assets/movies/k-pop-the-debut-80942/stills/00.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176520/amc-cdn/production/2/movies/80900/80942/MovieStills/396863R4.jpg",
+     "file": "assets/movies/k-pop-the-debut-80942/stills/01.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176521/amc-cdn/production/2/movies/80900/80942/MovieStills/396863R5.jpg",
+     "file": "assets/movies/k-pop-the-debut-80942/stills/02.jpg"
+    },
+    {
+     "url": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_1080,h_600,g_center/f_auto/q_auto/v1795176519/amc-cdn/production/2/movies/80900/80942/MovieStills/396863R3.jpg",
+     "file": "assets/movies/k-pop-the-debut-80942/stills/03.jpg"
+    }
+   ],
+   "extra": [],
+   "synopsisNote": "summary written for this clone, not AMC text"
+  }
+ }
+}
