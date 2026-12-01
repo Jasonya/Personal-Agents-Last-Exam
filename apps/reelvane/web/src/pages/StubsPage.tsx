@@ -92,51 +92,54 @@ const rows: { label: string; note?: string; cells: [Cell, Cell, Cell, Cell] }[] 
 
 export function StubsPage() {
   useTitle(`${brand.shortName} ${brand.rewardsName}`);
-  const [tab, setTab] = useState<TierId>("insider");
+  const [tab, setTab] = useState<TierId>("premiere");
   const active = tiers.find((tier) => tier.id === tab) ?? tiers[0];
 
   return (
     <div>
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#4a148c] via-[#6a1b9a] to-[#120818] px-4 py-20 text-center">
+      <section className="galaxy paused relative flex min-h-[340px] items-center justify-center overflow-hidden px-4 py-16 text-center">
         <div className="relative">
-          <p className="text-sm font-bold tracking-[0.35em] text-white/80">{brand.shortName} {brand.rewardsName.toUpperCase()}</p>
-          <h1 className="mt-3 text-4xl font-black uppercase md:text-6xl">Perks & Possibilities</h1>
-          <p className="mt-3 text-lg text-white/85">For everyone who comes to the movies.</p>
-          <p className="mt-8 text-xs font-bold tracking-[0.2em]">SELECT A TAB TO LEARN MORE</p>
+          <p className="text-sm font-bold tracking-[0.35em] text-white/90">{brand.shortName} {brand.rewardsName.toUpperCase()}</p>
+          <h1 className="mt-4 text-4xl font-black uppercase tracking-wide text-white md:text-6xl">Perks & Possibilities</h1>
+          <p className="mt-2 text-3xl font-black uppercase tracking-wide text-white md:text-5xl">For Everyone</p>
         </div>
       </section>
-      <div className="flex gap-1 overflow-x-auto bg-black px-2 pt-2" role="tablist" aria-label="Rewards tiers">
+      <div className="bg-black px-4 py-8 text-center">
+        <p className="text-sm text-white/90">Movies are better with rewards. Find the {brand.shortName} {brand.rewardsName} tier with perks that work for you.</p>
+        <p className="mt-3 text-xs font-bold tracking-[0.2em]">SELECT A TAB TO LEARN MORE</p>
+      </div>
+      <div className="flex justify-center gap-2 overflow-x-auto bg-black px-4 pb-4" role="tablist" aria-label="Rewards tiers">
         {tiers.map((tier) => (
           <button
             key={tier.id}
             type="button"
             role="tab"
             aria-selected={tab === tier.id}
-            className="min-w-[140px] flex-1 rounded-t-2xl px-2 py-4 text-xs font-extrabold md:text-sm"
-            style={{ background: tier.color, color: tier.ink }}
+            className="min-w-[140px] rounded-full px-4 py-3 text-xs font-extrabold md:text-sm"
+            style={{ background: tier.color, color: tier.ink, outline: tab === tier.id ? "2px solid white" : undefined }}
             onClick={() => setTab(tier.id)}
           >
             {tier.name}
           </button>
         ))}
       </div>
-      <section className="bg-black px-4 py-10 text-center" aria-label={`${active.heading} details`}>
-        <h2 className="text-3xl font-bold">{active.heading}</h2>
-        <ul className="mx-auto mt-4 max-w-md space-y-2 text-sm text-white/80">
-          {active.perks.map((perk) => (
-            <li key={perk}>{perk}</li>
-          ))}
-        </ul>
-        <Link to={active.href} className={`${pillSolid} mt-6`}>
-          {active.cta}
-        </Link>
-        <ul className="mx-auto mt-8 flex max-w-4xl flex-wrap items-center justify-center gap-4">
-          {stubPerkIcons.map((src) => (
-            <li key={src} className="flex h-16 w-16 items-center justify-center rounded-full bg-white/10 p-2">
-              <img src={src} alt="" className="max-h-full max-w-full object-contain" />
-            </li>
-          ))}
-        </ul>
+      <section className="px-4 py-12" style={{ background: "linear-gradient(180deg, #f6c98a 0%, #f3d7a4 40%, #f7e7c4 100%)", color: "#1a1400" }} aria-label={`${active.heading} details`}>
+        <div className="mx-auto grid max-w-5xl items-center gap-8 md:grid-cols-[1fr_1.4fr]">
+          <div>
+            <p className="text-xs font-bold tracking-[0.25em]">{brand.shortName} {brand.rewardsName.toUpperCase()}</p>
+            <h2 className="mt-2 text-4xl font-black uppercase">{active.heading}</h2>
+            <p className="mt-3 text-sm">{active.perks[0]}</p>
+            <Link to={active.href} className={`${pillSolid} mt-5`}>{active.cta}</Link>
+          </div>
+          <ul className="grid grid-cols-3 gap-3">
+            {stubPerkIcons.slice(0, 3).map((src, index) => (
+              <li key={src} className="text-center text-xs font-bold">
+                <img src={src} alt="" className="mx-auto h-24 w-24 object-contain" />
+                <span className="mt-2 block">{active.perks[index] ?? active.perks[0]}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
       <section className="relative overflow-hidden bg-[#4a1570] px-4 py-16">
         <img src={stubBanners[1] ?? stubBanners[0]} alt="" className="absolute inset-0 h-full w-full object-cover opacity-40" />

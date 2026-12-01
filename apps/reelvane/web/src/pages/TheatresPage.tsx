@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { brand, theatreTitle } from "../brand.ts";
+import { directoryMarkets } from "../data/directoryMarkets.ts";
 import { getMarket, markets, theatres } from "../data/theatres.ts";
 import { useTitle } from "../lib/useTitle.ts";
 
@@ -10,7 +11,6 @@ export function TheatresPage() {
   const [query, setQuery] = useState("");
   const [tab, setTab] = useState<"markets" | "states">("markets");
   const [note, setNote] = useState("");
-  const [showAllMarkets, setShowAllMarkets] = useState(false);
 
   const matches = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -25,28 +25,28 @@ export function TheatresPage() {
   const states = [...new Set(markets.map((market) => market.state))].sort();
 
   return (
-    <div className="mx-auto max-w-[1100px] px-4 py-8">
-      <h1 className="text-4xl font-bold">Find a Theatre</h1>
-      <p className="mt-2 max-w-3xl text-sm text-white/60">Locations are the public theatre list. Formats shown on each theatre are generated from its screen count.</p>
-      <label className="mt-6 block text-sm" htmlFor="theatre-search">
-        City, state, or theatre name
+    <div className="mx-auto max-w-[1248px] px-4 pb-8 pt-6">
+      <h1 className="text-[2.25rem] font-black tracking-[-0.03em]">Find a Theatre</h1>
+      <label className="relative mt-5 block" htmlFor="theatre-search">
+        <span className="sr-only">City, state, or theatre name</span>
         <input
           id="theatre-search"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          placeholder="Try Chicago or 60601"
-          className="mt-2 w-full border border-white/20 bg-black px-4 py-3 text-base"
+          placeholder="Search by City, Zip or Theatre"
+          className="h-14 w-full rounded-md bg-[#2a2a2a] px-4 pr-12 text-base"
         />
+        <span className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-white/70" aria-hidden="true">⌕</span>
       </label>
       <button
         type="button"
-        className="mt-3 text-sm text-[var(--c-link)]"
+        className="mt-3 inline-flex items-center gap-2 text-sm text-[var(--c-link)]"
         onClick={() => {
           setNote("Using a sample location: Los Angeles.");
           navigate("/movie-theatres/los-angeles");
         }}
       >
-        Use Current Location
+        <span aria-hidden="true">⌖</span> Use Current Location
       </button>
       {note && <p className="mt-2 text-sm text-white/70">{note}</p>}
       {query.trim() && (
@@ -62,9 +62,9 @@ export function TheatresPage() {
           ))}
         </ul>
       )}
-      <section className="mt-10" aria-labelledby="all-theatres">
+      <section className="mt-8" aria-labelledby="all-theatres">
         <div className="flex items-end justify-between border-b border-white">
-          <h2 id="all-theatres" className="text-2xl font-bold">All Theatres</h2>
+          <h2 id="all-theatres" className="text-[1.75rem] font-black tracking-[-0.03em]">All Theatres</h2>
           <div role="tablist" aria-label="Theatre directory">
             {(["markets", "states"] as const).map((item) => (
               <button
@@ -82,20 +82,15 @@ export function TheatresPage() {
         </div>
         {tab === "markets" ? (
           <>
-            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-4">
-              {(showAllMarkets ? [...markets].sort((a, b) => a.name.localeCompare(b.name)) : [...markets].sort((a, b) => a.name.localeCompare(b.name)).slice(0, 48)).map((market) => (
-                <li key={market.slug}>
-                  <Link to={`/movie-theatres/${market.slug}`} className="text-sm text-[var(--c-link)]">
-                    {market.name}, {market.stateCode} ›
+            <ul className="mt-4 columns-2 gap-x-8 sm:columns-4">
+              {directoryMarkets.map((market) => (
+                <li key={market.slug} className="mb-2 break-inside-avoid">
+                  <Link to={getMarket(market.slug) ? `/movie-theatres/${market.slug}` : "/movie-theatres"} className="text-sm text-[var(--c-link)]">
+                    {market.name} ›
                   </Link>
                 </li>
               ))}
             </ul>
-            {markets.length > 48 && (
-              <button type="button" className="mt-4 text-sm text-[var(--c-link)]" onClick={() => setShowAllMarkets((value) => !value)}>
-                {showAllMarkets ? "Show fewer markets" : `Show all ${markets.length} markets`}
-              </button>
-            )}
           </>
         ) : (
           <div className="mt-4 space-y-6">

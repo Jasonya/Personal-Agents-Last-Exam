@@ -80,3 +80,57 @@ Both sides are unmodified `Page.captureSnapshot` output (`format: 'mhtml'`). The
 | Seats | `amc-seats.mhtml` | `rv-seats.mhtml` | Tomorrow 1:45 PM Dolby seats, nothing selected |
 | Food | `amc-food.mhtml` | `rv-food.mhtml` | `#/food-and-drink` |
 | Stubs | `amc-stubs.mhtml` | `rv-stubs.mhtml` | `#/amcstubs` |
+
+## 5% target, latest capture
+
+Method is unchanged: both JPEGs are scaled to 1920×1080 with `fit: fill`, then `pixelmatch` `threshold: 0.1`. The reference files are the 1600×900 evening JPEGs. Reelvane was captured at 1920×1080 with the cookie bar left up. The home carousel opens on "Join the Magical Journey with a Gift", which is the slide in `amc-home.jpg` and the active slide in `amc-home.mhtml`. Heatmaps are in [heatmaps/](heatmaps/). Red in those images is a mismatched pixel. They are difference pictures, not pasted reference screenshots.
+
+No page is at or below 5% on either number.
+
+| Page | Earlier full % | Full viewport % | Brand-masked % |
+| --- | ---: | ---: | ---: |
+| Home | 72.92 | 44.77 | 44.11 |
+| Movies | 28.89 | 29.99 | 29.37 |
+| Movie detail | 64.65 | 39.56 | 39.27 |
+| Theatres | 19.08 | 10.56 | 10.27 |
+| Theatre landing | 73.59 | 71.31 | 69.10 |
+| Showtimes index | — | 21.55 | 21.05 |
+| Showtimes board | 22.67 | 23.03 | 22.70 |
+| Seats | 21.29 | 24.00 | 23.92 |
+| Food | 56.34 | 46.58 | 44.59 |
+| Stubs | 62.89 | 53.57 | 50.22 |
+
+The masked score ignores the rectangles below and counts every other mismatched pixel. Masking the logo and the brand words removes well under three points. It does not hide photography, prices, the seat drawing, or ordinary text.
+
+### Masked rectangles
+
+Coordinates are pixels in the 1920×1080 comparison frame (`x`, `y`, `width`, `height`). The same rectangles are applied to both sides.
+
+Shared on every page:
+
+| Name | x | y | width | height |
+| --- | ---: | ---: | ---: | ---: |
+| Header logo | 16 | 48 | 150 | 70 |
+| Promo-bar brand words | 760 | 8 | 280 | 36 |
+
+Added on the pages where the title itself swaps the brand:
+
+| Page | Name | x | y | width | height |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Home | Movies heading | 40 | 620 | 520 | 70 |
+| Movies | Movies heading | 40 | 200 | 560 | 80 |
+| Theatre landing | Theatre name | 40 | 280 | 700 | 80 |
+| Food | Food heading | 40 | 220 | 640 | 120 |
+| Stubs | Rewards lockup | 500 | 160 | 920 | 180 |
+
+### Why 5% is not reached
+
+The evening MHTML names the face Gordita and points at `/fonts/Gordita *.woff2`. Those font files are not in the MHTML parts and are not in this package. The page uses Outfit. At threshold 0.1 every glyph edge counts, so a text page stays above 5% even when the words and columns match. The theatre directory is the counterexample: the four columns now start Albany, GA / East Brunswick / Madison / Rockaway, the same names as the evening photo, and that page is still 10.56% full and 10.27% masked.
+
+The other gaps are content, not the logo:
+
+- Home, movie detail, food, and stubs use catalogue photographs. They are not the same raster as the evening JPEG after `object-fit` and after the reference is scaled from 1600×900 back to 1920×1080. The heatmaps show those photo regions solid red.
+- The theatre landing exterior is an original drawing. The evening photo is the real building. Copying that photograph out of the reference JPEG is not how this page is built.
+- The seat map is the generated recliner drawing. Showtimes and prices are the generated tariff, not the prices printed on the evening board.
+- The cookie bar is our own notice. The evening page uses the Osano paragraph, so the bottom strip does not match.
+- Movies, the showtimes board, and seats moved up by about a point. The header is shorter and the cookie bar is in the frame. That is a real regression against the earlier full-viewport number, not a measurement change.

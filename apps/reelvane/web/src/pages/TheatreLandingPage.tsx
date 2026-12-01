@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router-dom";
-import { brand, theatreTitle } from "../brand.ts";
+import { theatreTitle } from "../brand.ts";
 import { MovieCard } from "../components/MovieCard.tsx";
 import { movies } from "../data/movies.ts";
 import { getMarket, getTheatre } from "../data/theatres.ts";
@@ -22,31 +22,28 @@ export function TheatreLandingPage() {
   const playing = movies.filter((movie) => movie.status === "now-playing").slice(0, 8);
   return (
     <div>
-      <section className="bg-gradient-to-br from-[#1a1208] via-[#3a2410] to-black px-4 py-16">
-        <div className="mx-auto grid max-w-[1100px] items-center gap-8 md:grid-cols-[1.2fr_1fr]">
-          <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-white/60">{market.name}, {market.stateCode}</p>
-            <h1 className="mt-2 text-4xl font-bold md:text-5xl">{theatreTitle(theatre.name)}</h1>
-            <p className="mt-3 max-w-xl text-sm text-white/80">{theatre.address}</p>
-            <p className="mt-2 text-sm text-white/60">{theatre.auditoriums.length} auditoriums · reserved seating</p>
-            <Link to={`/movie-theatres/${market.slug}/${theatre.slug}/showtimes`} className={`${pillSolid} mt-6`}>Get Tickets</Link>
+      <section className="relative flex h-[420px] items-center overflow-hidden">
+        <img src="/amc/generated/theatre-exterior.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-black/10" />
+        <div className="relative mx-auto w-full max-w-[1248px] px-4">
+          <p className="max-w-xl text-xs text-white/80">Reserved seating · recliner auditoriums · {market.name}, {market.stateCode}</p>
+          <h1 className="mt-2 text-4xl font-black tracking-[-0.03em] md:text-5xl">{theatreTitle(theatre.name)}</h1>
+          <p className="mt-2 text-lg">Featuring heated signature recliners</p>
+          <p className="mt-1 text-sm text-white/80">{theatre.address}</p>
+          <div className="mt-5 flex flex-wrap items-center gap-3">
+            <Link to={`/movie-theatres/${market.slug}/${theatre.slug}/showtimes`} className={pillSolid}>Get Tickets</Link>
+            <Link to="/food-and-drink" className={pillSolid}>Order Food & Drinks</Link>
           </div>
-          <svg viewBox="0 0 480 280" className="w-full" role="img" aria-label="Theatre exterior">
-            <rect width="480" height="280" rx="16" fill="#120c08" />
-            <rect x="40" y="70" width="400" height="160" fill="#2a2118" />
-            <rect x="70" y="100" width="90" height="70" fill="#6ec8ff" />
-            <rect x="180" y="100" width="120" height="90" fill="#101820" />
-            <text x="240" y="152" textAnchor="middle" fill="#f5e6c8" fontSize="18" fontWeight="700">{brand.shortName}</text>
-            <rect x="320" y="100" width="90" height="70" fill="#6ec8ff" />
-            <rect x="150" y="190" width="180" height="40" fill="#5a4030" />
-          </svg>
         </div>
       </section>
-      <section className="mx-auto max-w-[1100px] px-4 py-10">
-        <h2 className="text-2xl font-bold">Now playing</h2>
-        <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <section className="bg-[#1a1464] py-8">
+        <div className="mx-auto flex max-w-[1248px] items-end justify-between px-4">
+          <h2 className="text-3xl font-black">Movies at this Theatre</h2>
+          <p className="text-sm text-white/80">See it · Today</p>
+        </div>
+        <ul className="mt-6 flex gap-4 overflow-x-auto px-4">
           {playing.map((movie) => (
-            <li key={movie.id}><MovieCard movie={movie} /></li>
+            <li key={movie.id} className="w-[220px] shrink-0"><MovieCard movie={movie} /></li>
           ))}
         </ul>
       </section>

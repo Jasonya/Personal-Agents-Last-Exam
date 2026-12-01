@@ -47,17 +47,16 @@ export function MovieDetailPage() {
 
   return (
     <article>
-      <section id="movie-hero" className={typeTile ? "bg-black px-4 py-10 text-center" : "relative h-[290px] overflow-hidden xl:h-[420px]"}>
+      <section id="movie-hero" className={typeTile ? "bg-black px-4 py-10 text-center" : "relative"}>
         {backdrop ? (
-          <img src={backdrop} alt="" className="absolute inset-0 h-full w-full object-cover" />
+          <img src={backdrop} alt="" className="block h-auto w-full" />
         ) : typeTile ? (
           <img src={movie.poster} alt="" className="mx-auto h-[460px] w-auto max-w-full" />
         ) : (
-          <img src={movie.poster} alt="" className="absolute inset-0 h-full w-full scale-110 object-cover blur-md" />
+          <img src={movie.poster} alt="" className="block h-auto w-full" />
         )}
-        {!typeTile && <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30" />}
         {typeTile ? <h1 className="mt-6 text-4xl font-extrabold tracking-wide md:text-5xl">{movie.title}</h1> : null}
-        <div className={typeTile ? "mt-5 flex justify-center gap-3" : "absolute inset-x-0 bottom-6 flex justify-center gap-3"}>
+        <div className={typeTile ? "mt-5 flex justify-center gap-3" : "absolute inset-x-0 bottom-[12%] flex justify-center gap-3"}>
           <Link to={tickets} aria-label={`Get Tickets for ${movie.title}`} className={pillSolid}>
             Get Tickets
           </Link>
@@ -68,14 +67,18 @@ export function MovieDetailPage() {
           ) : null}
         </div>
       </section>
-      <p className="mx-4 my-4 rounded-md bg-gradient-to-r from-[#1565e0] via-[#3f51b5] to-[#7b1fa2] px-4 py-3 text-center text-sm font-bold uppercase tracking-wide">
+      <p className="bg-[#1d76c7] px-4 py-3 text-center text-sm font-bold uppercase tracking-wide">
         {[runtimeLabel, shown.rating, formatRelease(movie.releaseDate), genre].filter(Boolean).join(" | ")}
       </p>
       {shown.unconfirmed ? (
-        <p className="mb-2 text-center text-xs text-white/60">{shown.note}</p>
+        <p className="bg-black py-2 text-center text-xs text-white/60">{shown.note}</p>
       ) : null}
-      <Link to="/food-and-drink" className="mx-4 mb-4 block rounded-md bg-[#b71c1c] px-4 py-3 text-center text-sm font-bold uppercase tracking-wide">
-        {brand.shortName} fountain drinks — a cool-down with the show
+      <Link to={tickets} className="relative block min-h-[220px] overflow-hidden bg-[#070b22]">
+        <img src="/amc/assets/home/hero/qcqhsua88tuqfbwt2ogz.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-right" />
+        <span className="relative block max-w-xl px-10 py-10">
+          <span className="block text-3xl font-black leading-tight">Join the Magical Journey with a Gift</span>
+          <span className="mt-2 block text-sm text-white/85">See the movie in RealD 3D and return home with a collectible bag charm.</span>
+        </span>
       </Link>
       {stuck && (
         <div className="sticky z-30 border-y border-white/10 bg-black/95" style={{ top: "var(--header-h)" }}>
@@ -166,7 +169,7 @@ export function MovieDetailPage() {
       )}
       {trailer && (
         <Modal title={`Trailer: ${movie.title}`} onClose={() => setTrailer(false)}>
-          <TrailerBody title={movie.title} youtubeId={clip?.youtubeId} />
+          <TrailerBody title={movie.title} poster={movie.poster} stills={movie.stills} />
         </Modal>
       )}
       {still !== null && (

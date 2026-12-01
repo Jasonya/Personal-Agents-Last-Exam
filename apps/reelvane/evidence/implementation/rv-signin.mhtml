@@ -1,264 +1,278 @@
 From: <Saved by Blink>
-Snapshot-Content-Location: http://127.0.0.1:4317/#/sign-in
+Snapshot-Content-Location: http://127.0.0.1:4321/#/sign-in
 Subject: Sign In | REELVANE
-Date: Tue, 01 Dec 2026 05:12:45 GMT
+Date: Tue, 01 Dec 2026 07:01:47 GMT
 MIME-Version: 1.0
 Content-Type: multipart/related;
 	type="text/html";
-	boundary="----MultipartBoundary--qeJ9FI94CyfeRtxrxynLcVOpnaveMItMlxJuLcy7w2----"
+	boundary="----MultipartBoundary--Qu1RCUpaaCCbYnFPf1ghMIulvfMKkMQYWTWtCUZlPy----"
 
 
-------MultipartBoundary--qeJ9FI94CyfeRtxrxynLcVOpnaveMItMlxJuLcy7w2----
+------MultipartBoundary--Qu1RCUpaaCCbYnFPf1ghMIulvfMKkMQYWTWtCUZlPy----
 Content-Type: text/html
-Content-ID: <frame-C62B555F1471562C5B15FF07A7F3284A@mhtml.blink>
+Content-ID: <frame-5C95E370D46739C405193B9CB1661401@mhtml.blink>
 Content-Transfer-Encoding: quoted-printable
-Content-Location: http://127.0.0.1:4317/#/sign-in
+Content-Location: http://127.0.0.1:4321/#/sign-in
 
 <!DOCTYPE html><html lang=3D"en" style=3D"--c-red: #E31837; --c-red-dark: #=
 D0112B; --c-link: #2AA8F2; --c-bg: #000000; --c-card: #15181b; --c-panel: #=
 1b2730; --c-banner: #3d0a5a; --c-seat: #6a6fd8; --c-screen: #b7c4ff; --c-go=
 ld: #c6a15b; --c-insider: #2ec4e6; --c-go: #3ddc97; --c-prem: #f0c14a; --c-=
-alist: #8e1528; --c-compare: #6d28d9; --c-muted: #b8b8b8; --header-h: 135px=
+alist: #8e1528; --c-compare: #6d28d9; --c-muted: #b8b8b8; --header-h: 153px=
 ;" data-rv-inline=3D"0"><head><meta http-equiv=3D"Content-Type" content=3D"=
 text/html; charset=3DUTF-8">
  =20
   <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
 1">
   <title>Sign In | REELVANE</title>
-  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4317/77de9497-5997-4f25-=
-8070-82b27833fdae">
+  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4321/f5f4438c-ca5d-47a7-=
+b6f0-6ab6950b2822">
 </head>
 <body>
-  <div id=3D"root"><a href=3D"http://127.0.0.1:4317/#content" class=3D"skip=
+  <div id=3D"root"><a href=3D"http://127.0.0.1:4321/#content" class=3D"skip=
 -link">Skip to content</a><div class=3D"sticky top-0 z-50"><div class=3D"re=
-lative bg-[var(--c-red)] px-10 py-2 text-center text-sm" role=3D"region" ar=
-ia-label=3D"Promotion"><p>12/1 ONLY: Buy $50 in online REELVANE gift cards =
-and get a $10 bonus card. <a class=3D"underline" href=3D"http://127.0.0.1:4=
-317/#/gift-cards" data-discover=3D"true">See gift cards</a></p><button type=
-=3D"button" class=3D"absolute right-3 top-1/2 -translate-y-1/2" aria-label=
-=3D"Dismiss promotion"><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"c=
-urrentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4"><p=
-ath d=3D"M6 6l12 12M18 6L6 18"></path></svg></button></div><header class=3D=
-"bg-black"><div class=3D"mx-auto flex max-w-[1200px] items-center gap-4 px-=
-4 py-3"><button type=3D"button" class=3D"lg:hidden" aria-expanded=3D"false"=
- aria-controls=3D"mobile-menu" aria-label=3D"Open menu"><span class=3D"text=
--xl leading-none">=E2=98=B0</span></button><a aria-label=3D"REELVANE home" =
-class=3D"shrink-0" href=3D"http://127.0.0.1:4317/#/" data-discover=3D"true"=
-><span class=3D"inline-flex flex-col leading-none text-[var(--c-red)]"><spa=
-n class=3D"text-[22px] font-extrabold tracking-tight">REELVANE</span><span =
-class=3D"text-[9px] font-semibold tracking-[0.28em]">THEATRES</span></span>=
-</a><nav aria-label=3D"Primary" class=3D"hidden items-center gap-5 text-[15=
-px] lg:flex"><a href=3D"http://127.0.0.1:4317/#/movies" data-discover=3D"tr=
-ue">See a Movie</a><a href=3D"http://127.0.0.1:4317/#/movie-theatres" data-=
-discover=3D"true">Find a Theatre</a><a href=3D"http://127.0.0.1:4317/#/food=
--and-drink" data-discover=3D"true">Food &amp; Drinks</a><div class=3D"relat=
-ive"><button type=3D"button" class=3D"inline-flex items-center gap-1" aria-=
-expanded=3D"false" aria-controls=3D"_r_5_" aria-haspopup=3D"menu"><span>Mor=
-e</span><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" st=
-roke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M6 9l6=
- 6 6-6"></path></svg></button></div></nav><div class=3D"ml-auto hidden item=
-s-center gap-4 md:flex"><div class=3D"relative w-44 lg:w-56"><div class=3D"=
-flex items-center rounded-full border border-white/25 bg-black px-3"><input=
- role=3D"searchbox" aria-label=3D"Search movies and theatres" aria-controls=
-=3D"_r_6_" aria-expanded=3D"false" aria-autocomplete=3D"list" placeholder=
-=3D"Search" autocomplete=3D"off" class=3D"w-full bg-transparent py-1.5 text=
--sm outline-none placeholder:text-white/50" value=3D""><svg viewBox=3D"0 0 =
-24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidd=
-en=3D"true" class=3D"h-4 w-4 shrink-0 text-white/70"><circle cx=3D"11" cy=
-=3D"11" r=3D"6"></circle><path d=3D"M16 16l5 5"></path></svg></div></div><a=
- class=3D"inline-flex items-center gap-1 text-sm" href=3D"http://127.0.0.1:=
-4317/#/movie-theatres" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fi=
-ll=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"tru=
-e" class=3D"h-5 w-5"><path d=3D"M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0=
- 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8z"></path><path =
-d=3D"M12 6v12"></path></svg><span class=3D"hidden xl:inline">Showtimes</spa=
-n></a><a class=3D"inline-flex items-center gap-1 text-sm" href=3D"http://12=
-7.0.0.1:4317/#/sign-in" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" f=
-ill=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"tr=
-ue" class=3D"h-5 w-5"><circle cx=3D"12" cy=3D"8" r=3D"3"></circle><path d=
-=3D"M5 19c1.4-3 3.8-4.5 7-4.5S17.6 16 19 19"></path></svg>Sign In</a><div c=
+lative bg-[#e51937] px-10 py-3 text-center text-sm" role=3D"region" aria-la=
+bel=3D"Site notification"><p>11/30 ONLY: Buy $50 in online <a class=3D"font=
+-bold text-white underline" href=3D"http://127.0.0.1:4321/#/gift-cards" dat=
+a-discover=3D"true">REELVANE gift cards</a> and get a $10 bonus card.</p><b=
+utton type=3D"button" class=3D"absolute right-3 top-1/2 -translate-y-1/2" a=
+ria-label=3D"Dismiss promotion"><svg viewBox=3D"0 0 24 24" fill=3D"none" st=
+roke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-=
+4 w-4"><path d=3D"M6 6l12 12M18 6L6 18"></path></svg></button></div><header=
+ class=3D"bg-black"><div class=3D"mx-auto flex h-[72px] max-w-[1248px] item=
+s-center gap-5 px-4"><button type=3D"button" class=3D"lg:hidden" aria-expan=
+ded=3D"false" aria-controls=3D"mobile-menu" aria-label=3D"Open menu"><span =
+class=3D"text-xl leading-none">=E2=98=B0</span></button><a aria-label=3D"RE=
+ELVANE home" class=3D"shrink-0" href=3D"http://127.0.0.1:4321/#/" data-disc=
+over=3D"true"><span class=3D"inline-flex flex-col leading-none text-[var(--=
+c-red)]"><span class=3D"text-[22px] font-extrabold tracking-tight">REELVANE=
+</span><span class=3D"text-[9px] font-semibold tracking-[0.28em]">THEATRES<=
+/span></span></a><nav aria-label=3D"Primary" class=3D"hidden items-center g=
+ap-5 text-[15px] lg:flex"><a href=3D"http://127.0.0.1:4321/#/movies" data-d=
+iscover=3D"true">See a Movie</a><a href=3D"http://127.0.0.1:4321/#/movie-th=
+eatres" data-discover=3D"true">Find a Theatre</a><a href=3D"http://127.0.0.=
+1:4321/#/food-and-drink" data-discover=3D"true">Food &amp; Drinks</a><div c=
 lass=3D"relative"><button type=3D"button" class=3D"inline-flex items-center=
- gap-1" aria-expanded=3D"false" aria-controls=3D"_r_7_" aria-haspopup=3D"me=
-nu"><span>Join Now</span><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D=
-"currentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4">=
-<path d=3D"M6 9l6 6 6-6"></path></svg></button></div></div><a class=3D"ml-a=
-uto md:hidden" aria-label=3D"Sign In" href=3D"http://127.0.0.1:4317/#/sign-=
-in" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=
-=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-6 w-=
-6"><circle cx=3D"12" cy=3D"8" r=3D"3"></circle><path d=3D"M5 19c1.4-3 3.8-4=
-.5 7-4.5S17.6 16 19 19"></path></svg></a></div><div class=3D"border-t borde=
-r-white/10"><div class=3D"mx-auto flex max-w-[1200px] items-center gap-4 px=
--4 py-2 text-[13px]"><p class=3D"inline-flex min-w-0 items-center gap-1"><s=
-vg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=
-=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4 shrink-0 text-[var(--c-link)=
-]"><path d=3D"M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"></path><ci=
-rcle cx=3D"12" cy=3D"10" r=3D"2.2"></circle></svg><a class=3D"text-[var(--c=
--link)]" href=3D"http://127.0.0.1:4317/#/movie-theatres" data-discover=3D"t=
-rue">Find a Theatre Near You</a></p><nav aria-label=3D"Utility" class=3D"ml=
--auto hidden items-center gap-4 text-white/80 lg:flex"><a href=3D"http://12=
-7.0.0.1:4317/#/group-events" data-discover=3D"true">Group Events</a><a href=
-=3D"http://127.0.0.1:4317/#/merchandise" data-discover=3D"true">Merchandise=
-</a><a href=3D"http://127.0.0.1:4317/#/gift-cards" data-discover=3D"true">G=
-ift Cards</a><a href=3D"http://127.0.0.1:4317/#/offers" data-discover=3D"tr=
-ue">Offers</a><a href=3D"http://127.0.0.1:4317/#/discounts" data-discover=
-=3D"true">Discounts</a><a href=3D"http://127.0.0.1:4317/#/on-demand" data-d=
-iscover=3D"true">On Demand</a></nav></div></div></header></div><main id=3D"=
-content"><div class=3D"mx-auto max-w-md px-4 py-12"><h1 class=3D"text-3xl f=
-ont-bold">Sign In</h1><div class=3D"mt-6 bg-[#15181b] p-5"><form class=3D"s=
-pace-y-3"><label class=3D"block text-sm" for=3D"email">Email<input id=3D"em=
-ail" required=3D"" class=3D"mt-1 w-full border border-white/20 bg-black px-=
-3 py-2" type=3D"email" value=3D""></label><label class=3D"block text-sm" fo=
-r=3D"password">Password<input id=3D"password" required=3D"" minlength=3D"4"=
- class=3D"mt-1 w-full border border-white/20 bg-black px-3 py-2" type=3D"pa=
-ssword" value=3D""></label><button type=3D"submit" class=3D"inline-flex ite=
-ms-center justify-center rounded-full bg-[var(--c-red)] px-5 py-2 text-sm f=
-ont-bold text-white hover:bg-[var(--c-red-dark)]">Sign In</button></form><p=
- class=3D"mt-4 text-sm text-white/70">New here? <a class=3D"text-[var(--c-l=
-ink)]" href=3D"http://127.0.0.1:4317/#/join" data-discover=3D"true">Join No=
-w</a></p></div></div></main><footer class=3D"mt-16 bg-[var(--c-card)]"><div=
- class=3D"mx-auto max-w-[1100px] px-4 py-10"><ul class=3D"mb-8 flex justify=
--center gap-3"><li><a aria-label=3D"Facebook" class=3D"flex h-9 w-9 items-c=
-enter justify-center rounded-full border border-white/40" href=3D"http://12=
-7.0.0.1:4317/#/social/facebook" data-discover=3D"true"><svg viewBox=3D"0 0 =
-24 24" fill=3D"currentColor" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=
-=3D"M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-=
-1z"></path></svg></a></li><li><a aria-label=3D"Instagram" class=3D"flex h-9=
- w-9 items-center justify-center rounded-full border border-white/40" href=
-=3D"http://127.0.0.1:4317/#/social/instagram" data-discover=3D"true"><svg v=
-iewBox=3D"0 0 24 24" fill=3D"currentColor" aria-hidden=3D"true" class=3D"h-=
-4 w-4"><path d=3D"M8 4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 =
-4 0 0 1 4-4zm8 2H8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8a2 2 0 0 =
-0-2-2zm-4 2.5A3.5 3.5 0 1 1 8.5 12 3.5 3.5 0 0 1 12 8.5zm4.2-.9a.9.9 0 1 1-=
-.9.9.9.9 0 0 1 .9-.9zM12 10a2 2 0 1 0 2 2 2 2 0 0 0-2-2z"></path></svg></a>=
-</li><li><a aria-label=3D"X" class=3D"flex h-9 w-9 items-center justify-cen=
-ter rounded-full border border-white/40" href=3D"http://127.0.0.1:4317/#/so=
-cial/x" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"currentCo=
-lor" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M5 5l5.8 7.6L5.4 19H=
-7l4-4.8L14.8 19H19l-6-8 5.4-6H16.8L13 9.4 9.4 5H5z"></path></svg></a></li><=
-li><a aria-label=3D"TikTok" class=3D"flex h-9 w-9 items-center justify-cent=
-er rounded-full border border-white/40" href=3D"http://127.0.0.1:4317/#/soc=
-ial/tiktok" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"curre=
-ntColor" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M14 4c.6 2.4 2.2=
- 4 4.6 4.4v2.4c-1.6 0-3-.5-4.2-1.3v6.2a5.2 5.2 0 1 1-5.2-5.2c.3 0 .6 0 .9.1=
-v2.6a2.6 2.6 0 1 0 1.8 2.5V4H14z"></path></svg></a></li><li><a aria-label=
-=3D"YouTube" class=3D"flex h-9 w-9 items-center justify-center rounded-full=
- border border-white/40" href=3D"http://127.0.0.1:4317/#/social/youtube" da=
-ta-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"currentColor" aria-=
-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M21 8.5a3 3 0 0 0-2.1-2.1C17.2=
- 6 12 6 12 6s-5.2 0-6.9.4A3 3 0 0 0 3 8.5 32 32 0 0 0 2.6 12 32 32 0 0 0 3 =
-15.5a3 3 0 0 0 2.1 2.1C6.8 18 12 18 12 18s5.2 0 6.9-.4a3 3 0 0 0 2.1-2.1 32=
- 32 0 0 0 .4-3.5 32 32 0 0 0-.4-3.5zM10.5 14.8V9.2L15.2 12l-4.7 2.8z"></pat=
-h></svg></a></li></ul><div class=3D"grid gap-8 sm:grid-cols-2 lg:grid-cols-=
-4"><nav aria-label=3D"Our Company"><h2 class=3D"mb-3 text-sm font-bold">Our=
- Company</h2><ul class=3D"space-y-2 text-sm text-white/75"><li><a class=3D"=
-hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/our-brand=
-s" data-discover=3D"true">Our Brands</a></li><li><a class=3D"hover:text-whi=
-te hover:underline" href=3D"http://127.0.0.1:4317/#/contact-us" data-discov=
-er=3D"true">Contact Us</a></li><li><a class=3D"hover:text-white hover:under=
-line" href=3D"http://127.0.0.1:4317/#/faqs" data-discover=3D"true">FAQs</a>=
-</li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0=
-.0.1:4317/#/corporate-information" data-discover=3D"true">Corporate Informa=
-tion</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"http=
-://127.0.0.1:4317/#/investor-connect" data-discover=3D"true">REELVANE Inves=
-tor Connect</a></li><li><a class=3D"hover:text-white hover:underline" href=
-=3D"http://127.0.0.1:4317/#/investor-relations" data-discover=3D"true">Inve=
-stor Relations</a></li><li><a class=3D"hover:text-white hover:underline" hr=
-ef=3D"http://127.0.0.1:4317/#/media-center" data-discover=3D"true">Media Ce=
-nter</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"http=
-://127.0.0.1:4317/#/careers" data-discover=3D"true">Careers</a></li><li><a =
-class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/=
-associate-portal" data-discover=3D"true">Associate Portal</a></li><li><a cl=
-ass=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/vu=
-lnerability-reporting" data-discover=3D"true">Vulnerability Reporting</a></=
-li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0=
-.1:4317/#/california-collection-notice" data-discover=3D"true">California C=
-ollection Notice</a></li><li><a class=3D"hover:text-white hover:underline" =
-href=3D"http://127.0.0.1:4317/#/privacy-policy" data-discover=3D"true">REEL=
-VANE Privacy Policy</a></li><li><a class=3D"hover:text-white hover:underlin=
-e" href=3D"http://127.0.0.1:4317/#/terms-of-use" data-discover=3D"true">REE=
-LVANE Terms of Use</a></li><li><a class=3D"hover:text-white hover:underline=
-" href=3D"http://127.0.0.1:4317/#/stubs-terms" data-discover=3D"true">REELV=
-ANE Stubs Terms &amp; Conditions</a></li><li><a class=3D"hover:text-white h=
-over:underline" href=3D"http://127.0.0.1:4317/#/code-of-conduct" data-disco=
-ver=3D"true">Code of Conduct</a></li></ul></nav><nav aria-label=3D"Movies">=
-<h2 class=3D"mb-3 text-sm font-bold">Movies</h2><ul class=3D"space-y-2 text=
--sm text-white/75"><li><a class=3D"hover:text-white hover:underline" href=
-=3D"http://127.0.0.1:4317/#/movies" data-discover=3D"true">Movies</a></li><=
+ gap-1" aria-expanded=3D"false" aria-controls=3D"_r_5_" aria-haspopup=3D"me=
+nu"><span>More</span><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"cur=
+rentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4"><pat=
+h d=3D"M6 9l6 6 6-6"></path></svg></button></div></nav><div class=3D"ml-aut=
+o hidden items-center gap-4 md:flex"><div class=3D"relative w-[240px]"><div=
+ class=3D"flex h-8 items-center rounded-md bg-[#3a3f45] px-3"><input role=
+=3D"searchbox" aria-label=3D"Search movies and theatres" aria-controls=3D"_=
+r_6_" aria-expanded=3D"false" aria-autocomplete=3D"list" placeholder=3D"Sea=
+rch" autocomplete=3D"off" class=3D"w-full bg-transparent py-0 text-sm outli=
+ne-none placeholder:text-white/50" value=3D""><svg viewBox=3D"0 0 24 24" fi=
+ll=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"tru=
+e" class=3D"h-4 w-4 shrink-0 text-white/70"><circle cx=3D"11" cy=3D"11" r=
+=3D"6"></circle><path d=3D"M16 16l5 5"></path></svg></div></div><a class=3D=
+"inline-flex items-center gap-1 text-sm" href=3D"http://127.0.0.1:4321/#/mo=
+vie-theatres" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"non=
+e" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=
+=3D"h-5 w-5"><path d=3D"M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4=
+v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8z"></path><path d=3D"M12=
+ 6v12"></path></svg><span class=3D"hidden xl:inline">Showtimes</span></a><a=
+ class=3D"inline-flex items-center gap-1 text-sm" href=3D"http://127.0.0.1:=
+4321/#/sign-in" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"n=
+one" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"true" clas=
+s=3D"h-5 w-5"><circle cx=3D"12" cy=3D"8" r=3D"3"></circle><path d=3D"M5 19c=
+1.4-3 3.8-4.5 7-4.5S17.6 16 19 19"></path></svg>Sign In</a><div class=3D"re=
+lative"><button type=3D"button" class=3D"inline-flex items-center gap-1" ar=
+ia-expanded=3D"false" aria-controls=3D"_r_7_" aria-haspopup=3D"menu"><span>=
+Join Now</span><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentCo=
+lor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=3D=
+"M6 9l6 6 6-6"></path></svg></button></div></div><a class=3D"ml-auto md:hid=
+den" aria-label=3D"Sign In" href=3D"http://127.0.0.1:4321/#/sign-in" data-d=
+iscover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"current=
+Color" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-6 w-6"><circle =
+cx=3D"12" cy=3D"8" r=3D"3"></circle><path d=3D"M5 19c1.4-3 3.8-4.5 7-4.5S17=
+.6 16 19 19"></path></svg></a></div><div class=3D"border-t border-white/10"=
+><div class=3D"mx-auto flex h-9 max-w-[1248px] items-center gap-4 px-4 text=
+-xs"><p class=3D"inline-flex min-w-0 items-center gap-1"><svg viewBox=3D"0 =
+0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hi=
+dden=3D"true" class=3D"h-4 w-4 shrink-0 text-[var(--c-link)]"><path d=3D"M1=
+2 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"></path><circle cx=3D"12" c=
+y=3D"10" r=3D"2.2"></circle></svg><a class=3D"text-[var(--c-link)]" href=3D=
+"http://127.0.0.1:4321/#/movie-theatres" data-discover=3D"true">Find a Thea=
+tre Near You</a></p><nav aria-label=3D"Utility" class=3D"ml-auto hidden ite=
+ms-center gap-4 text-white/80 lg:flex"><a href=3D"http://127.0.0.1:4321/#/g=
+roup-events" data-discover=3D"true">Group Events</a><a href=3D"http://127.0=
+.0.1:4321/#/merchandise" data-discover=3D"true">Merchandise</a><a href=3D"h=
+ttp://127.0.0.1:4321/#/gift-cards" data-discover=3D"true">Gift Cards</a><a =
+href=3D"http://127.0.0.1:4321/#/offers" data-discover=3D"true">Offers</a><a=
+ href=3D"http://127.0.0.1:4321/#/discounts" data-discover=3D"true">Discount=
+s</a><a href=3D"http://127.0.0.1:4321/#/on-demand" data-discover=3D"true">O=
+n Demand</a></nav></div></div></header></div><main id=3D"content"><div clas=
+s=3D"mx-auto max-w-md px-4 py-12"><h1 class=3D"text-3xl font-bold">Sign In<=
+/h1><div class=3D"mt-6 bg-[#15181b] p-5"><form class=3D"space-y-3"><label c=
+lass=3D"block text-sm" for=3D"email">Email<input id=3D"email" required=3D""=
+ class=3D"mt-1 w-full border border-white/20 bg-black px-3 py-2" type=3D"em=
+ail" value=3D""></label><label class=3D"block text-sm" for=3D"password">Pas=
+sword<input id=3D"password" required=3D"" minlength=3D"4" class=3D"mt-1 w-f=
+ull border border-white/20 bg-black px-3 py-2" type=3D"password" value=3D""=
+></label><button type=3D"submit" class=3D"inline-flex items-center justify-=
+center rounded-full bg-[var(--c-red)] px-5 py-2 text-sm font-bold text-whit=
+e hover:bg-[var(--c-red-dark)]">Sign In</button></form><p class=3D"mt-4 tex=
+t-sm text-white/70">New here? <a class=3D"text-[var(--c-link)]" href=3D"htt=
+p://127.0.0.1:4321/#/join" data-discover=3D"true">Join Now</a></p></div></d=
+iv></main><footer class=3D"mt-16 bg-[var(--c-card)]"><div class=3D"mx-auto =
+max-w-[1100px] px-4 py-10"><ul class=3D"mb-8 flex justify-center gap-3"><li=
+><a aria-label=3D"Facebook" class=3D"flex h-9 w-9 items-center justify-cent=
+er rounded-full border border-white/40" href=3D"http://127.0.0.1:4321/#/soc=
+ial/facebook" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"cur=
+rentColor" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M14 9h3V6h-3c-=
+2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"></path></svg><=
+/a></li><li><a aria-label=3D"Instagram" class=3D"flex h-9 w-9 items-center =
+justify-center rounded-full border border-white/40" href=3D"http://127.0.0.=
+1:4321/#/social/instagram" data-discover=3D"true"><svg viewBox=3D"0 0 24 24=
+" fill=3D"currentColor" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M=
+8 4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4zm8 2H8a=
+2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm-4 2.5A3.5 3=
+.5 0 1 1 8.5 12 3.5 3.5 0 0 1 12 8.5zm4.2-.9a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.=
+9zM12 10a2 2 0 1 0 2 2 2 2 0 0 0-2-2z"></path></svg></a></li><li><a aria-la=
+bel=3D"X" class=3D"flex h-9 w-9 items-center justify-center rounded-full bo=
+rder border-white/40" href=3D"http://127.0.0.1:4321/#/social/x" data-discov=
+er=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"currentColor" aria-hidden=3D=
+"true" class=3D"h-4 w-4"><path d=3D"M5 5l5.8 7.6L5.4 19H7l4-4.8L14.8 19H19l=
+-6-8 5.4-6H16.8L13 9.4 9.4 5H5z"></path></svg></a></li><li><a aria-label=3D=
+"TikTok" class=3D"flex h-9 w-9 items-center justify-center rounded-full bor=
+der border-white/40" href=3D"http://127.0.0.1:4321/#/social/tiktok" data-di=
+scover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"currentColor" aria-hidde=
+n=3D"true" class=3D"h-4 w-4"><path d=3D"M14 4c.6 2.4 2.2 4 4.6 4.4v2.4c-1.6=
+ 0-3-.5-4.2-1.3v6.2a5.2 5.2 0 1 1-5.2-5.2c.3 0 .6 0 .9.1v2.6a2.6 2.6 0 1 0 =
+1.8 2.5V4H14z"></path></svg></a></li><li><a aria-label=3D"YouTube" class=3D=
+"flex h-9 w-9 items-center justify-center rounded-full border border-white/=
+40" href=3D"http://127.0.0.1:4321/#/social/youtube" data-discover=3D"true">=
+<svg viewBox=3D"0 0 24 24" fill=3D"currentColor" aria-hidden=3D"true" class=
+=3D"h-4 w-4"><path d=3D"M21 8.5a3 3 0 0 0-2.1-2.1C17.2 6 12 6 12 6s-5.2 0-6=
+.9.4A3 3 0 0 0 3 8.5 32 32 0 0 0 2.6 12 32 32 0 0 0 3 15.5a3 3 0 0 0 2.1 2.=
+1C6.8 18 12 18 12 18s5.2 0 6.9-.4a3 3 0 0 0 2.1-2.1 32 32 0 0 0 .4-3.5 32 3=
+2 0 0 0-.4-3.5zM10.5 14.8V9.2L15.2 12l-4.7 2.8z"></path></svg></a></li></ul=
+><div class=3D"grid gap-8 sm:grid-cols-2 lg:grid-cols-4"><nav aria-label=3D=
+"Our Company"><h2 class=3D"mb-3 text-sm font-bold">Our Company</h2><ul clas=
+s=3D"space-y-2 text-sm text-white/75"><li><a class=3D"hover:text-white hove=
+r:underline" href=3D"http://127.0.0.1:4321/#/our-brands" data-discover=3D"t=
+rue">Our Brands</a></li><li><a class=3D"hover:text-white hover:underline" h=
+ref=3D"http://127.0.0.1:4321/#/contact-us" data-discover=3D"true">Contact U=
+s</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"http://=
+127.0.0.1:4321/#/faqs" data-discover=3D"true">FAQs</a></li><li><a class=3D"=
+hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/corporate=
+-information" data-discover=3D"true">Corporate Information</a></li><li><a c=
+lass=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/i=
+nvestor-connect" data-discover=3D"true">REELVANE Investor Connect</a></li><=
 li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4=
-317/#/movie-theatres" data-discover=3D"true">Theatres</a></li><li><a class=
-=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/ratin=
-gs-information" data-discover=3D"true">Ratings Information</a></li><li><a c=
-lass=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/i=
-max" data-discover=3D"true">IMAX at REELVANE</a></li><li><a class=3D"hover:=
-text-white hover:underline" href=3D"http://127.0.0.1:4317/#/dolby-cinema" d=
-ata-discover=3D"true">Dolby Cinema at REELVANE</a></li><li><a class=3D"hove=
-r:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/prime" data-d=
-iscover=3D"true">PRIME at REELVANE</a></li><li><a class=3D"hover:text-white=
- hover:underline" href=3D"http://127.0.0.1:4317/#/reald-3d" data-discover=
-=3D"true">RealD 3D</a></li><li><a class=3D"hover:text-white hover:underline=
-" href=3D"http://127.0.0.1:4317/#/xl" data-discover=3D"true">XL at REELVANE=
-</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"http://1=
-27.0.0.1:4317/#/laser" data-discover=3D"true">Laser at REELVANE</a></li></u=
-l></nav><nav aria-label=3D"Programming"><h2 class=3D"mb-3 text-sm font-bold=
-">Programming</h2><ul class=3D"space-y-2 text-sm text-white/75"><li><a clas=
-s=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/priv=
-ate-theatre-rentals" data-discover=3D"true">Private Theatre Rentals</a></li=
+321/#/investor-relations" data-discover=3D"true">Investor Relations</a></li=
 ><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1=
-:4317/#/artisan-films" data-discover=3D"true">REELVANE Artisan Films</a></l=
-i><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.=
-1:4317/#/thrills-and-chills" data-discover=3D"true">REELVANE Thrills &amp; =
-Chills</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"ht=
-tp://127.0.0.1:4317/#/screen-unseen" data-discover=3D"true">REELVANE Screen=
- Unseen</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"h=
-ttp://127.0.0.1:4317/#/fan-faves" data-discover=3D"true">Fan Faves</a></li>=
-<li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:=
-4317/#/international-films" data-discover=3D"true">International Films</a><=
-/li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.=
-0.1:4317/#/film-festivals" data-discover=3D"true">Film Festivals</a></li><l=
-i><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:43=
-17/#/special-events" data-discover=3D"true">Special Events</a></li><li><a c=
-lass=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/f=
-athom" data-discover=3D"true">Fathom Entertainment</a></li><li><a class=3D"=
-hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/opera" da=
-ta-discover=3D"true">The Metropolitan Opera</a></li><li><a class=3D"hover:t=
-ext-white hover:underline" href=3D"http://127.0.0.1:4317/#/sensory-friendly=
-" data-discover=3D"true">Sensory Friendly Films</a></li></ul></nav><nav ari=
-a-label=3D"More"><h2 class=3D"mb-3 text-sm font-bold">More</h2><ul class=3D=
-"space-y-2 text-sm text-white/75"><li><a class=3D"hover:text-white hover:un=
-derline" href=3D"http://127.0.0.1:4317/#/amcstubs" data-discover=3D"true">R=
-EELVANE Stubs</a></li><li><a class=3D"hover:text-white hover:underline" hre=
-f=3D"http://127.0.0.1:4317/#/offers" data-discover=3D"true">Offers &amp; Pr=
-omotions</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"=
-http://127.0.0.1:4317/#/group-events" data-discover=3D"true">Group Events</=
-a></li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127=
-.0.0.1:4317/#/birthday-parties" data-discover=3D"true">Birthday Parties</a>=
+:4321/#/media-center" data-discover=3D"true">Media Center</a></li><li><a cl=
+ass=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/ca=
+reers" data-discover=3D"true">Careers</a></li><li><a class=3D"hover:text-wh=
+ite hover:underline" href=3D"http://127.0.0.1:4321/#/associate-portal" data=
+-discover=3D"true">Associate Portal</a></li><li><a class=3D"hover:text-whit=
+e hover:underline" href=3D"http://127.0.0.1:4321/#/vulnerability-reporting"=
+ data-discover=3D"true">Vulnerability Reporting</a></li><li><a class=3D"hov=
+er:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/california-c=
+ollection-notice" data-discover=3D"true">California Collection Notice</a></=
+li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0=
+.1:4321/#/privacy-policy" data-discover=3D"true">REELVANE Privacy Policy</a=
+></li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.=
+0.0.1:4321/#/terms-of-use" data-discover=3D"true">REELVANE Terms of Use</a>=
 </li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0=
-.0.1:4317/#/gift-cards" data-discover=3D"true">Gift Cards</a></li><li><a cl=
-ass=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/me=
-rchandise" data-discover=3D"true">Movie Merchandise</a></li><li><a class=3D=
-"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/cinema-m=
-erchandise" data-discover=3D"true">REELVANE Merchandise</a></li><li><a clas=
-s=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/nfts=
-" data-discover=3D"true">NFTs from REELVANE</a></li><li><a class=3D"hover:t=
-ext-white hover:underline" href=3D"http://127.0.0.1:4317/#/mobile-app" data=
--discover=3D"true">Mobile App</a></li><li><a class=3D"hover:text-white hove=
-r:underline" href=3D"http://127.0.0.1:4317/#/scene" data-discover=3D"true">=
-REELVANE Scene</a></li><li><a class=3D"hover:text-white hover:underline" hr=
-ef=3D"http://127.0.0.1:4317/#/afi" data-discover=3D"true">American Film Ins=
-titute</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"ht=
-tp://127.0.0.1:4317/#/assistive-moviegoing" data-discover=3D"true">Assistiv=
-e Moviegoing</a></li><li><a class=3D"hover:text-white hover:underline" href=
-=3D"http://127.0.0.1:4317/#/photosensitivity" data-discover=3D"true">Photos=
-ensitivity Notice</a></li><li><a class=3D"hover:text-white hover:underline"=
- href=3D"http://127.0.0.1:4317/#/request-refund" data-discover=3D"true">Req=
-uest Refund</a></li></ul></nav></div><div class=3D"mt-12 border-t border-wh=
-ite/10 pt-8 text-center"><span class=3D"inline-flex flex-col leading-none t=
-ext-[var(--c-red)]"><span class=3D"text-[22px] font-extrabold tracking-tigh=
-t">REELVANE</span><span class=3D"text-[9px] font-semibold tracking-[0.28em]=
-">THEATRES</span></span><p class=3D"mt-4 text-xs text-white/60">=C2=A9 2026=
- REELVANE. Local academic demo.</p></div></div></footer></div>
+.0.1:4321/#/stubs-terms" data-discover=3D"true">REELVANE Stubs Terms &amp; =
+Conditions</a></li><li><a class=3D"hover:text-white hover:underline" href=
+=3D"http://127.0.0.1:4321/#/code-of-conduct" data-discover=3D"true">Code of=
+ Conduct</a></li></ul></nav><nav aria-label=3D"Movies"><h2 class=3D"mb-3 te=
+xt-sm font-bold">Movies</h2><ul class=3D"space-y-2 text-sm text-white/75"><=
+li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4=
+321/#/movies" data-discover=3D"true">Movies</a></li><li><a class=3D"hover:t=
+ext-white hover:underline" href=3D"http://127.0.0.1:4321/#/movie-theatres" =
+data-discover=3D"true">Theatres</a></li><li><a class=3D"hover:text-white ho=
+ver:underline" href=3D"http://127.0.0.1:4321/#/ratings-information" data-di=
+scover=3D"true">Ratings Information</a></li><li><a class=3D"hover:text-whit=
+e hover:underline" href=3D"http://127.0.0.1:4321/#/imax" data-discover=3D"t=
+rue">IMAX at REELVANE</a></li><li><a class=3D"hover:text-white hover:underl=
+ine" href=3D"http://127.0.0.1:4321/#/dolby-cinema" data-discover=3D"true">D=
+olby Cinema at REELVANE</a></li><li><a class=3D"hover:text-white hover:unde=
+rline" href=3D"http://127.0.0.1:4321/#/prime" data-discover=3D"true">PRIME =
+at REELVANE</a></li><li><a class=3D"hover:text-white hover:underline" href=
+=3D"http://127.0.0.1:4321/#/reald-3d" data-discover=3D"true">RealD 3D</a></=
+li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0=
+.1:4321/#/xl" data-discover=3D"true">XL at REELVANE</a></li><li><a class=3D=
+"hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/laser" d=
+ata-discover=3D"true">Laser at REELVANE</a></li></ul></nav><nav aria-label=
+=3D"Programming"><h2 class=3D"mb-3 text-sm font-bold">Programming</h2><ul c=
+lass=3D"space-y-2 text-sm text-white/75"><li><a class=3D"hover:text-white h=
+over:underline" href=3D"http://127.0.0.1:4321/#/private-theatre-rentals" da=
+ta-discover=3D"true">Private Theatre Rentals</a></li><li><a class=3D"hover:=
+text-white hover:underline" href=3D"http://127.0.0.1:4321/#/artisan-films" =
+data-discover=3D"true">REELVANE Artisan Films</a></li><li><a class=3D"hover=
+:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/thrills-and-ch=
+ills" data-discover=3D"true">REELVANE Thrills &amp; Chills</a></li><li><a c=
+lass=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/s=
+creen-unseen" data-discover=3D"true">REELVANE Screen Unseen</a></li><li><a =
+class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/=
+fan-faves" data-discover=3D"true">Fan Faves</a></li><li><a class=3D"hover:t=
+ext-white hover:underline" href=3D"http://127.0.0.1:4321/#/international-fi=
+lms" data-discover=3D"true">International Films</a></li><li><a class=3D"hov=
+er:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/film-festiva=
+ls" data-discover=3D"true">Film Festivals</a></li><li><a class=3D"hover:tex=
+t-white hover:underline" href=3D"http://127.0.0.1:4321/#/special-events" da=
+ta-discover=3D"true">Special Events</a></li><li><a class=3D"hover:text-whit=
+e hover:underline" href=3D"http://127.0.0.1:4321/#/fathom" data-discover=3D=
+"true">Fathom Entertainment</a></li><li><a class=3D"hover:text-white hover:=
+underline" href=3D"http://127.0.0.1:4321/#/opera" data-discover=3D"true">Th=
+e Metropolitan Opera</a></li><li><a class=3D"hover:text-white hover:underli=
+ne" href=3D"http://127.0.0.1:4321/#/sensory-friendly" data-discover=3D"true=
+">Sensory Friendly Films</a></li></ul></nav><nav aria-label=3D"More"><h2 cl=
+ass=3D"mb-3 text-sm font-bold">More</h2><ul class=3D"space-y-2 text-sm text=
+-white/75"><li><a class=3D"hover:text-white hover:underline" href=3D"http:/=
+/127.0.0.1:4321/#/amcstubs" data-discover=3D"true">REELVANE Stubs</a></li><=
+li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4=
+321/#/offers" data-discover=3D"true">Offers &amp; Promotions</a></li><li><a=
+ class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#=
+/group-events" data-discover=3D"true">Group Events</a></li><li><a class=3D"=
+hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/birthday-=
+parties" data-discover=3D"true">Birthday Parties</a></li><li><a class=3D"ho=
+ver:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/gift-cards"=
+ data-discover=3D"true">Gift Cards</a></li><li><a class=3D"hover:text-white=
+ hover:underline" href=3D"http://127.0.0.1:4321/#/merchandise" data-discove=
+r=3D"true">Movie Merchandise</a></li><li><a class=3D"hover:text-white hover=
+:underline" href=3D"http://127.0.0.1:4321/#/cinema-merchandise" data-discov=
+er=3D"true">REELVANE Merchandise</a></li><li><a class=3D"hover:text-white h=
+over:underline" href=3D"http://127.0.0.1:4321/#/nfts" data-discover=3D"true=
+">NFTs from REELVANE</a></li><li><a class=3D"hover:text-white hover:underli=
+ne" href=3D"http://127.0.0.1:4321/#/mobile-app" data-discover=3D"true">Mobi=
+le App</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"ht=
+tp://127.0.0.1:4321/#/scene" data-discover=3D"true">REELVANE Scene</a></li>=
+<li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:=
+4321/#/afi" data-discover=3D"true">American Film Institute</a></li><li><a c=
+lass=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4321/#/a=
+ssistive-moviegoing" data-discover=3D"true">Assistive Moviegoing</a></li><l=
+i><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:43=
+21/#/photosensitivity" data-discover=3D"true">Photosensitivity Notice</a></=
+li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0=
+.1:4321/#/request-refund" data-discover=3D"true">Request Refund</a></li></u=
+l></nav></div><div class=3D"mt-12 border-t border-white/10 pt-8 text-center=
+"><span class=3D"inline-flex flex-col leading-none text-[var(--c-red)]"><sp=
+an class=3D"text-[22px] font-extrabold tracking-tight">REELVANE</span><span=
+ class=3D"text-[9px] font-semibold tracking-[0.28em]">THEATRES</span></span=
+><p class=3D"mt-4 text-xs text-white/60">=C2=A9 2026 REELVANE. Local academ=
+ic demo.</p></div></div></footer><div class=3D"fixed inset-x-0 bottom-0 z-[=
+60] border-t border-white/10 bg-[#15181b]/95 px-4 py-3 backdrop-blur"><div =
+class=3D"mx-auto flex max-w-[1200px] flex-col items-start gap-3 md:flex-row=
+ md:items-center"><p class=3D"flex-1 text-xs leading-relaxed text-white/90"=
+>We store cookies and similar data in this browser to remember your theatre=
+, cart, and preferences for this local demo. Nothing is sent to a server. R=
+ead the <a class=3D"text-[var(--c-link)] underline" href=3D"http://127.0.0.=
+1:4321/#/privacy-policy" data-discover=3D"true">Privacy Policy</a> | <a cla=
+ss=3D"text-[var(--c-link)] underline" href=3D"http://127.0.0.1:4321/#/terms=
+-of-use" data-discover=3D"true">Terms and Conditions</a>.</p><button type=
+=3D"button" class=3D"rounded-full border border-white px-4 py-2 text-sm">Ma=
+nage Preferences</button><button type=3D"button" aria-label=3D"Dismiss cook=
+ie notice"><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor"=
+ stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-5 w-5"><path d=3D"M6 =
+6l12 12M18 6L6 18"></path></svg></button></div></div></div>
  =20
 
 
 </body></html>
-------MultipartBoundary--qeJ9FI94CyfeRtxrxynLcVOpnaveMItMlxJuLcy7w2------
+------MultipartBoundary--Qu1RCUpaaCCbYnFPf1ghMIulvfMKkMQYWTWtCUZlPy------

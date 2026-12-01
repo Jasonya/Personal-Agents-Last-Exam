@@ -9,7 +9,7 @@ import { brandify } from "../brand.ts";
 import { dateToParam, dateWindow, dayMenuLabel, formatRuntime, resolveDateParam } from "../lib/utils.ts";
 import { useTitle } from "../lib/useTitle.ts";
 import { audienceIcon, criticsIcon, theatreImage } from "../data/amcMedia.ts";
-import { ratingFor, trailerFor } from "../data/pack3.ts";
+import { ratingFor } from "../data/pack3.ts";
 import { MovieArt } from "../components/Poster.tsx";
 import { CalendarIcon, CloseIcon, PinIcon, PlayIcon } from "../components/Icons.tsx";
 import { Modal } from "../components/Modal.tsx";
@@ -189,7 +189,7 @@ export function TheatreShowtimesPage() {
       </div>
       {trailer && (
         <Modal title={`Trailer: ${trailer.title}`} onClose={() => setTrailer(null)}>
-          <TrailerBody title={trailer.title} youtubeId={trailerFor(trailer)?.youtubeId} />
+          <TrailerBody title={trailer.title} poster={trailer.poster} stills={trailer.stills} />
         </Modal>
       )}
     </div>

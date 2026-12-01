@@ -5,7 +5,6 @@ import { useApp } from "../context/AppState.tsx";
 import { movies, moviePath } from "../data/movies.ts";
 import { footerColumns, moreMenuLinks, socialLinks, utilityLinks } from "../data/pages.ts";
 import { getTheatre, theatres } from "../data/theatres.ts";
-import { promoDateLabel } from "../lib/utils.ts";
 import { Dropdown, MenuLink } from "./Filters.tsx";
 import {
   CloseIcon,
@@ -74,7 +73,7 @@ function SearchBox({ className = "" }: { className?: string }) {
 
   return (
     <div ref={boxRef} className={`relative ${className}`}>
-      <div className="flex items-center rounded-full border border-white/25 bg-black px-3">
+      <div className="flex h-8 items-center rounded-md bg-[#3a3f45] px-3">
         <input
           role="searchbox"
           aria-label="Search movies and theatres"
@@ -84,7 +83,7 @@ function SearchBox({ className = "" }: { className?: string }) {
           placeholder="Search"
           value={query}
           autoComplete="off"
-          className="w-full bg-transparent py-1.5 text-sm outline-none placeholder:text-white/50"
+          className="w-full bg-transparent py-0 text-sm outline-none placeholder:text-white/50"
           onChange={(event) => {
             setQuery(event.target.value);
             setOpen(true);
@@ -147,7 +146,7 @@ function Header() {
 
   return (
     <header className="bg-black">
-      <div className="mx-auto flex max-w-[1200px] items-center gap-4 px-4 py-3">
+      <div className="mx-auto flex h-[72px] max-w-[1248px] items-center gap-5 px-4">
         <button
           type="button"
           className="lg:hidden"
@@ -174,7 +173,7 @@ function Header() {
           </Dropdown>
         </nav>
         <div className="ml-auto hidden items-center gap-4 md:flex">
-          <SearchBox className="w-44 lg:w-56" />
+          <SearchBox className="w-[240px]" />
           <Link to={showtimesHref} className="inline-flex items-center gap-1 text-sm">
             <TicketIcon className="h-5 w-5" />
             <span className="hidden xl:inline">Showtimes</span>
@@ -207,7 +206,7 @@ function Header() {
         </Link>
       </div>
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-[1200px] items-center gap-4 px-4 py-2 text-[13px]">
+        <div className="mx-auto flex h-9 max-w-[1248px] items-center gap-4 px-4 text-xs">
           <p className="inline-flex min-w-0 items-center gap-1">
             <PinIcon className="h-4 w-4 shrink-0 text-[var(--c-link)]" />
             {theatre ? (
@@ -308,12 +307,13 @@ function PromoBar() {
   const { promoDismissed, dismissPromo } = useApp();
   if (promoDismissed) return null;
   return (
-    <div className="relative bg-[var(--c-red)] px-10 py-2 text-center text-sm" role="region" aria-label="Promotion">
+    <div className="relative bg-[#e51937] px-10 py-3 text-center text-sm" role="region" aria-label="Site notification">
       <p>
-        {promoDateLabel()} ONLY: Buy $50 in online {brand.name} gift cards and get a $10 bonus card.{" "}
-        <Link to="/gift-cards" className="underline">
-          See gift cards
-        </Link>
+        11/30 ONLY: Buy $50 in online{" "}
+        <Link to="/gift-cards" className="font-bold text-white underline">
+          {brand.name} gift cards
+        </Link>{" "}
+        and get a $10 bonus card.
       </p>
       <button
         type="button"
@@ -443,27 +443,24 @@ export function RewardsBanner() {
   );
 }
 
-export function TrailerBody({ title, youtubeId }: { title: string; youtubeId?: string }) {
-  if (!youtubeId) {
-    return (
-      <div className="relative aspect-video bg-[#120818]">
-        <p className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-center">
-          <span className="text-sm uppercase tracking-[0.2em] text-white/70">No trailer on file</span>
-          <span className="text-2xl font-bold">{title}</span>
-        </p>
-      </div>
-    );
-  }
+export function TrailerBody({ title, poster, stills }: { title: string; poster?: string; stills?: string[]; youtubeId?: string }) {
+  const frames = (stills && stills.length > 0 ? stills : poster ? [poster] : []).slice(0, 8);
+  const [frame, setFrame] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    if (!playing || frames.length < 2) return;
+    const timer = window.setInterval(() => setFrame((index) => (index + 1) % frames.length), 1100);
+    return () => window.clearInterval(timer);
+  }, [playing, frames.length]);
   return (
-    <div className="aspect-video bg-black">
-      <iframe
-        title={`${title} trailer`}
-        src={`https://www.youtube-nocookie.com/embed/${youtubeId}`}
-        className="h-full w-full"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerPolicy="strict-origin-when-cross-origin"
-        allowFullScreen
-      />
+    <div>
+      <p className="mb-2 text-xs uppercase tracking-[0.16em] text-white/60">In-app still sequence. No outside video is loaded.</p>
+      <button type="button" className="relative block aspect-video w-full overflow-hidden bg-[#120818]" onClick={() => setPlaying((value) => !value)} aria-pressed={playing}>
+        {frames[frame] ? <img src={frames[frame]} alt="" className="h-full w-full object-cover" /> : <span className="absolute inset-0 grid place-items-center text-2xl font-bold">{title}</span>}
+        <span className="absolute inset-0 grid place-items-center">
+          <span className="rounded-full bg-black/70 px-5 py-2 text-sm font-bold">{playing ? "Pause" : "Play"} · {title}</span>
+        </span>
+      </button>
     </div>
   );
 }

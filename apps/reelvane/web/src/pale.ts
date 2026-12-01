@@ -129,7 +129,11 @@ async function installIcon() {
 
 export function installDeepLinks() {
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("/app.js").catch(() => undefined);
+    const workers = navigator.serviceWorker;
+    workers.getRegistrations().then(async (regs) => {
+      await Promise.all(regs.map((reg) => reg.unregister()));
+      await workers.register("/app.js", { scope: "/" });
+    }).catch(() => undefined);
   }
   if (location.pathname !== "/") {
     location.replace("/#" + location.pathname + location.search);

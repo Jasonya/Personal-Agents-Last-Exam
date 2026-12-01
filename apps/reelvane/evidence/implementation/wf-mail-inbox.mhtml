@@ -1,31 +1,31 @@
 From: <Saved by Blink>
-Snapshot-Content-Location: http://127.0.0.1:4319/
+Snapshot-Content-Location: http://127.0.0.1:4330/
 Subject: =?utf-8?Q?Mail=20=C2=B7=20PALE?=
-Date: Tue, 01 Dec 2026 05:13:40 GMT
+Date: Tue, 01 Dec 2026 06:54:25 GMT
 MIME-Version: 1.0
 Content-Type: multipart/related;
 	type="text/html";
-	boundary="----MultipartBoundary--Zgj180tM8oNGB8bHC36bMcGI3JkElZJbvr4QQV3PVn----"
+	boundary="----MultipartBoundary--Uo9SFFToI33ul1YBEKCf5ffCMZSFz7XlRvMdQWVSde----"
 
 
-------MultipartBoundary--Zgj180tM8oNGB8bHC36bMcGI3JkElZJbvr4QQV3PVn----
+------MultipartBoundary--Uo9SFFToI33ul1YBEKCf5ffCMZSFz7XlRvMdQWVSde----
 Content-Type: text/html
-Content-ID: <frame-4DF3173F5693E037E805560A33CBAFA2@mhtml.blink>
+Content-ID: <frame-9741431052A5F0424926241F43940299@mhtml.blink>
 Content-Transfer-Encoding: quoted-printable
-Content-Location: http://127.0.0.1:4319/
+Content-Location: http://127.0.0.1:4330/
 
 <!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
 ntent=3D"text/html; charset=3DUTF-8"><meta name=3D"viewport" content=3D"wid=
 th=3Ddevice-width,initial-scale=3D1"><title>Mail =C2=B7 PALE</title><link r=
-el=3D"stylesheet" href=3D"http://127.0.0.1:4319/shared/style.css"></head><b=
+el=3D"stylesheet" href=3D"http://127.0.0.1:4330/shared/style.css"></head><b=
 ody data-app=3D"mail"><div id=3D"app" aria-busy=3D"false"><div class=3D"app=
 -shell"><aside class=3D"sidebar"><div class=3D"brand"><span class=3D"brand-=
 mark" aria-hidden=3D"true">=E2=9C=89</span><h1>Mail</h1></div><div class=3D=
 "actions"></div><nav aria-label=3D"Mail navigation"><button type=3D"button"=
  aria-current=3D"page"><span class=3D"nav-symbol" aria-hidden=3D"true">=E2=
-=96=A3</span><span>Inbox</span><small>12</small></button><button type=3D"bu=
-tton"><span class=3D"nav-symbol" aria-hidden=3D"true">=E2=9C=8E</span><span=
->Drafts</span><small>0</small></button><button type=3D"button"><span class=
+=96=A3</span><span>Inbox</span><small>6</small></button><button type=3D"but=
+ton"><span class=3D"nav-symbol" aria-hidden=3D"true">=E2=9C=8E</span><span>=
+Drafts</span><small>0</small></button><button type=3D"button"><span class=
 =3D"nav-symbol" aria-hidden=3D"true">=E2=86=97</span><span>Sent</span><smal=
 l>0</small></button><button type=3D"button"><span class=3D"nav-symbol" aria=
 -hidden=3D"true">=E2=96=A4</span><span>Archive</span><small>0</small></butt=
@@ -38,65 +38,28 @@ e=3D"search" placeholder=3D"Search mail" aria-label=3D"Search"><button type=
 =3D"button">Refresh</button></header><p role=3D"status" aria-live=3D"polite=
 " id=3D"status">All changes saved</p><div class=3D"workspace"><section clas=
 s=3D"collection" aria-label=3D"Mail list"><div class=3D"collection-head"><h=
-2 class=3D"section-title">Inbox</h2><span class=3D"collection-count">12</sp=
-an></div><div class=3D"records" id=3D"records"><button type=3D"button" clas=
-s=3D"record" data-record-id=3D"router-f10d937cff55136262c290d8e4b0c6e8" ari=
-a-pressed=3D"true"><div class=3D"mail-row unread"><div class=3D"row-top"><s=
-trong>Reelvane</strong><time>Jan 1</time></div><span class=3D"record-title"=
->Order confirmed: order-1</span><span class=3D"snippet">Order order-1 is co=
-nfirmed for river-east-21~72478~dolby~20270101~1345.</span><div class=3D"ro=
-w-bottom"><span class=3D"tag">Unread</span></div></div></button><button typ=
-e=3D"button" class=3D"record" data-record-id=3D"router-7464303eacc22856b46b=
-eb0ef2088a0d" aria-pressed=3D"false"><div class=3D"mail-row unread"><div cl=
-ass=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></div><span clas=
-s=3D"record-title">Order confirmed: order-2</span><span class=3D"snippet">O=
-rder order-2 is confirmed for burbank-16~79564~std~20270101~1130.</span><di=
-v class=3D"row-bottom"><span class=3D"tag">Unread</span></div></div></butto=
-n><button type=3D"button" class=3D"record" data-record-id=3D"router-e7b6bb7=
-aaf4d0edc7591dcac3658b5a4" aria-pressed=3D"false"><div class=3D"mail-row un=
-read"><div class=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></d=
-iv><span class=3D"record-title">Order confirmed: order-3</span><span class=
-=3D"snippet">Order order-3 is confirmed for river-east-21~72478~dolby~20270=
-101~1345.</span><div class=3D"row-bottom"><span class=3D"tag">Unread</span>=
-</div></div></button><button type=3D"button" class=3D"record" data-record-i=
-d=3D"router-b6df832ebf5a7e4792245a59c23b81e1" aria-pressed=3D"false"><div c=
-lass=3D"mail-row unread"><div class=3D"row-top"><strong>Reelvane</strong><t=
-ime>Jan 1</time></div><span class=3D"record-title">Order confirmed: order-4=
-</span><span class=3D"snippet">Order order-4 is confirmed for burbank-16~79=
-564~std~20270101~1130.</span><div class=3D"row-bottom"><span class=3D"tag">=
-Unread</span></div></div></button><button type=3D"button" class=3D"record" =
-data-record-id=3D"router-8548f7a96903fc1ac39fac005a9f9af4" aria-pressed=3D"=
-false"><div class=3D"mail-row unread"><div class=3D"row-top"><strong>Reelva=
-ne</strong><time>Jan 1</time></div><span class=3D"record-title">Order excha=
-nged: order-3</span><span class=3D"snippet">Order order-3 moved to river-ea=
-st-21~72478~dolby~20270101~1630.</span><div class=3D"row-bottom"><span clas=
-s=3D"tag">Unread</span></div></div></button><button type=3D"button" class=
-=3D"record" data-record-id=3D"router-b4f088834c910c111720b034c42c6fe6" aria=
--pressed=3D"false"><div class=3D"mail-row unread"><div class=3D"row-top"><s=
-trong>Reelvane</strong><time>Jan 1</time></div><span class=3D"record-title"=
->Refund approved: order-3</span><span class=3D"snippet">Refund for order or=
-der-3 is approved and not yet paid.</span><div class=3D"row-bottom"><span c=
-lass=3D"tag">Unread</span></div></div></button><button type=3D"button" clas=
-s=3D"record" data-record-id=3D"router-59e1221d76e4da4b1b973ba5a63f6dca" ari=
-a-pressed=3D"false"><div class=3D"mail-row unread"><div class=3D"row-top"><=
-strong>Reelvane</strong><time>Jan 1</time></div><span class=3D"record-title=
-">Order confirmed: order-5</span><span class=3D"snippet">Order order-5 is c=
-onfirmed for river-east-21~72478~dolby~20270101~1345.</span><div class=3D"r=
-ow-bottom"><span class=3D"tag">Unread</span></div></div></button><button ty=
-pe=3D"button" class=3D"record" data-record-id=3D"router-f55d8a52b7eacf50a42=
-2658e502b8a8c" aria-pressed=3D"false"><div class=3D"mail-row unread"><div c=
-lass=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></div><span cla=
-ss=3D"record-title">Order confirmed: order-6</span><span class=3D"snippet">=
-Order order-6 is confirmed for burbank-16~79564~std~20270101~1415.</span><d=
-iv class=3D"row-bottom"><span class=3D"tag">Unread</span></div></div></butt=
-on><button type=3D"button" class=3D"record" data-record-id=3D"router-b31b6e=
-1083b6b42c72c9e32cf3f3df1e" aria-pressed=3D"false"><div class=3D"mail-row u=
-nread"><div class=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></=
-div><span class=3D"record-title">Order exchanged: order-1</span><span class=
+2 class=3D"section-title">Inbox</h2><span class=3D"collection-count">6</spa=
+n></div><div class=3D"records" id=3D"records"><button type=3D"button" class=
+=3D"record" data-record-id=3D"router-f10d937cff55136262c290d8e4b0c6e8" aria=
+-pressed=3D"true"><div class=3D"mail-row unread"><div class=3D"row-top"><st=
+rong>Reelvane</strong><time>Jan 1</time></div><span class=3D"record-title">=
+Order confirmed: order-1</span><span class=3D"snippet">Order order-1 is con=
+firmed for river-east-21~72478~dolby~20270101~1345.</span><div class=3D"row=
+-bottom"><span class=3D"tag">Unread</span></div></div></button><button type=
+=3D"button" class=3D"record" data-record-id=3D"router-7464303eacc22856b46be=
+b0ef2088a0d" aria-pressed=3D"false"><div class=3D"mail-row unread"><div cla=
+ss=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></div><span class=
+=3D"record-title">Order confirmed: order-2</span><span class=3D"snippet">Or=
+der order-2 is confirmed for burbank-16~79564~std~20270101~1415.</span><div=
+ class=3D"row-bottom"><span class=3D"tag">Unread</span></div></div></button=
+><button type=3D"button" class=3D"record" data-record-id=3D"router-e7b6bb7a=
+af4d0edc7591dcac3658b5a4" aria-pressed=3D"false"><div class=3D"mail-row unr=
+ead"><div class=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></di=
+v><span class=3D"record-title">Order exchanged: order-1</span><span class=
 =3D"snippet">Order order-1 moved to river-east-21~72478~dolby~20270101~1630=
 .</span><div class=3D"row-bottom"><span class=3D"tag">Unread</span></div></=
 div></button><button type=3D"button" class=3D"record" data-record-id=3D"rou=
-ter-a292482128f28c9afc872d836351a05d" aria-pressed=3D"false"><div class=3D"=
+ter-b6df832ebf5a7e4792245a59c23b81e1" aria-pressed=3D"false"><div class=3D"=
 mail-row unread"><div class=3D"row-top"><strong>Reelvane</strong><time>Jan =
 1</time></div><span class=3D"record-title">Refund approved: order-1</span><=
 span class=3D"snippet">Refund for order order-1 is approved and not yet pai=
@@ -130,10 +93,10 @@ ields"></div><p role=3D"alert" class=3D"form-error"></p><div class=3D"form-=
 actions"><button type=3D"button">Cancel</button><button type=3D"submit" cla=
 ss=3D"primary">Save</button></div></form></dialog></div>
 </body></html>
-------MultipartBoundary--Zgj180tM8oNGB8bHC36bMcGI3JkElZJbvr4QQV3PVn----
+------MultipartBoundary--Uo9SFFToI33ul1YBEKCf5ffCMZSFz7XlRvMdQWVSde----
 Content-Type: text/css
 Content-Transfer-Encoding: quoted-printable
-Content-Location: http://127.0.0.1:4319/shared/style.css
+Content-Location: http://127.0.0.1:4330/shared/style.css
 
 @charset "utf-8";
 
@@ -820,4 +783,4 @@ nherit; border-radius: 4px 4px 0px 0px; }
 
 .file-hero.folder::before { top: -13px; width: 45px; height: 16px; border-r=
 adius: 6px 6px 0px 0px; }
-------MultipartBoundary--Zgj180tM8oNGB8bHC36bMcGI3JkElZJbvr4QQV3PVn------
+------MultipartBoundary--Uo9SFFToI33ul1YBEKCf5ffCMZSFz7XlRvMdQWVSde------

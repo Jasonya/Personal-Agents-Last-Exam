@@ -28,5 +28,6 @@ export function orderView(order: Record<string, unknown>): Order {
     totalCents: Number(order.total_cents || 0),
     status: String(order.status || ""),
     ...(typeof order.refund_state === "string" && order.refund_state ? { refundState: order.refund_state } : {}),
+    ...(order.member === true ? { member: true } : {}),
   };
 }

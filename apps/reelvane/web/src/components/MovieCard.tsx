@@ -90,7 +90,7 @@ export function MovieCard({ movie }: { movie: Movie }) {
       ) : null}
       {trailerOpen && trailer ? (
         <Modal title={trailer.videoTitle} onClose={() => setTrailerOpen(false)}>
-          <TrailerBody title={movie.title} youtubeId={trailer.youtubeId} />
+          <TrailerBody title={movie.title} poster={movie.poster} stills={movie.stills} />
         </Modal>
       ) : null}
     </article>

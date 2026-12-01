@@ -15,13 +15,13 @@ export function FoodPage() {
   useTitle(`Food & Drinks at ${brand.shortName}`);
   return (
     <div>
-      <section id="top" className="relative flex min-h-[420px] items-center">
-        <img src={foodImages[2]} alt="" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/10" />
-        <div className="relative mx-auto w-full max-w-[1100px] px-4 py-16">
-          <h1 className="max-w-xl text-4xl font-bold md:text-5xl">Food & Drinks at {brand.shortName}</h1>
-          <p className="mt-3 max-w-xl text-sm text-white/90">
-            {brand.shortName} goes beyond classic concessions like popcorn and fountain drinks.
+      <section id="top" className="relative flex h-[450px] items-center">
+        <img src="/amc/assets/food/qj5ztj8csse9p4i3xdbl.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-[center_30%]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-transparent" />
+        <div className="relative mx-auto w-full max-w-[1248px] px-4">
+          <h1 className="max-w-xl text-4xl font-black tracking-[-0.03em] md:text-5xl">Food & Drinks at {brand.shortName}</h1>
+          <p className="mt-3 max-w-md text-sm text-white/90">
+            {brand.shortName} goes far beyond classic concessions like popcorn and fountain drinks to give you an absolutely appetizing experience.
           </p>
           <a href="#explore-menus" className={`${pillSolid} mt-5`}>Order Now</a>
         </div>
@@ -35,14 +35,15 @@ export function FoodPage() {
         ))}
       </nav>
       <section id="explore-menus" className="relative py-14">
-        <img src={foodImages[1]} alt="" className="absolute inset-0 h-full w-full object-cover opacity-30" />
+        <img src="/amc/assets/food/lahclwr4w2lfpffu0coe.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-black/45" />
         <div className="relative mx-auto max-w-[1100px] px-4">
           <h2 className="text-center text-3xl font-bold">Explore Menus</h2>
           <ul className="mt-8 grid gap-6 md:grid-cols-3">
             {[
-              ["concessions", `${brand.shortName} Concessions`, "Great variety, superior quality, made-to-order snacks just for you.", foodImages[4]],
-              ["dine-in", `${brand.shortName} DINE-IN`, "It's a movie theatre and restaurant rolled into one.", ""],
-              ["classic", `${brand.shortName} CLASSIC`, "Enjoy freshly crafted cuisine for the big screen.", foodImages[5]],
+              ["concessions", `${brand.shortName} Concessions`, "Great variety, superior quality, made-to-order snacks just for you.", "/amc/assets/food/s6az85dokbjuzca84i7j.jpg"],
+              ["dine-in", `${brand.shortName} DINE-IN`, "It's a movie theatre and restaurant rolled into one.", "/amc/assets/food/t175ppvmerppdgpejjsy.jpg"],
+              ["classic", `${brand.shortName} CLASSIC`, "Enjoy freshly crafted cuisine for the big screen.", "/amc/assets/food/uin2jmzuv4tpginfttbu.jpg"],
             ].map(([id, title, body, image]) => (
               <li key={String(id)} id={String(id)} className="bg-black/70">
                 {image ? <img src={String(image)} alt="" className="aspect-video w-full object-cover object-top" /> : <div className="grid aspect-video place-items-center bg-[#241018] text-sm font-bold">In-seat dining</div>}

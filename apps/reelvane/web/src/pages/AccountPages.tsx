@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { paleCall, paleWrite } from "../pale.ts";
 import { orderView } from "../lib/orderView.ts";
 import { getTheatre } from "../data/theatres.ts";
-import { rawShowtimes } from "../data/showtimes.ts";
+import { getShowtimeById, rawShowtimes } from "../data/showtimes.ts";
 import { appNow, dateWindow, formatTimeLower, money } from "../lib/utils.ts";
 import { SeatMap, type ApiSeat } from "../components/SeatMap.tsx";
 import type { Order } from "../context/AppState.tsx";
@@ -163,14 +163,26 @@ function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) 
   const [message, setMessage] = useState("");
   const [label, setLabel] = useState("");
   const [open, setOpen] = useState(false);
+  const [settledDiff, setSettledDiff] = useState<number | null>(null);
+  const baselineId = order.showtimeId;
   const shows = theatre
     ? dateWindow(now).slice(0, 4).flatMap((day) => rawShowtimes(theatre, day, now))
         .filter((show) => show.movieId === movieId && new Date(show.startsAt).getTime() > now.getTime() && (show.id === showId || show.id !== order.showtimeId))
         .slice(0, 8)
     : [];
   const chosen = shows.find((show) => show.id === showId);
-  const premium = chosen && /imax|dolby|4dx|screenx|prime|laser/i.test(chosen.format) ? 500 : 0;
-  const nextCents = chosen ? ((chosen.discount ? 1200 : 1699) + premium) * Math.max(1, order.seats.length) : order.totalCents;
+  const current = getShowtimeById(baselineId, now);
+  const quoteShow = (show: { discount?: boolean; format: string } | undefined, count: number) => {
+    if (!show) return order.totalCents;
+    const extra = /imax|dolby|4dx|screenx|prime|laser/i.test(show.format) ? 500 : 0;
+    const base = order.member ? 1499 : show.discount ? 1200 : 1699;
+    return (base + extra) * count;
+  };
+  const seatCount = Math.max(1, order.seats.length);
+  const nextCents = chosen ? quoteShow(chosen, seatCount) : order.totalCents;
+  const previousCents = current ? quoteShow(current, seatCount) : order.totalCents;
+  const preview = chosen && chosen.id !== baselineId ? nextCents - previousCents : 0;
+  const difference = settledDiff ?? preview;
   if (!open) return <button type="button" className="text-[var(--c-link)]" onClick={() => setOpen(true)}>Exchange</button>;
   return (
     <form className="mt-3 w-full space-y-2 text-sm" onSubmit={(event) => {
@@ -180,9 +192,11 @@ function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) 
         return;
       }
       paleWrite("reelvane.orders.exchange", { order_id: order.id, showtime_id: showId, seats: picked }).then((result) => {
-        const previous = Number(result.previous_cents ?? order.totalCents);
+        const previous = Number(result.previous_cents ?? previousCents);
         const total = Number(result.total_cents ?? nextCents);
-        setMessage(`Exchanged to ${label}. Price difference ${money(total - previous)}.`);
+        const delta = total - previous;
+        setSettledDiff(delta);
+        setMessage(`Exchanged to ${label}. Price difference ${money(delta)}.`);
         onDone();
       }).catch((error: Error) => setMessage(error.message));
     }}>
@@ -202,7 +216,7 @@ function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) 
           {shows.map((show) => <option key={show.id} value={show.id}>{show.format} {formatTimeLower(new Date(show.startsAt))} PT</option>)}
         </select>
       </label>
-      <p>Price difference {money(nextCents - order.totalCents)}. Pick {order.seats.length} seats. {picked.length} selected.</p>
+      <p>Price difference {money(difference)}. Pick {order.seats.length} seats. {picked.length} selected.</p>
       {rows.length > 0 && (
         <SeatMap rows={rows} selected={picked} onToggle={(seat) => {
           if (seat.taken) return;

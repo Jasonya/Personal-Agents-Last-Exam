@@ -55,6 +55,7 @@ export interface Order {
   totalCents: number;
   status?: string;
   refundState?: string;
+  member?: boolean;
 }
 
 interface CookiePrefs {

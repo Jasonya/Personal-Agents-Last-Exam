@@ -1,32 +1,32 @@
 From: <Saved by Blink>
-Snapshot-Content-Location: http://127.0.0.1:4317/#/showtimes/river-east-21~72478~dolby~20270101~1345/purchase
+Snapshot-Content-Location: http://127.0.0.1:4321/#/showtimes/river-east-21~72478~dolby~20270101~1345/purchase
 Subject: Purchase | REELVANE
-Date: Tue, 01 Dec 2026 05:12:52 GMT
+Date: Tue, 01 Dec 2026 07:01:53 GMT
 MIME-Version: 1.0
 Content-Type: multipart/related;
 	type="text/html";
-	boundary="----MultipartBoundary--8GnT89yemrux3x5QLpYGyGuy49yZ3nupgNvnhpm3vv----"
+	boundary="----MultipartBoundary--BCBRZxgC5PbvRp2FHK9v0sPXjciynRcjhQBGqrTlLZ----"
 
 
-------MultipartBoundary--8GnT89yemrux3x5QLpYGyGuy49yZ3nupgNvnhpm3vv----
+------MultipartBoundary--BCBRZxgC5PbvRp2FHK9v0sPXjciynRcjhQBGqrTlLZ----
 Content-Type: text/html
-Content-ID: <frame-C62B555F1471562C5B15FF07A7F3284A@mhtml.blink>
+Content-ID: <frame-5C95E370D46739C405193B9CB1661401@mhtml.blink>
 Content-Transfer-Encoding: quoted-printable
-Content-Location: http://127.0.0.1:4317/#/showtimes/river-east-21~72478~dolby~20270101~1345/purchase
+Content-Location: http://127.0.0.1:4321/#/showtimes/river-east-21~72478~dolby~20270101~1345/purchase
 
 <!DOCTYPE html><html lang=3D"en" style=3D"--c-red: #E31837; --c-red-dark: #=
 D0112B; --c-link: #2AA8F2; --c-bg: #000000; --c-card: #15181b; --c-panel: #=
 1b2730; --c-banner: #3d0a5a; --c-seat: #6a6fd8; --c-screen: #b7c4ff; --c-go=
 ld: #c6a15b; --c-insider: #2ec4e6; --c-go: #3ddc97; --c-prem: #f0c14a; --c-=
-alist: #8e1528; --c-compare: #6d28d9; --c-muted: #b8b8b8; --header-h: 135px=
+alist: #8e1528; --c-compare: #6d28d9; --c-muted: #b8b8b8; --header-h: 153px=
 ;" data-rv-inline=3D"0"><head><meta http-equiv=3D"Content-Type" content=3D"=
 text/html; charset=3DUTF-8">
  =20
   <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
 1">
   <title>Purchase | REELVANE</title>
-  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4317/77de9497-5997-4f25-=
-8070-82b27833fdae">
+  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4321/f5f4438c-ca5d-47a7-=
+b6f0-6ab6950b2822">
 </head>
 <body>
   <div id=3D"root"><div class=3D"min-h-screen bg-black text-white"><header =
@@ -34,33 +34,33 @@ class=3D"sticky top-0 z-40 bg-black/95"><div class=3D"grid grid-cols-[40px_=
 1fr_40px] items-center px-3 py-3"><button type=3D"button" aria-label=3D"Bac=
 k" class=3D"text-xl">=E2=80=B9</button><h1 class=3D"text-center text-base f=
 ont-semibold">Purchase</h1><a aria-label=3D"Close and go home" class=3D"jus=
-tify-self-end" href=3D"http://127.0.0.1:4317/#/" data-discover=3D"true"><sv=
+tify-self-end" href=3D"http://127.0.0.1:4321/#/" data-discover=3D"true"><sv=
 g viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=
 =3D"1.8" aria-hidden=3D"true" class=3D"h-5 w-5"><path d=3D"M6 6l12 12M18 6L=
 6 18"></path></svg></a></div><ol class=3D"flex justify-center gap-3 overflo=
 w-x-auto px-3 pb-3 text-[11px] tracking-wide" aria-label=3D"Checkout steps"=
-><li><a href=3D"http://127.0.0.1:4317/#/showtimes/river-east-21~72478~dolby=
+><li><a href=3D"http://127.0.0.1:4321/#/showtimes/river-east-21~72478~dolby=
 ~20270101~1345/seats" data-discover=3D"true"><span class=3D"text-white/50">=
-1 SEATS</span></a></li><li><a href=3D"http://127.0.0.1:4317/#/showtimes/riv=
+1 SEATS</span></a></li><li><a href=3D"http://127.0.0.1:4321/#/showtimes/riv=
 er-east-21~72478~dolby~20270101~1345/tickets" data-discover=3D"true"><span =
 class=3D"text-white/50">2 TICKETS</span></a></li><li><a href=3D"http://127.=
-0.0.1:4317/#/showtimes/river-east-21~72478~dolby~20270101~1345/food" data-d=
+0.0.1:4321/#/showtimes/river-east-21~72478~dolby~20270101~1345/food" data-d=
 iscover=3D"true"><span class=3D"text-white/50">3 FOOD &amp; DRINK</span></a=
 ></li><li><span class=3D"border-b-2 border-[var(--c-red)] pb-1 font-bold">4=
  PURCHASE</span></li><li><span class=3D"text-white/50">5 CONFIRMATION</span=
 ></li></ol></header><div class=3D"mx-auto flex max-w-5xl items-center gap-3=
  px-4 py-3"><div class=3D"h-14 w-14 overflow-hidden rounded-full"><img alt=
 =3D"" class=3D"object-cover h-full w-full" data-pale-src=3D"/posters/disney=
--s-hexed-72478.jpg" src=3D"blob:http://127.0.0.1:4317/1cd9745d-908b-46bc-bf=
-02-c03c5a82f849"></div><div><p class=3D"text-2xl font-bold">Disney's Hexed<=
+-s-hexed-72478.jpg" src=3D"blob:http://127.0.0.1:4321/0f509cfb-de77-46bc-ac=
+6d-74c27352473d"></div><div><p class=3D"text-2xl font-bold">Disney's Hexed<=
 /p><p class=3D"text-[11px] uppercase tracking-wide text-white/70">REELVANE =
 River East 21 | FRIDAY, JANUARY 1, 2027 | 1:45 PM | 1 HR 50 MIN | PG | Dolb=
 y Cinema | Signature Recliners | Reserved Seating | Closed Caption | Audio =
 Description</p></div></div><div class=3D"bg-[var(--c-banner)] px-4 py-2 tex=
 t-center text-sm"><p>Join for FREE and start earning points towards $5 Rewa=
-rds. <a class=3D"underline" href=3D"http://127.0.0.1:4317/#/sign-in" data-d=
+rds. <a class=3D"underline" href=3D"http://127.0.0.1:4321/#/sign-in" data-d=
 iscover=3D"true">Sign In</a> or <a class=3D"underline" href=3D"http://127.0=
-.0.1:4317/#/join" data-discover=3D"true">Join</a></p></div><div class=3D"pb=
+.0.1:4321/#/join" data-discover=3D"true">Join</a></p></div><div class=3D"pb=
 -28"><form class=3D"mx-auto grid max-w-5xl gap-8 px-4 py-8 md:grid-cols-[1.=
 4fr_1fr]"><div class=3D"space-y-3"><p class=3D"rounded bg-[#15181b] p-3 tex=
 t-sm text-white/80">Synthetic card. 4242 4242 4242 4242 is approved. A numb=
@@ -108,10 +108,10 @@ v></dl><p class=3D"mt-3 text-xs text-white/50">Sample amounts for this demo=
 
 
 </body></html>
-------MultipartBoundary--8GnT89yemrux3x5QLpYGyGuy49yZ3nupgNvnhpm3vv----
+------MultipartBoundary--BCBRZxgC5PbvRp2FHK9v0sPXjciynRcjhQBGqrTlLZ----
 Content-Type: image/jpeg
 Content-Transfer-Encoding: base64
-Content-Location: blob:http://127.0.0.1:4317/1cd9745d-908b-46bc-bf02-c03c5a82f849
+Content-Location: blob:http://127.0.0.1:4321/0f509cfb-de77-46bc-ac6d-74c27352473d
 
 /9j/2wBDAAcHBwcHBwgJCQgLDAsMCxAPDg4PEBkSExITEhklFxsXFxsXJSEoIR4hKCE7LykpLztF
 Ojc6RVNKSlNpY2mJibj/2wBDAQcHBwcHBwgJCQgLDAsMCxAPDg4PEBkSExITEhklFxsXFxsXJSEo
@@ -1914,4 +1914,4 @@ QWzmbBgiCIO4iN3hinqIOxh+wvYUHAEoOPOAcylQFCjp1g2kHJGSOpiI4AqxjwZVrFbcgVgcZEem
 KHGfMU8ERa24U585l2DyPxEtbktLLLFXceYSxUYGD16mIhBxkmLjpDnA4h8/YB2/UBm1sCN5h8T/
 2Q==
 
-------MultipartBoundary--8GnT89yemrux3x5QLpYGyGuy49yZ3nupgNvnhpm3vv------
+------MultipartBoundary--BCBRZxgC5PbvRp2FHK9v0sPXjciynRcjhQBGqrTlLZ------

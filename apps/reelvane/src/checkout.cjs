@@ -244,7 +244,10 @@ function exchange(ctx, data, args) {
   if (seats.some((seat) => taken(data, show.id).has(seat))) fail('showtime_unavailable', 'That showtime is not available.');
   const previous = order.total_cents;
   const tickets = order.tickets && order.tickets.length ? order.tickets : seats.map((seat) => ({seat, type: 'adult'}));
-  const priced = quote({tickets, seats, lines: order.concessions || []}, show, {lines: order.concessions || [], member: order.member, discount: order.discount || (order.member ? 'member' : '')});
+  // Price the destination showing on its own terms. A matinee discount from the
+  // old showing does not carry forward; a member price does.
+  const pricing = order.member ? {member: true, discount: 'member'} : {};
+  const priced = quote({tickets, seats, lines: order.concessions || []}, show, {lines: order.concessions || [], ...pricing});
   order.showtime_id = show.id;
   order.theatre_id = show.theatre_id;
   order.movie_id = show.movie_id;

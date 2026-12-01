@@ -126,7 +126,7 @@ async function scrollToY(page, y) {
 }
 
 const REFERENCE_PAGES = [
-  ['rv-home', '#/', 'A Life in Pieces'],
+  ['rv-home', '#/', 'Join the Magical Journey'],
   ['rv-movies', '#/movies', 'Movies at REELVANE'],
   ['rv-movie-detail', '#/movies/disney-s-hexed-72478', '1 HR 50 MIN'],
   ['rv-theatres', '#/movie-theatres', 'City, state, or theatre name'],
@@ -144,7 +144,7 @@ async function boot(page, base, token) {
   await waitText(page, 'REELVANE');
   await ev(page, `localStorage.clear()`);
   await sleep(400);
-  try { await ev(page, `document.querySelector('button[aria-label="Dismiss cookie notice"]').click()`); } catch { /* already dismissed */ }
+  /* Cookie bar stays up so the first viewport matches the evening reference. */
   try { await ev(page, `document.querySelector('button[aria-label="Pause carousel"]').click()`); } catch { /* no carousel */ }
   await sleep(250);
 }
@@ -152,7 +152,8 @@ async function boot(page, base, token) {
 async function go(page, base, hash, text) {
   await page.send('Page.navigate', { url: base + '/' + hash });
   await waitText(page, text);
-  await sleep(350);
+  await ev(page, `Promise.race([new Promise((resolve) => setTimeout(resolve, 2500)), Promise.all([...document.images].filter((img) => !img.complete).map((img) => new Promise((resolve) => { img.addEventListener('load', resolve, { once: true }); img.addEventListener('error', resolve, { once: true }); })))])`);
+  await sleep(300);
 }
 
 async function capturePages(page, base, dir, only) {
@@ -199,8 +200,8 @@ async function captureWorkflows(page, base, dir) {
   await sleep(250);
   await shot('rv-movies-empty');
 
-  await go(page, base, '#/movie-theatres/chicago/river-east-21', 'Now playing');
-  const posters = await ev(page, `(() => { const node = [...document.querySelectorAll('h2')].find((item) => item.textContent.includes('Now playing')); return Math.max(0, node.getBoundingClientRect().top + window.scrollY - 80); })()`);
+  await go(page, base, '#/movie-theatres/chicago/river-east-21', 'Movies at this Theatre');
+  const posters = await ev(page, `(() => { const node = [...document.querySelectorAll('h2')].find((item) => item.textContent.includes('Movies at this Theatre')); return Math.max(0, node.getBoundingClientRect().top + window.scrollY - 80); })()`);
   await scrollToY(posters);
   await shot('wf1-01-theatre-landing');
 
@@ -217,6 +218,7 @@ async function captureWorkflows(page, base, dir) {
   await shot('rv-signin');
 
   await go(page, base, '#/showtimes/river-east-21~72478~dolby~20270101~1345/seats', 'SCREEN');
+  await ev(page, `document.querySelector('button[aria-label$=", available"]').focus()`);
   await shot('wf2-01-seatmap-empty');
   const picked = await ev(page, `(() => { const buttons = [...document.querySelectorAll('button[aria-label$=", available"]')].filter((node) => !/wheelchair|companion/.test(node.getAttribute('aria-label'))); if (buttons.length < 2) return 'only ' + buttons.length; buttons[0].click(); buttons[1].click(); return buttons[0].getAttribute('aria-label') + ' ' + buttons[1].getAttribute('aria-label'); })()`);
   console.log(JSON.stringify({ picked }));
@@ -352,7 +354,7 @@ async function main() {
   const records = [];
   if (!args.only && args.mode !== 'snapshot' && args.mode !== 'workflows') {
     await metrics(page, 390, 844);
-    await go(page, args.base, '#/', 'A Life in Pieces');
+    await go(page, args.base, '#/', 'Join the Magical Journey');
     records.push(await capturePair(page.send.bind(page), args.out, 'rv-home-narrow-390'));
     await metrics(page, 1920, 1080);
   }

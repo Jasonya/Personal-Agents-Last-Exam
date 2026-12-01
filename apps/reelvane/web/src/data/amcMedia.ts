@@ -29,20 +29,6 @@ export type HomeHeroSlide = {
 /** Evening of 2026-11-30, in the order the homepage MHTML lists the hero slides. */
 export const homeHero: HomeHeroSlide[] = [
   {
-    image: "/amc/assets/movies/behemoth-84505/stills/00.jpg",
-    kicker: "AMC ARTISAN FILMS",
-    headline: "A Life in Pieces",
-    subtext: "Time to face the music. Get tickets to see BEHEMOTH! starring Pedro Pascal as a gifted cellist on the big screen, opening Friday, 12/4.",
-    cta: { label: "Get Tickets", href: "/movies/behemoth-84505/showtimes" },
-  },
-  {
-    image: "/amc/assets/home/hero/qoxsfdxjxsy5alqtwjv9.jpg",
-    mobileImage: "/amc/assets/home/hero/y8ffedkqqv78ce5sgmom.jpg",
-    headline: "Game On, Movie Buffs!",
-    subtext: "Play the game, pick your favorite movie genres, and discover your next must-see movie at AMC Theatres this holiday season. Complete the game to score 100 AMC Stubs Bonus Points!",
-    cta: { label: "Play Now", href: "/movies", tone: "white" },
-  },
-  {
     image: "/amc/assets/home/promos/itmuq98cd1aj5izgrmzj.jpg",
     headline: "Give $50 & Get a $10 Bonus Card",
     subtext: "11/30 ONLY: Give the gift of big-screen thrills & buttery popcorn. Buy $50 in online AMC Theatres gift cards and get a $10 bonus card.",
@@ -77,6 +63,20 @@ export const homeHero: HomeHeroSlide[] = [
     headline: "The Fairytale Is Over",
     subtext: "Get tickets to see THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH in IMAX at AMC, now playing.",
     cta: { label: "Get Tickets", href: "/movies/the-further-mis-adventures-of-cliff-booth-84204/showtimes" },
+  },
+  {
+    image: "/amc/assets/movies/behemoth-84505/stills/00.jpg",
+    kicker: "AMC ARTISAN FILMS",
+    headline: "A Life in Pieces",
+    subtext: "Time to face the music. Get tickets to see BEHEMOTH! starring Pedro Pascal as a gifted cellist on the big screen, opening Friday, 12/4.",
+    cta: { label: "Get Tickets", href: "/movies/behemoth-84505/showtimes" },
+  },
+  {
+    image: "/amc/assets/home/hero/qoxsfdxjxsy5alqtwjv9.jpg",
+    mobileImage: "/amc/assets/home/hero/y8ffedkqqv78ce5sgmom.jpg",
+    headline: "Game On, Movie Buffs!",
+    subtext: "Play the game, pick your favorite movie genres, and discover your next must-see movie at AMC Theatres this holiday season. Complete the game to score 100 AMC Stubs Bonus Points!",
+    cta: { label: "Play Now", href: "/movies", tone: "white" },
   },
 ];
 export const homePromos = [

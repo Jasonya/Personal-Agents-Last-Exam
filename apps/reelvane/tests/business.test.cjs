@@ -278,6 +278,24 @@ test('an approved refund keeps exchanged status and blocks later changes', () =>
   assert.equal(saved.refund_state, 'approved');
   assert.equal(saved.showtime_id, other.id);
 });
+test('exchange price follows the destination showing', () => {
+  const f = fixture();
+  const matinee = showFor(f, (row) => row.format === 'dolby' && row.discount && future(f)(row));
+  const evening = showFor(f, (row) => row.format === 'dolby' && !row.discount && row.theatre_id === matinee.theatre_id && future(f)(row));
+  const seats = openSeats(f, matinee, 2).seats;
+  const hold = f.call('reelvane.holds.create', {
+    showtime_id: matinee.id,
+    seats: seats.map((seat) => seat.id),
+    tickets: seats.map((seat) => ({seat: seat.id, type: 'adult'})),
+  });
+  const order = f.call('reelvane.checkout.confirm', {hold_id: hold.id, guest_name: 'Maya Chen', card: '4242424242424242'});
+  assert.equal(order.total_cents, (1200 + 500) * 2);
+  const dest = openSeats(f, evening, 2).seats;
+  const moved = f.call('reelvane.orders.exchange', {order_id: order.id, showtime_id: evening.id, seats: dest.map((seat) => seat.id)});
+  assert.equal(moved.previous_cents, (1200 + 500) * 2);
+  assert.equal(moved.total_cents, (1699 + 500) * 2);
+  assert.equal(moved.total_cents - moved.previous_cents, 998);
+});
 test('exchange refuses a showing that has already started', () => {
   const f = fixture();
   const past = showFor(f, (row) => row.format === 'standard' && Date.parse(row.starts_at) < Date.parse(f.ctx.virtual_now) - 60 * 60 * 1000);
