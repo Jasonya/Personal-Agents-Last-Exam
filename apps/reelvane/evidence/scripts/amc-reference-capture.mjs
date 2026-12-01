@@ -20,6 +20,9 @@ for(const [name,urlIn] of steps){
   const j=JSON.parse(info||'{}');const challenged=/just a moment|verify you are human|attention required|access denied|queue-it/i.test(j.title+' '+j.text);
   const sh=await s('Page.captureScreenshot',{format:'jpeg',quality:70});
   if(sh.data)fs.writeFileSync(`evid/ref/${name}.jpg`,Buffer.from(sh.data,'base64'));
+  // the page itself at the same moment as the screenshot, so its layout can be measured (pale-env:gui-layout-compare)
+  const mh=await s('Page.captureSnapshot',{format:'mhtml'});
+  if(mh.data)fs.writeFileSync(`evid/ref/${name}.mhtml`,mh.data);
   const rec={name,requested:url,final:j.url,title:j.title,captured_at:new Date().toISOString(),challenged,text:j.text};out.push(rec);console.log(JSON.stringify(rec));
   await w(4000);
 }
