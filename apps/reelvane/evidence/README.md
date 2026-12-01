@@ -26,7 +26,7 @@ Checkout, exchange, refund and admission now go through the App tools. Use the f
 3. The account page reloads orders only on window focus or after a GUI write. An order created through the tools does not appear until then.
 4. The account panel shows a "Try an unknown showtime" test button.
 5. The Mail notice `received_at` is 2026-11-15T09:00-08:00, not the App clock.
-6. `tests/business.test.cjs` "showtime ids do not depend on host time zone" spawns with `cwd: '/workspace'`. It fails on any checkout outside `/workspace`, which leaves 17/18 tests passing and makes `verify --with examples/apps/mail` fail at the business stage. The showtime ids themselves matched in `TZ=UTC` and `TZ=America/Los_Angeles`.
+6. `tests/business.test.cjs` "showtime ids do not depend on the host time zone" spawns with `cwd: '/workspace'`. It fails on any checkout outside `/workspace`, which leaves 17/18 tests passing and makes `verify --with examples/apps/mail` fail at the business stage. The showtime ids themselves matched in `TZ=UTC` and `TZ=America/Los_Angeles`.
 
 `examples/checkout-mail.cjs` and `examples/deliver-dependents.cjs` both passed.
 
