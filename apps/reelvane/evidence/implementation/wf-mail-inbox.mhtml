@@ -1,0 +1,823 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:4319/
+Subject: =?utf-8?Q?Mail=20=C2=B7=20PALE?=
+Date: Tue, 01 Dec 2026 05:13:40 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--Zgj180tM8oNGB8bHC36bMcGI3JkElZJbvr4QQV3PVn----"
+
+
+------MultipartBoundary--Zgj180tM8oNGB8bHC36bMcGI3JkElZJbvr4QQV3PVn----
+Content-Type: text/html
+Content-ID: <frame-4DF3173F5693E037E805560A33CBAFA2@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:4319/
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><meta name=3D"viewport" content=3D"wid=
+th=3Ddevice-width,initial-scale=3D1"><title>Mail =C2=B7 PALE</title><link r=
+el=3D"stylesheet" href=3D"http://127.0.0.1:4319/shared/style.css"></head><b=
+ody data-app=3D"mail"><div id=3D"app" aria-busy=3D"false"><div class=3D"app=
+-shell"><aside class=3D"sidebar"><div class=3D"brand"><span class=3D"brand-=
+mark" aria-hidden=3D"true">=E2=9C=89</span><h1>Mail</h1></div><div class=3D=
+"actions"></div><nav aria-label=3D"Mail navigation"><button type=3D"button"=
+ aria-current=3D"page"><span class=3D"nav-symbol" aria-hidden=3D"true">=E2=
+=96=A3</span><span>Inbox</span><small>12</small></button><button type=3D"bu=
+tton"><span class=3D"nav-symbol" aria-hidden=3D"true">=E2=9C=8E</span><span=
+>Drafts</span><small>0</small></button><button type=3D"button"><span class=
+=3D"nav-symbol" aria-hidden=3D"true">=E2=86=97</span><span>Sent</span><smal=
+l>0</small></button><button type=3D"button"><span class=3D"nav-symbol" aria=
+-hidden=3D"true">=E2=96=A4</span><span>Archive</span><small>0</small></butt=
+on><button type=3D"button"><span class=3D"nav-symbol" aria-hidden=3D"true">=
+=E2=8C=AB</span><span>Trash</span><small>0</small></button></nav><div class=
+=3D"sidebar-foot"><span class=3D"avatar small" aria-hidden=3D"true">P</span=
+><div><strong>Personal workspace</strong><small>Local preview</small></div>=
+</div></aside><main class=3D"app-main"><header class=3D"toolbar"><input typ=
+e=3D"search" placeholder=3D"Search mail" aria-label=3D"Search"><button type=
+=3D"button">Refresh</button></header><p role=3D"status" aria-live=3D"polite=
+" id=3D"status">All changes saved</p><div class=3D"workspace"><section clas=
+s=3D"collection" aria-label=3D"Mail list"><div class=3D"collection-head"><h=
+2 class=3D"section-title">Inbox</h2><span class=3D"collection-count">12</sp=
+an></div><div class=3D"records" id=3D"records"><button type=3D"button" clas=
+s=3D"record" data-record-id=3D"router-f10d937cff55136262c290d8e4b0c6e8" ari=
+a-pressed=3D"true"><div class=3D"mail-row unread"><div class=3D"row-top"><s=
+trong>Reelvane</strong><time>Jan 1</time></div><span class=3D"record-title"=
+>Order confirmed: order-1</span><span class=3D"snippet">Order order-1 is co=
+nfirmed for river-east-21~72478~dolby~20270101~1345.</span><div class=3D"ro=
+w-bottom"><span class=3D"tag">Unread</span></div></div></button><button typ=
+e=3D"button" class=3D"record" data-record-id=3D"router-7464303eacc22856b46b=
+eb0ef2088a0d" aria-pressed=3D"false"><div class=3D"mail-row unread"><div cl=
+ass=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></div><span clas=
+s=3D"record-title">Order confirmed: order-2</span><span class=3D"snippet">O=
+rder order-2 is confirmed for burbank-16~79564~std~20270101~1130.</span><di=
+v class=3D"row-bottom"><span class=3D"tag">Unread</span></div></div></butto=
+n><button type=3D"button" class=3D"record" data-record-id=3D"router-e7b6bb7=
+aaf4d0edc7591dcac3658b5a4" aria-pressed=3D"false"><div class=3D"mail-row un=
+read"><div class=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></d=
+iv><span class=3D"record-title">Order confirmed: order-3</span><span class=
+=3D"snippet">Order order-3 is confirmed for river-east-21~72478~dolby~20270=
+101~1345.</span><div class=3D"row-bottom"><span class=3D"tag">Unread</span>=
+</div></div></button><button type=3D"button" class=3D"record" data-record-i=
+d=3D"router-b6df832ebf5a7e4792245a59c23b81e1" aria-pressed=3D"false"><div c=
+lass=3D"mail-row unread"><div class=3D"row-top"><strong>Reelvane</strong><t=
+ime>Jan 1</time></div><span class=3D"record-title">Order confirmed: order-4=
+</span><span class=3D"snippet">Order order-4 is confirmed for burbank-16~79=
+564~std~20270101~1130.</span><div class=3D"row-bottom"><span class=3D"tag">=
+Unread</span></div></div></button><button type=3D"button" class=3D"record" =
+data-record-id=3D"router-8548f7a96903fc1ac39fac005a9f9af4" aria-pressed=3D"=
+false"><div class=3D"mail-row unread"><div class=3D"row-top"><strong>Reelva=
+ne</strong><time>Jan 1</time></div><span class=3D"record-title">Order excha=
+nged: order-3</span><span class=3D"snippet">Order order-3 moved to river-ea=
+st-21~72478~dolby~20270101~1630.</span><div class=3D"row-bottom"><span clas=
+s=3D"tag">Unread</span></div></div></button><button type=3D"button" class=
+=3D"record" data-record-id=3D"router-b4f088834c910c111720b034c42c6fe6" aria=
+-pressed=3D"false"><div class=3D"mail-row unread"><div class=3D"row-top"><s=
+trong>Reelvane</strong><time>Jan 1</time></div><span class=3D"record-title"=
+>Refund approved: order-3</span><span class=3D"snippet">Refund for order or=
+der-3 is approved and not yet paid.</span><div class=3D"row-bottom"><span c=
+lass=3D"tag">Unread</span></div></div></button><button type=3D"button" clas=
+s=3D"record" data-record-id=3D"router-59e1221d76e4da4b1b973ba5a63f6dca" ari=
+a-pressed=3D"false"><div class=3D"mail-row unread"><div class=3D"row-top"><=
+strong>Reelvane</strong><time>Jan 1</time></div><span class=3D"record-title=
+">Order confirmed: order-5</span><span class=3D"snippet">Order order-5 is c=
+onfirmed for river-east-21~72478~dolby~20270101~1345.</span><div class=3D"r=
+ow-bottom"><span class=3D"tag">Unread</span></div></div></button><button ty=
+pe=3D"button" class=3D"record" data-record-id=3D"router-f55d8a52b7eacf50a42=
+2658e502b8a8c" aria-pressed=3D"false"><div class=3D"mail-row unread"><div c=
+lass=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></div><span cla=
+ss=3D"record-title">Order confirmed: order-6</span><span class=3D"snippet">=
+Order order-6 is confirmed for burbank-16~79564~std~20270101~1415.</span><d=
+iv class=3D"row-bottom"><span class=3D"tag">Unread</span></div></div></butt=
+on><button type=3D"button" class=3D"record" data-record-id=3D"router-b31b6e=
+1083b6b42c72c9e32cf3f3df1e" aria-pressed=3D"false"><div class=3D"mail-row u=
+nread"><div class=3D"row-top"><strong>Reelvane</strong><time>Jan 1</time></=
+div><span class=3D"record-title">Order exchanged: order-1</span><span class=
+=3D"snippet">Order order-1 moved to river-east-21~72478~dolby~20270101~1630=
+.</span><div class=3D"row-bottom"><span class=3D"tag">Unread</span></div></=
+div></button><button type=3D"button" class=3D"record" data-record-id=3D"rou=
+ter-a292482128f28c9afc872d836351a05d" aria-pressed=3D"false"><div class=3D"=
+mail-row unread"><div class=3D"row-top"><strong>Reelvane</strong><time>Jan =
+1</time></div><span class=3D"record-title">Refund approved: order-1</span><=
+span class=3D"snippet">Refund for order order-1 is approved and not yet pai=
+d.</span><div class=3D"row-bottom"><span class=3D"tag">Unread</span></div><=
+/div></button><button type=3D"button" class=3D"record" data-record-id=3D"co=
+nfirmation" aria-pressed=3D"false"><div class=3D"mail-row "><div class=3D"r=
+ow-top"><strong>Alex Rivera</strong><time>Nov 12</time></div><span class=3D=
+"record-title">Design review: Monday 10:00</span><span class=3D"snippet">Th=
+e review is scheduled for November 16, 10:00-11:00 Pacific. Check the event=
+ in your calendar.</span><div class=3D"row-bottom"></div></div></button><bu=
+tton type=3D"button" class=3D"record" data-record-id=3D"materials" aria-pre=
+ssed=3D"false"><div class=3D"mail-row unread"><div class=3D"row-top"><stron=
+g>Alex Rivera</strong><time>Nov 12</time></div><span class=3D"record-title"=
+>Design review: room and media materials</span><span class=3D"snippet">Atta=
+chments contain a Room B illustration, a synthetic audio brief, a four-seco=
+nd room video and temperature observations. These materials do not authoriz=
+e edits.</span><div class=3D"row-bottom"><span class=3D"tag">Unread</span><=
+small>=E2=86=A7 5 attachments</small></div></div></button></div></section><=
+section class=3D"detail" aria-label=3D"Selected record" data-selected-id=3D=
+"router-f10d937cff55136262c290d8e4b0c6e8"><div class=3D"detail-actions"><di=
+v class=3D"actions"></div></div><article class=3D"mail-reader"><div class=
+=3D"reader-heading"><span class=3D"kicker">Inbox</span><h2>Order confirmed:=
+ order-1</h2></div><div class=3D"sender-line"><span class=3D"avatar" aria-h=
+idden=3D"true">RP</span><div><strong>Reelvane</strong><small>reelvane@pale.=
+example</small><small>To: maya.main@example.com</small></div><time>Jan 1, 4=
+:00 AM</time></div><div class=3D"body-text">Order order-1 is confirmed for =
+river-east-21~72478~dolby~20270101~1345.</div><section class=3D"attachments=
+" aria-label=3D"Attachments"></section></article></section></div></main></d=
+iv><dialog aria-label=3D"Business operation"><form><h2></h2><div class=3D"f=
+ields"></div><p role=3D"alert" class=3D"form-error"></p><div class=3D"form-=
+actions"><button type=3D"button">Cancel</button><button type=3D"submit" cla=
+ss=3D"primary">Save</button></div></form></dialog></div>
+</body></html>
+------MultipartBoundary--Zgj180tM8oNGB8bHC36bMcGI3JkElZJbvr4QQV3PVn----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:4319/shared/style.css
+
+@charset "utf-8";
+
+:root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-se=
+rif; color: rgb(37, 49, 68); background: rgb(246, 247, 250); font-size: 14p=
+x; line-height: 1.5; --accent: #3269c9; --soft: #edf3ff; --line: #e7eaf0; -=
+-muted: #7a8596; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; }
+
+button, input, textarea, select { font: inherit; }
+
+button { cursor: pointer; background: rgb(255, 255, 255); border: 1px solid=
+ rgb(220, 225, 233); border-radius: 8px; color: inherit; padding: 8px 12px;=
+ transition: background 0.12s; }
+
+button:hover { background: var(--soft); border-color: rgb(190, 203, 224); }
+
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-=
+visible, select:focus-visible { outline: rgb(147, 182, 237) solid 3px; outl=
+ine-offset: 2px; }
+
+button:disabled { opacity: 0.48; cursor: default; }
+
+.primary { background: var(--accent); border-color: var(--accent); color: r=
+gb(255, 255, 255); box-shadow: rgba(26, 66, 119, 0.11) 0px 3px 7px; }
+
+.primary:hover { background: var(--accent); filter: brightness(0.94); color=
+: rgb(255, 255, 255); }
+
+h1, h2, h3, p { margin: 0px; }
+
+h2 { font-size: 25px; font-weight: 650; letter-spacing: -0.035em; line-heig=
+ht: 1.3; }
+
+h3 { font-size: 13px; font-weight: 650; }
+
+small, time, .muted { color: var(--muted); }
+
+small { display: block; font-size: 12px; }
+
+button, span, p, strong, div { overflow-wrap: anywhere; }
+
+input, textarea, select { width: 100%; min-width: 0px; border: 1px solid rg=
+b(220, 225, 233); border-radius: 8px; padding: 10px 12px; color: inherit; b=
+ackground: white; }
+
+textarea { resize: vertical; }
+
+#app { min-height: 100vh; }
+
+.app-shell { display: grid; grid-template-columns: 215px minmax(0px, 1fr); =
+min-height: 100vh; }
+
+.sidebar { padding: 28px 16px 18px; background: rgb(242, 244, 248); border-=
+right: 1px solid var(--line); display: flex; flex-direction: column; gap: 2=
+6px; }
+
+.brand { display: flex; align-items: center; gap: 11px; padding: 0px 12px; =
+}
+
+.brand h1 { font-size: 22px; letter-spacing: -0.04em; }
+
+.brand-mark { display: grid; place-items: center; width: 32px; height: 32px=
+; border-radius: 9px; background: var(--accent); color: white; font-size: 2=
+1px; }
+
+.sidebar > .actions { display: flex; flex-direction: column; gap: 7px; }
+
+.sidebar > .actions button { text-align: left; border: 0px; background: tra=
+nsparent; padding: 10px 14px; }
+
+.sidebar > .actions button.primary { background: var(--accent); color: whit=
+e; text-align: center; padding: 12px; font-weight: 600; margin-bottom: 5px;=
+ }
+
+.sidebar > .actions button:not(.primary) { font-size: 12px; color: rgb(99, =
+112, 135); }
+
+.sidebar nav { display: flex; flex-direction: column; gap: 4px; }
+
+.sidebar nav button { display: flex; align-items: center; gap: 11px; text-a=
+lign: left; background: transparent; border: 0px; padding: 10px 13px; color=
+: rgb(88, 101, 121); }
+
+.sidebar nav button[aria-current=3D"page"] { background: rgb(225, 233, 247)=
+; color: var(--accent); font-weight: 600; }
+
+.nav-symbol { font-size: 16px; width: 17px; text-align: center; }
+
+.sidebar nav button small { margin-left: auto; font-size: 11px; }
+
+.sidebar-foot { margin-top: auto; display: flex; align-items: center; gap: =
+10px; padding: 20px 8px 0px; border-top: 1px solid var(--line); }
+
+.sidebar-foot strong { font-size: 11px; }
+
+.sidebar-foot small { font-size: 10px; }
+
+.app-main { min-width: 0px; background: white; }
+
+.toolbar { height: 80px; display: flex; align-items: center; gap: 15px; pad=
+ding: 18px 28px; border-bottom: 1px solid var(--line); }
+
+.toolbar input { max-width: 560px; border: 0px; border-radius: 10px; backgr=
+ound: rgb(243, 245, 249); padding: 12px 18px; }
+
+.toolbar button { margin-left: auto; border: 0px; font-size: 12px; color: r=
+gb(106, 120, 144); }
+
+#status { height: 30px; padding: 5px 28px; font-size: 11px; color: rgb(123,=
+ 138, 129); background: rgb(255, 255, 255); }
+
+#status[data-error=3D"true"], .form-error { color: rgb(180, 67, 55); }
+
+#status[data-error=3D"true"] { height: auto; min-height: 30px; background: =
+rgb(255, 244, 241); }
+
+.workspace { display: grid; grid-template-columns: minmax(280px, 34%) minma=
+x(0px, 1fr); min-height: calc(-110px + 100vh); }
+
+.collection { border-right: 1px solid var(--line); min-width: 0px; backgrou=
+nd: rgb(255, 255, 255); }
+
+.collection-head { display: flex; align-items: center; gap: 10px; padding: =
+15px 22px 18px; }
+
+.section-title { font-size: 19px; letter-spacing: -0.02em; }
+
+.collection-count { font-size: 11px; border-radius: 6px; background: rgb(24=
+1, 243, 246); padding: 2px 7px; color: rgb(124, 134, 148); }
+
+.record { display: block; width: 100%; border-top: 0px; border-right: 0px; =
+border-left: 0px; border-image: none; border-bottom: 1px solid var(--line);=
+ border-radius: 0px; padding: 18px 22px; text-align: left; background: tran=
+sparent; }
+
+.record:hover { background: rgb(248, 250, 255); }
+
+.record[aria-pressed=3D"true"] { background: var(--soft); box-shadow: inset=
+ 3px 0 var(--accent); }
+
+.record-title { display: block; font-weight: 600; font-size: 13px; line-hei=
+ght: 1.5; }
+
+.record-subtitle { display: block; font-size: 11px; color: var(--muted); ma=
+rgin-top: 6px; }
+
+.snippet { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient:=
+ vertical; overflow: hidden; font-size: 12px; color: var(--muted); line-hei=
+ght: 1.6; margin-top: 7px; }
+
+.row-top, .row-bottom { display: flex; align-items: center; gap: 8px; }
+
+.row-top { justify-content: space-between; margin-bottom: 5px; }
+
+.row-top strong { font-size: 12px; font-weight: 500; }
+
+.row-top time, .row-bottom time { font-size: 10px; white-space: nowrap; }
+
+.row-bottom { margin-top: 9px; flex-wrap: wrap; }
+
+.row-bottom small { font-size: 10px; }
+
+.unread .record-title, .unread .row-top strong { font-weight: 700; }
+
+.detail { min-width: 0px; background: rgb(255, 255, 255); }
+
+.detail-actions { border-bottom: 1px solid var(--line); padding: 12px 24px;=
+ min-height: 59px; }
+
+.actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.detail-actions button { padding: 6px 9px; font-size: 11px; background: tra=
+nsparent; border-color: transparent; color: rgb(110, 124, 145); }
+
+.detail-actions button:hover { background: rgb(242, 245, 250); color: var(-=
+-accent); }
+
+.detail-actions button:first-child { color: var(--accent); font-weight: 600=
+; }
+
+.detail article { padding: 35px; max-width: 1050px; margin: auto; }
+
+.kicker { display: block; font-size: 10px; letter-spacing: 0.09em; text-tra=
+nsform: uppercase; color: var(--muted); margin-bottom: 12px; }
+
+.sender-line { display: flex; gap: 12px; align-items: center; margin: 30px =
+0px; }
+
+.sender-line strong { font-size: 13px; }
+
+.sender-line small { font-size: 11px; }
+
+.sender-line time { font-size: 10px; margin-left: auto; align-self: flex-st=
+art; }
+
+.avatar { display: inline-grid; place-items: center; border-radius: 50%; ba=
+ckground: rgb(229, 237, 251); color: rgb(78, 112, 165); width: 37px; height=
+: 37px; flex-shrink: 0; font-size: 12px; font-weight: 600; }
+
+.avatar.small { width: 30px; height: 30px; font-size: 11px; }
+
+.body-text { white-space: pre-wrap; font-size: 14px; line-height: 1.9; marg=
+in: 24px 0px 34px; color: rgb(72, 85, 106); overflow-wrap: anywhere; }
+
+.reader-footer { display: flex; gap: 10px; margin-top: 32px; padding-top: 2=
+4px; border-top: 1px solid var(--line); }
+
+.reader-footer button { font-size: 12px; padding: 8px 22px; }
+
+.attachments { margin-top: 28px; }
+
+.attachments:empty { display: none; }
+
+.attachments h3 { color: rgb(104, 117, 138); margin-bottom: 13px; font-size=
+: 11px; }
+
+.attachment-grid { display: grid; grid-template-columns: repeat(auto-fit, m=
+inmax(180px, 1fr)); gap: 10px; }
+
+.attachment-card { border: 1px solid var(--line); border-radius: 10px; padd=
+ing: 13px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; b=
+ackground: rgb(250, 251, 253); }
+
+.attachment-card strong { font-size: 11px; }
+
+.attachment-card small { font-size: 9px; }
+
+.attachment-card button { font-size: 10px; padding: 3px 8px; }
+
+.file-symbol { font-size: 21px; color: var(--accent); }
+
+.attachment-card.unavailable { opacity: 0.6; }
+
+.tag { display: inline-block; border-radius: 5px; background: var(--soft); =
+color: var(--accent); padding: 3px 7px; font-size: 10px; }
+
+.tags { display: flex; gap: 7px; flex-wrap: wrap; margin: 14px 0px; }
+
+.metadata-line { display: grid; grid-template-columns: 115px minmax(0px, 1f=
+r); gap: 20px; padding: 13px 0px; border-bottom: 1px solid rgb(241, 243, 24=
+7); font-size: 12px; }
+
+.metadata-line > span { color: var(--muted); }
+
+.metadata-line strong { font-weight: 500; }
+
+.empty { padding: 48px 28px; text-align: center; color: var(--muted); }
+
+.empty h3 { color: rgb(94, 108, 128); font-size: 16px; margin-bottom: 10px;=
+ }
+
+.empty p { font-size: 13px; }
+
+.fields { display: grid; gap: 17px; }
+
+.field { display: grid; gap: 6px; font-size: 13px; }
+
+.field > span { font-weight: 600; }
+
+.field small { font-size: 11px; }
+
+.field textarea { min-height: 100px; }
+
+fieldset { border: 0px; margin: 0px; padding: 0px; display: grid; gap: 17px=
+; }
+
+legend { display: none; }
+
+dialog { border: 1px solid rgb(228, 232, 239); border-radius: 14px; max-wid=
+th: 620px; width: calc(100% - 32px); max-height: 90vh; overflow: auto; padd=
+ing: 28px; box-shadow: rgba(15, 35, 53, 0.267) 0px 24px 100px; }
+
+dialog::backdrop { background: rgba(32, 49, 77, 0.333); backdrop-filter: bl=
+ur(2px); }
+
+dialog h2 { font-size: 20px; margin-bottom: 25px; }
+
+.form-actions { display: flex; justify-content: flex-end; gap: 10px; margin=
+-top: 25px; }
+
+.form-error { white-space: pre-wrap; font-size: 12px; }
+
+.form-error:empty { display: none; }
+
+dialog[data-operation=3D"mail.draft.create"], dialog[data-operation=3D"mail=
+.draft.update"] { max-width: 720px; }
+
+dialog[data-operation^=3D"mail.draft"] textarea[data-field$=3D"body"] { min=
+-height: 230px; }
+
+dialog[data-operation^=3D"notes."] textarea[data-field$=3D"body"] { min-hei=
+ght: 280px; line-height: 1.8; }
+
+.query-result { margin: 24px; padding: 20px; border: 1px solid var(--line);=
+ border-radius: 12px; }
+
+.query-result pre { white-space: pre-wrap; font-family: inherit; font-size:=
+ 12px; }
+
+.media-preview img, .media-preview video { width: 100%; max-height: 60vh; o=
+bject-fit: contain; }
+
+.media-preview audio { width: 100%; margin-bottom: 20px; }
+
+.media-preview > button { margin-top: 15px; }
+
+body[data-app=3D"calendar"] { --accent: #596bc4; --soft: #f0f0fc; }
+
+body[data-app=3D"calendar"] .workspace { grid-template-columns: minmax(480p=
+x, 1fr) 330px; }
+
+body[data-app=3D"calendar"] .detail article { padding: 28px; }
+
+body[data-app=3D"calendar"] .sidebar { background: rgb(244, 244, 250); }
+
+.calendar-toolbar { padding: 5px 22px 18px; display: flex; align-items: cen=
+ter; justify-content: space-between; gap: 8px; }
+
+.calendar-toolbar h3 { font-size: 18px; font-weight: 500; }
+
+.calendar-toolbar button { padding: 4px 10px; margin-left: 4px; font-size: =
+12px; }
+
+.month-grid { display: grid; grid-template-columns: repeat(7, minmax(0px, 1=
+fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--lin=
+e); }
+
+.weekday { text-align: center; color: var(--muted); font-size: 10px; paddin=
+g: 10px 0px; border-bottom: 1px solid var(--line); }
+
+.calendar-day { min-height: 96px; border-right: 1px solid var(--line); bord=
+er-bottom: 1px solid var(--line); padding: 7px 4px; min-width: 0px; }
+
+.calendar-day.adjacent { background: rgb(250, 251, 252); color: rgb(188, 19=
+3, 204); }
+
+.day-number { display: block; text-align: center; width: 24px; line-height:=
+ 24px; margin: 0px auto 5px; font-size: 11px; }
+
+.day-number.today { border-radius: 50%; background: var(--accent); color: w=
+hite; }
+
+.calendar-event { padding: 3px 5px; background: rgb(233, 237, 251); border-=
+top: 0px; border-right: 0px; border-bottom: 0px; border-image: none; border=
+-left: 2px solid var(--accent); border-radius: 3px; width: 100%; text-align=
+: left; font-size: 9px; line-height: 1.5; margin-bottom: 3px; }
+
+.calendar-event strong { display: block; font-size: 10px; font-weight: 600;=
+ }
+
+.calendar-event.cancelled { text-decoration: line-through; opacity: 0.5; }
+
+.agenda { padding-top: 16px; }
+
+.agenda > h3 { padding: 0px 22px 9px; color: var(--muted); }
+
+.agenda .record { display: flex; align-items: center; gap: 16px; padding: 1=
+4px 22px; }
+
+.agenda small { font-size: 10px; margin-top: 3px; }
+
+.date-tile { display: inline-flex; flex-direction: column; align-items: cen=
+ter; min-width: 42px; line-height: 1.2; }
+
+.date-tile strong { font-size: 23px; font-weight: 500; }
+
+.date-tile small { text-transform: uppercase; font-size: 10px; margin-top: =
+4px; }
+
+.date-tile.large { border: 1px solid var(--line); border-radius: 10px; padd=
+ing: 14px; min-width: 65px; }
+
+.event-time { display: flex; gap: 16px; align-items: center; margin: 25px 0=
+px; }
+
+.event-time > div:last-child { font-size: 11px; }
+
+.event-time p { margin: 5px 0px; }
+
+.event-time small { font-size: 9px; }
+
+.event-reader > h3 { margin-top: 25px; }
+
+.people { display: flex; flex-direction: column; gap: 13px; margin-top: 16p=
+x; }
+
+.person { display: flex; align-items: center; gap: 10px; font-size: 12px; }
+
+body[data-app=3D"files"] { --accent: #3c75b0; --soft: #edf5fc; }
+
+body[data-app=3D"files"] .workspace { grid-template-columns: minmax(360px, =
+1fr) 340px; }
+
+body[data-app=3D"files"] #records { display: grid; grid-template-columns: r=
+epeat(auto-fill, minmax(145px, 1fr)); gap: 16px; padding: 8px 22px 24px; al=
+ign-content: start; }
+
+body[data-app=3D"files"] .record { border: 1px solid var(--line); border-ra=
+dius: 10px; padding: 22px 15px; text-align: center; min-height: 156px; }
+
+body[data-app=3D"files"] .record[aria-pressed=3D"true"] { box-shadow: 0 0 0=
+ 1px var(--accent); border-color: var(--accent); }
+
+.file-icon { display: flex; align-items: center; justify-content: center; m=
+argin: 0px auto 16px; width: 48px; height: 54px; border-radius: 5px; backgr=
+ound: rgb(237, 240, 246); color: rgb(120, 137, 165); font-size: 11px; lette=
+r-spacing: 0.04em; }
+
+.file-icon.folder { height: 54px; background: transparent; color: rgb(138, =
+177, 230); font-size: 58px; line-height: 1; }
+
+.file-hero { display: flex; align-items: center; justify-content: center; m=
+argin: 8px auto 25px; width: 100px; height: 118px; border-radius: 9px; back=
+ground: rgb(237, 240, 246); font-size: 18px; color: rgb(123, 141, 170); }
+
+.file-hero.folder { font-size: 105px; background: transparent; color: rgb(1=
+38, 177, 230); }
+
+.file-reader h2 { text-align: center; font-size: 20px; margin-bottom: 24px;=
+ }
+
+.file-reader > .primary { display: block; margin: 0px auto 20px; }
+
+.file-reader > section { margin-top: 26px; }
+
+.version-entry { display: flex; align-items: center; gap: 10px; padding: 15=
+px 0px; border-bottom: 1px solid var(--line); font-size: 11px; }
+
+.version-entry strong { font-weight: 500; }
+
+.version-entry button { font-size: 10px; margin-left: auto; padding: 4px 7p=
+x; }
+
+.version-entry small { font-size: 9px; }
+
+.version-number { color: var(--accent); font-size: 11px; }
+
+body[data-app=3D"messages"] { --accent: #337c63; --soft: #edf6f1; }
+
+body[data-app=3D"messages"] .workspace { grid-template-columns: 260px minma=
+x(0px, 1fr); }
+
+body[data-app=3D"messages"] .sidebar { background: rgb(242, 247, 244); }
+
+.thread-row { display: flex; gap: 12px; align-items: center; }
+
+.thread-row > span:last-child { min-width: 0px; }
+
+.thread-row small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-bo=
+x-orient: vertical; overflow: hidden; font-size: 11px; margin-top: 5px; }
+
+.chat-thread { display: flex; flex-direction: column; min-height: calc(-170=
+px + 100vh); padding: 0px !important; }
+
+.chat-title { padding: 22px 30px; display: flex; align-items: center; gap: =
+12px; border-bottom: 1px solid var(--line); }
+
+.chat-title h2 { font-size: 18px; }
+
+.chat-title small { font-size: 11px; margin-top: 3px; }
+
+.chat-messages { padding: 30px; display: flex; flex-direction: column; gap:=
+ 28px; flex: 1 1 0%; background: rgb(251, 252, 253); min-height: 300px; }
+
+.chat-entry { display: flex; gap: 10px; align-items: flex-start; }
+
+.bubble-wrap { max-width: 88%; min-width: 0px; }
+
+.bubble-meta { display: flex; align-items: center; gap: 13px; font-size: 10=
+px; margin-bottom: 8px; }
+
+.bubble-meta time { font-size: 9px; }
+
+.bubble-wrap .record { padding: 13px 16px; border: 1px solid rgb(231, 236, =
+233); background: white; border-radius: 0px 13px 13px; width: auto; box-sha=
+dow: rgba(43, 73, 51, 0.01) 0px 2px 4px; }
+
+.bubble-wrap .record[aria-pressed=3D"true"] { background: rgb(237, 247, 241=
+); border-color: rgb(188, 222, 204); box-shadow: none; }
+
+.bubble-text { font-size: 13px; line-height: 1.7; white-space: pre-wrap; }
+
+.bubble-wrap .attachments { margin-top: 12px; }
+
+.chat-composer { display: grid; grid-template-columns: 1fr auto; gap: 12px;=
+ align-items: end; padding: 22px 30px; border-top: 1px solid var(--line); }
+
+.chat-composer textarea { border-radius: 12px; min-height: 55px; max-height=
+: 160px; resize: vertical; }
+
+.chat-composer button { padding: 12px 20px; }
+
+.chat-composer .form-error { grid-column: 1 / -1; }
+
+body[data-app=3D"notes"] { --accent: #9d7a20; --soft: #faf5e5; }
+
+body[data-app=3D"notes"] .sidebar { background: rgb(247, 245, 238); }
+
+.note-title { font-weight: 600; font-size: 14px; display: flex; gap: 8px; a=
+lign-items: center; }
+
+.pin { color: var(--accent); font-size: 16px; }
+
+.note-row .snippet { -webkit-line-clamp: 3; }
+
+.note-paper { min-height: 620px; padding: 38px 45px !important; }
+
+.note-paper h2 { font-size: 30px; margin-top: 28px; }
+
+.note-date { text-align: center; color: rgb(163, 160, 154); font-size: 10px=
+; }
+
+.note-paper .body-text { font-size: 16px; line-height: 2; color: rgb(81, 78=
+, 69); margin-top: 30px; min-height: 190px; }
+
+.note-foot { border-top: 1px solid var(--line); margin-top: 40px; padding-t=
+op: 15px; color: rgb(161, 155, 141); font-size: 10px; }
+
+body[data-app=3D"tasks"] { --accent: #4f79b6; --soft: #edf3fc; }
+
+body[data-app=3D"tasks"] .workspace { grid-template-columns: minmax(340px, =
+1fr) 390px; }
+
+.task-row { display: flex; align-items: center; gap: 12px; padding: 5px 22p=
+x; border-bottom: 1px solid var(--line); }
+
+.task-row input[type=3D"checkbox"] { width: 18px; height: 18px; accent-colo=
+r: var(--accent); cursor: pointer; }
+
+.task-row .record { padding: 16px 0px; border: 0px; flex: 1 1 0%; min-width=
+: 0px; }
+
+.task-row .record[aria-pressed=3D"true"] { box-shadow: none; background: tr=
+ansparent; }
+
+.task-row:has(.record[aria-pressed=3D"true"]) { background: var(--soft); }
+
+.task-row.completed .record-title { text-decoration: line-through; color: v=
+ar(--muted); }
+
+.priority { font-size: 12px; font-weight: 700; color: rgb(223, 155, 64); }
+
+.priority.p3 { color: rgb(207, 92, 81); }
+
+.task-reader .metadata-line { margin-top: 4px; }
+
+.task-reader .body-text { font-size: 13px; }
+
+.task-reader h2 { margin-bottom: 20px; }
+
+body[data-app=3D"contacts"] { --accent: #80689f; --soft: #f3eff8; }
+
+body[data-app=3D"contacts"] .sidebar { background: rgb(246, 243, 249); }
+
+.contact-row { display: flex; gap: 13px; align-items: center; }
+
+.contact-row strong { font-size: 13px; }
+
+.contact-row small { margin-top: 4px; font-size: 11px; }
+
+.contact-hero { text-align: center; padding: 15px 0px 28px; border-bottom: =
+1px solid var(--line); }
+
+.contact-hero > .avatar { width: 90px; height: 90px; font-size: 29px; margi=
+n-bottom: 21px; background: rgb(238, 232, 244); color: rgb(146, 122, 170); =
+}
+
+.contact-hero h2 { font-size: 28px; }
+
+.contact-hero p { color: var(--muted); font-size: 13px; margin-top: 8px; }
+
+.contact-hero .tags { justify-content: center; }
+
+.contact-info { margin: 18px 0px 30px; }
+
+.contact-reader > section > h3 { color: var(--muted); }
+
+@media (min-width: 1600px) {
+  .workspace { grid-template-columns: 380px minmax(0px, 1fr); }
+  .detail article { padding: 50px 65px; }
+  .detail-actions { padding-left: 50px; }
+}
+
+@media (max-width: 1150px) {
+  .app-shell { grid-template-columns: 175px minmax(0px, 1fr); }
+  .sidebar { padding: 22px 10px; }
+  .workspace { grid-template-columns: 265px minmax(0px, 1fr); }
+  .detail article { padding: 26px; }
+  .sender-line { flex-wrap: wrap; }
+  .sender-line time { margin-left: 49px; }
+  .detail-actions { padding: 10px 15px; }
+  body[data-app=3D"calendar"] .workspace, body[data-app=3D"files"] .workspa=
+ce, body[data-app=3D"tasks"] .workspace { grid-template-columns: minmax(0px=
+, 1fr); }
+  body[data-app=3D"calendar"] .detail, body[data-app=3D"files"] .detail, bo=
+dy[data-app=3D"tasks"] .detail { border-top: 1px solid var(--line); }
+  .calendar-day { min-height: 85px; }
+}
+
+@media (max-width: 760px) {
+  .app-shell { display: block; }
+  .sidebar { padding: 14px 16px; gap: 14px; border-right: 0px; border-botto=
+m: 1px solid var(--line); }
+  .brand h1 { font-size: 21px; }
+  .brand { padding: 0px; }
+  .sidebar > .actions { flex-flow: wrap; gap: 4px; }
+  .sidebar > .actions button.primary { padding: 8px 18px; margin: 0px; }
+  .sidebar > .actions button:not(.primary) { padding: 7px 9px; }
+  .sidebar nav { flex-direction: row; overflow: auto; gap: 5px; max-width: =
+100%; }
+  .sidebar nav button { white-space: nowrap; flex-shrink: 0; padding: 7px 1=
+0px; font-size: 12px; gap: 6px; }
+  .sidebar nav button small { margin-left: 2px; }
+  .sidebar-foot { display: none; }
+  .toolbar { height: 66px; padding: 12px 16px; }
+  .toolbar input { font-size: 13px; }
+  #status { padding-left: 16px; }
+  .workspace, body[data-app=3D"messages"] .workspace { display: block; min-=
+height: 0px; }
+  .collection { border-right: 0px; border-bottom: 1px solid var(--line); }
+  .collection-head { padding: 12px 18px; }
+  .section-title { font-size: 17px; }
+  #records { max-height: 290px; overflow: auto; }
+  .detail-actions { padding: 10px 14px; }
+  .detail article { padding: 25px 22px; }
+  .detail h2 { font-size: 23px; }
+  .sender-line time { margin-left: 0px; }
+  .record { padding: 15px 18px; }
+  .calendar-toolbar { padding: 5px 12px 15px; }
+  .calendar-toolbar h3 { font-size: 16px; }
+  body[data-app=3D"calendar"] #records { max-height: none; }
+  .calendar-day { min-height: 72px; padding: 4px 2px; }
+  .calendar-event { font-size: 8px; padding: 2px; }
+  .calendar-event strong { font-size: 9px; }
+  .agenda { max-height: 240px; overflow: auto; }
+  body[data-app=3D"files"] #records { grid-template-columns: repeat(2, minm=
+ax(0px, 1fr)); max-height: 380px; padding: 8px 16px 18px; gap: 12px; }
+  .chat-title { padding: 20px; }
+  .chat-messages { padding: 22px 16px; }
+  .chat-composer { padding: 16px; gap: 8px; }
+  .chat-composer button { padding: 10px 15px; }
+  .bubble-meta { flex-wrap: wrap; gap: 4px; }
+  .note-paper { min-height: 400px; padding: 25px !important; }
+  .task-row { padding: 2px 18px; }
+  .metadata-line { grid-template-columns: 90px minmax(0px, 1fr); gap: 12px;=
+ }
+  .attachment-grid { grid-template-columns: 1fr; }
+  dialog { padding: 22px; }
+  .sidebar nav::-webkit-scrollbar { height: 3px; }
+}
+
+button.day-number { border: 0px; background: transparent; padding: 0px; bor=
+der-radius: 50%; cursor: pointer; }
+
+button.day-number:hover { background: var(--soft); }
+
+.more-actions { font-size: 11px; color: rgb(110, 124, 145); position: relat=
+ive; }
+
+.more-actions summary { padding: 6px 10px; cursor: pointer; }
+
+.more-actions[open] > button { display: block; min-width: 190px; background=
+: white; box-shadow: rgba(32, 54, 75, 0.094) 0px 4px 14px; }
+
+.toolbar input { flex: 1 1 0%; width: 0px; }
+
+.toolbar button { flex-shrink: 0; white-space: nowrap; }
+
+.file-icon.folder { position: relative; width: 50px; height: 36px; margin-t=
+op: 12px; margin-bottom: 22px; border-radius: 3px 5px 5px; background: rgb(=
+138, 177, 230); font-size: 0px; }
+
+.file-icon.folder::before, .file-hero.folder::before { content: ""; positio=
+n: absolute; left: 0px; top: -8px; width: 23px; height: 10px; background: i=
+nherit; border-radius: 4px 4px 0px 0px; }
+
+.file-hero.folder { position: relative; width: 100px; height: 72px; margin:=
+ 36px auto 40px; background: rgb(138, 177, 230); border-radius: 4px 8px 8px=
+; font-size: 0px; }
+
+.file-hero.folder::before { top: -13px; width: 45px; height: 16px; border-r=
+adius: 6px 6px 0px 0px; }
+------MultipartBoundary--Zgj180tM8oNGB8bHC36bMcGI3JkElZJbvr4QQV3PVn------

@@ -63,3 +63,20 @@ Same evening reference files. Reelvane was recaptured at 1920×1080. The stored 
 | Seat map | 35.61 | 21.29 |
 
 Home is not lower. The evening photo shows the snacks slide. This build opens on the first slide in the evening MHTML, "A Life in Pieces". Tomorrow on the board is 2027-01-01 because the App clock is 2026-12-31 20:00 PT. That is the next Los Angeles day, not a skipped day.
+
+## MHTML pairs
+
+Both sides are unmodified `Page.captureSnapshot` output (`format: 'mhtml'`). The AMC files are in [../../reference/2026-11-30-evening/](../../reference/2026-11-30-evening/). The Reelvane files are in [../../implementation/](../../implementation/), captured at 1920×1080 by `evidence/scripts/reelvane-mhtml-capture.mjs`. Each Reelvane `.mhtml` sits next to the `.jpg` of that same page state.
+
+| Page | Reference | Implementation | Reelvane route |
+| --- | --- | --- | --- |
+| Home | `amc-home.mhtml` | `rv-home.mhtml` | `#/` |
+| Movies | `amc-movies.mhtml` | `rv-movies.mhtml` | `#/movies` |
+| Movie detail | `amc-movie-detail.mhtml` | `rv-movie-detail.mhtml` | `#/movies/disney-s-hexed-72478` |
+| Theatres | `amc-theatres.mhtml` | `rv-theatres.mhtml` | `#/movie-theatres` |
+| Theatre landing | `amc-theatre-landing.mhtml` | `rv-theatre-landing.mhtml` | `#/movie-theatres/chicago/river-east-21` |
+| Showtimes index | `amc-showtimes-index.mhtml` | `rv-showtimes-index.mhtml` | `#/movies/disney-s-hexed-72478/showtimes` |
+| Showtimes board | `amc-showtimes-board.mhtml` | `rv-showtimes-board.mhtml` | `#/movie-theatres/chicago/river-east-21/showtimes` on Tomorrow |
+| Seats | `amc-seats.mhtml` | `rv-seats.mhtml` | Tomorrow 1:45 PM Dolby seats, nothing selected |
+| Food | `amc-food.mhtml` | `rv-food.mhtml` | `#/food-and-drink` |
+| Stubs | `amc-stubs.mhtml` | `rv-stubs.mhtml` | `#/amcstubs` |

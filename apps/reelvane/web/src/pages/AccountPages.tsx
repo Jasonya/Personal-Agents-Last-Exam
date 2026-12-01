@@ -161,10 +161,11 @@ function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) 
   const [picked, setPicked] = useState<string[]>([]);
   const [rows, setRows] = useState<{ label: string; seats: ApiSeat[] }[]>([]);
   const [message, setMessage] = useState("");
+  const [label, setLabel] = useState("");
   const [open, setOpen] = useState(false);
   const shows = theatre
     ? dateWindow(now).slice(0, 4).flatMap((day) => rawShowtimes(theatre, day, now))
-        .filter((show) => show.movieId === movieId && show.id !== order.showtimeId && new Date(show.startsAt).getTime() > now.getTime())
+        .filter((show) => show.movieId === movieId && new Date(show.startsAt).getTime() > now.getTime() && (show.id === showId || show.id !== order.showtimeId))
         .slice(0, 8)
     : [];
   const chosen = shows.find((show) => show.id === showId);
@@ -181,7 +182,7 @@ function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) 
       paleWrite("reelvane.orders.exchange", { order_id: order.id, showtime_id: showId, seats: picked }).then((result) => {
         const previous = Number(result.previous_cents ?? order.totalCents);
         const total = Number(result.total_cents ?? nextCents);
-        setMessage(`Exchanged. Price difference ${money(total - previous)}.`);
+        setMessage(`Exchanged to ${label}. Price difference ${money(total - previous)}.`);
         onDone();
       }).catch((error: Error) => setMessage(error.message));
     }}>
@@ -189,6 +190,7 @@ function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) 
         <select className="mt-1 w-full bg-black" value={showId} onChange={(event) => {
           const id = event.target.value;
           setShowId(id);
+          setLabel(event.target.selectedOptions[0]?.textContent.trim() || "");
           setPicked([]);
           if (!id) return;
           paleCall("reelvane.seats.get", { showtime_id: id }).then((result) => {

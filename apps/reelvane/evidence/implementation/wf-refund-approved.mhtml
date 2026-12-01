@@ -1,0 +1,499 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:4317/#/account
+Subject: My Account | REELVANE
+Date: Tue, 01 Dec 2026 05:14:06 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--X7a0umnoaGBZbLdvG2kYUWUWljLCcqdMy5WXejWnZK----"
+
+
+------MultipartBoundary--X7a0umnoaGBZbLdvG2kYUWUWljLCcqdMy5WXejWnZK----
+Content-Type: text/html
+Content-ID: <frame-224CA501DF24DB8AD90EF6F90F4DABAD@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:4317/#/account
+
+<!DOCTYPE html><html lang=3D"en" style=3D"--c-red: #E31837; --c-red-dark: #=
+D0112B; --c-link: #2AA8F2; --c-bg: #000000; --c-card: #15181b; --c-panel: #=
+1b2730; --c-banner: #3d0a5a; --c-seat: #6a6fd8; --c-screen: #b7c4ff; --c-go=
+ld: #c6a15b; --c-insider: #2ec4e6; --c-go: #3ddc97; --c-prem: #f0c14a; --c-=
+alist: #8e1528; --c-compare: #6d28d9; --c-muted: #b8b8b8; --header-h: 135px=
+;" data-rv-inline=3D"0"><head><meta http-equiv=3D"Content-Type" content=3D"=
+text/html; charset=3DUTF-8">
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">
+  <title>My Account | REELVANE</title>
+  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4317/58eb95f2-2447-423e-=
+89e7-0aef28e44bf2">
+</head>
+<body>
+  <div id=3D"root"><a href=3D"http://127.0.0.1:4317/#content" class=3D"skip=
+-link">Skip to content</a><div class=3D"sticky top-0 z-50"><div class=3D"re=
+lative bg-[var(--c-red)] px-10 py-2 text-center text-sm" role=3D"region" ar=
+ia-label=3D"Promotion"><p>12/1 ONLY: Buy $50 in online REELVANE gift cards =
+and get a $10 bonus card. <a class=3D"underline" href=3D"http://127.0.0.1:4=
+317/#/gift-cards" data-discover=3D"true">See gift cards</a></p><button type=
+=3D"button" class=3D"absolute right-3 top-1/2 -translate-y-1/2" aria-label=
+=3D"Dismiss promotion"><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"c=
+urrentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4"><p=
+ath d=3D"M6 6l12 12M18 6L6 18"></path></svg></button></div><header class=3D=
+"bg-black"><div class=3D"mx-auto flex max-w-[1200px] items-center gap-4 px-=
+4 py-3"><button type=3D"button" class=3D"lg:hidden" aria-expanded=3D"false"=
+ aria-controls=3D"mobile-menu" aria-label=3D"Open menu"><span class=3D"text=
+-xl leading-none">=E2=98=B0</span></button><a aria-label=3D"REELVANE home" =
+class=3D"shrink-0" href=3D"http://127.0.0.1:4317/#/" data-discover=3D"true"=
+><span class=3D"inline-flex flex-col leading-none text-[var(--c-red)]"><spa=
+n class=3D"text-[22px] font-extrabold tracking-tight">REELVANE</span><span =
+class=3D"text-[9px] font-semibold tracking-[0.28em]">THEATRES</span></span>=
+</a><nav aria-label=3D"Primary" class=3D"hidden items-center gap-5 text-[15=
+px] lg:flex"><a href=3D"http://127.0.0.1:4317/#/movies" data-discover=3D"tr=
+ue">See a Movie</a><a href=3D"http://127.0.0.1:4317/#/movie-theatres" data-=
+discover=3D"true">Find a Theatre</a><a href=3D"http://127.0.0.1:4317/#/food=
+-and-drink" data-discover=3D"true">Food &amp; Drinks</a><div class=3D"relat=
+ive"><button type=3D"button" class=3D"inline-flex items-center gap-1" aria-=
+expanded=3D"false" aria-controls=3D"_r_0_" aria-haspopup=3D"menu"><span>Mor=
+e</span><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" st=
+roke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M6 9l6=
+ 6 6-6"></path></svg></button></div></nav><div class=3D"ml-auto hidden item=
+s-center gap-4 md:flex"><div class=3D"relative w-44 lg:w-56"><div class=3D"=
+flex items-center rounded-full border border-white/25 bg-black px-3"><input=
+ role=3D"searchbox" aria-label=3D"Search movies and theatres" aria-controls=
+=3D"_r_1_" aria-expanded=3D"false" aria-autocomplete=3D"list" placeholder=
+=3D"Search" autocomplete=3D"off" class=3D"w-full bg-transparent py-1.5 text=
+-sm outline-none placeholder:text-white/50" value=3D""><svg viewBox=3D"0 0 =
+24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidd=
+en=3D"true" class=3D"h-4 w-4 shrink-0 text-white/70"><circle cx=3D"11" cy=
+=3D"11" r=3D"6"></circle><path d=3D"M16 16l5 5"></path></svg></div></div><a=
+ class=3D"inline-flex items-center gap-1 text-sm" href=3D"http://127.0.0.1:=
+4317/#/movie-theatres" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fi=
+ll=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"tru=
+e" class=3D"h-5 w-5"><path d=3D"M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0=
+ 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8z"></path><path =
+d=3D"M12 6v12"></path></svg><span class=3D"hidden xl:inline">Showtimes</spa=
+n></a><a class=3D"inline-flex items-center gap-1 text-sm" href=3D"http://12=
+7.0.0.1:4317/#/sign-in" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" f=
+ill=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"tr=
+ue" class=3D"h-5 w-5"><circle cx=3D"12" cy=3D"8" r=3D"3"></circle><path d=
+=3D"M5 19c1.4-3 3.8-4.5 7-4.5S17.6 16 19 19"></path></svg>Sign In</a><div c=
+lass=3D"relative"><button type=3D"button" class=3D"inline-flex items-center=
+ gap-1" aria-expanded=3D"false" aria-controls=3D"_r_2_" aria-haspopup=3D"me=
+nu"><span>Join Now</span><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D=
+"currentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4">=
+<path d=3D"M6 9l6 6 6-6"></path></svg></button></div></div><a class=3D"ml-a=
+uto md:hidden" aria-label=3D"Sign In" href=3D"http://127.0.0.1:4317/#/sign-=
+in" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=
+=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-6 w-=
+6"><circle cx=3D"12" cy=3D"8" r=3D"3"></circle><path d=3D"M5 19c1.4-3 3.8-4=
+.5 7-4.5S17.6 16 19 19"></path></svg></a></div><div class=3D"border-t borde=
+r-white/10"><div class=3D"mx-auto flex max-w-[1200px] items-center gap-4 px=
+-4 py-2 text-[13px]"><p class=3D"inline-flex min-w-0 items-center gap-1"><s=
+vg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=
+=3D"1.8" aria-hidden=3D"true" class=3D"h-4 w-4 shrink-0 text-[var(--c-link)=
+]"><path d=3D"M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"></path><ci=
+rcle cx=3D"12" cy=3D"10" r=3D"2.2"></circle></svg><a class=3D"text-[var(--c=
+-link)]" href=3D"http://127.0.0.1:4317/#/movie-theatres" data-discover=3D"t=
+rue">Find a Theatre Near You</a></p><nav aria-label=3D"Utility" class=3D"ml=
+-auto hidden items-center gap-4 text-white/80 lg:flex"><a href=3D"http://12=
+7.0.0.1:4317/#/group-events" data-discover=3D"true">Group Events</a><a href=
+=3D"http://127.0.0.1:4317/#/merchandise" data-discover=3D"true">Merchandise=
+</a><a href=3D"http://127.0.0.1:4317/#/gift-cards" data-discover=3D"true">G=
+ift Cards</a><a href=3D"http://127.0.0.1:4317/#/offers" data-discover=3D"tr=
+ue">Offers</a><a href=3D"http://127.0.0.1:4317/#/discounts" data-discover=
+=3D"true">Discounts</a><a href=3D"http://127.0.0.1:4317/#/on-demand" data-d=
+iscover=3D"true">On Demand</a></nav></div></div></header></div><main id=3D"=
+content"><div class=3D"mx-auto max-w-3xl px-4 py-10"><h1 class=3D"text-4xl =
+font-bold">My Account</h1><p class=3D"mt-3 text-white/80">You are browsing =
+as a guest. Orders placed in this browser still appear below. <a class=3D"t=
+ext-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/sign-in" data-discover=
+=3D"true">Sign in</a></p><h2 class=3D"mt-8 text-2xl font-bold">My Orders</h=
+2><ul class=3D"mt-4 divide-y divide-white/10"><li class=3D"py-4"><a class=
+=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtim=
+es/history-2025-01/confirmation/order-2025-01" data-discover=3D"true">order=
+-2025-01</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELVANE CLASSIC Sta=
+tesboro 12</p><p class=3D"text-sm text-white/70">Seats E2 =C2=B7 $14.25 =C2=
+=B7 booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=
+=3D"button" class=3D"text-[var(--c-link)]">Cancel</button><button type=3D"b=
+utton" class=3D"text-[var(--c-link)]">Request refund</button><button type=
+=3D"button" class=3D"text-[var(--c-link)]">Exchange</button></div></li><li =
+class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"http://1=
+27.0.0.1:4317/#/showtimes/history-2025-02/confirmation/order-2025-02" data-=
+discover=3D"true">order-2025-02</a><p class=3D"text-sm">Disney's Hexed =C2=
+=B7 REELVANE Bethlehem 12</p><p class=3D"text-sm text-white/70">Seats E3 =
+=C2=B7 $14.50 =C2=B7 booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text=
+-sm"><button type=3D"button" class=3D"text-[var(--c-link)]">Cancel</button>=
+<button type=3D"button" class=3D"text-[var(--c-link)]">Request refund</butt=
+on><button type=3D"button" class=3D"text-[var(--c-link)]">Exchange</button>=
+</div></li><li class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" h=
+ref=3D"http://127.0.0.1:4317/#/showtimes/history-2025-03/confirmation/order=
+-2025-03" data-discover=3D"true">order-2025-03</a><p class=3D"text-sm">Disn=
+ey's Hexed =C2=B7 REELVANE DINE-IN Webb Gin 11</p><p class=3D"text-sm text-=
+white/70">Seats E4 =C2=B7 $14.75 =C2=B7 booked</p><div class=3D"mt-2 flex f=
+lex-wrap gap-3 text-sm"><button type=3D"button" class=3D"text-[var(--c-link=
+)]">Cancel</button><button type=3D"button" class=3D"text-[var(--c-link)]">R=
+equest refund</button><button type=3D"button" class=3D"text-[var(--c-link)]=
+">Exchange</button></div></li><li class=3D"py-4"><a class=3D"font-bold text=
+-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/history-2025-04=
+/confirmation/order-2025-04" data-discover=3D"true">order-2025-04</a><p cla=
+ss=3D"text-sm">Disney's Hexed =C2=B7 REELVANE Southern Hills 12</p><p class=
+=3D"text-sm text-white/70">Seats E5 =C2=B7 $15.00 =C2=B7 booked</p><div cla=
+ss=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"button" class=3D"t=
+ext-[var(--c-link)]">Cancel</button><button type=3D"button" class=3D"text-[=
+var(--c-link)]">Request refund</button><button type=3D"button" class=3D"tex=
+t-[var(--c-link)]">Exchange</button></div></li><li class=3D"py-4"><a class=
+=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtim=
+es/history-2025-05/confirmation/order-2025-05" data-discover=3D"true">order=
+-2025-05</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELVANE CLASSIC Pin=
+e Ridge 11</p><p class=3D"text-sm text-white/70">Seats E6 =C2=B7 $15.25 =C2=
+=B7 booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=
+=3D"button" class=3D"text-[var(--c-link)]">Cancel</button><button type=3D"b=
+utton" class=3D"text-[var(--c-link)]">Request refund</button><button type=
+=3D"button" class=3D"text-[var(--c-link)]">Exchange</button></div></li><li =
+class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"http://1=
+27.0.0.1:4317/#/showtimes/history-2025-06/confirmation/order-2025-06" data-=
+discover=3D"true">order-2025-06</a><p class=3D"text-sm">Disney's Hexed =C2=
+=B7 REELVANE Champaign 13</p><p class=3D"text-sm text-white/70">Seats E7 =
+=C2=B7 $15.50 =C2=B7 booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text=
+-sm"><button type=3D"button" class=3D"text-[var(--c-link)]">Cancel</button>=
+<button type=3D"button" class=3D"text-[var(--c-link)]">Request refund</butt=
+on><button type=3D"button" class=3D"text-[var(--c-link)]">Exchange</button>=
+</div></li><li class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" h=
+ref=3D"http://127.0.0.1:4317/#/showtimes/history-2025-07/confirmation/order=
+-2025-07" data-discover=3D"true">order-2025-07</a><p class=3D"text-sm">Disn=
+ey's Hexed =C2=B7 REELVANE CLASSIC Decatur 10</p><p class=3D"text-sm text-w=
+hite/70">Seats E8 =C2=B7 $15.75 =C2=B7 booked</p><div class=3D"mt-2 flex fl=
+ex-wrap gap-3 text-sm"><button type=3D"button" class=3D"text-[var(--c-link)=
+]">Cancel</button><button type=3D"button" class=3D"text-[var(--c-link)]">Re=
+quest refund</button><button type=3D"button" class=3D"text-[var(--c-link)]"=
+>Exchange</button></div></li><li class=3D"py-4"><a class=3D"font-bold text-=
+[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/history-2025-08/=
+confirmation/order-2025-08" data-discover=3D"true">order-2025-08</a><p clas=
+s=3D"text-sm">Disney's Hexed =C2=B7 REELVANE Market Square 10</p><p class=
+=3D"text-sm text-white/70">Seats E1 =C2=B7 $16.00 =C2=B7 booked</p><div cla=
+ss=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"button" class=3D"t=
+ext-[var(--c-link)]">Cancel</button><button type=3D"button" class=3D"text-[=
+var(--c-link)]">Request refund</button><button type=3D"button" class=3D"tex=
+t-[var(--c-link)]">Exchange</button></div></li><li class=3D"py-4"><a class=
+=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtim=
+es/history-2025-09/confirmation/order-2025-09" data-discover=3D"true">order=
+-2025-09</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELVANE Grand Prair=
+ie 18</p><p class=3D"text-sm text-white/70">Seats E2 =C2=B7 $16.25 =C2=B7 b=
+ooked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"b=
+utton" class=3D"text-[var(--c-link)]">Cancel</button><button type=3D"button=
+" class=3D"text-[var(--c-link)]">Request refund</button><button type=3D"but=
+ton" class=3D"text-[var(--c-link)]">Exchange</button></div></li><li class=
+=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.=
+0.1:4317/#/showtimes/history-2025-10/confirmation/order-2025-10" data-disco=
+ver=3D"true">order-2025-10</a><p class=3D"text-sm">Disney's Hexed =C2=B7 RE=
+ELVANE Peru Mall 8</p><p class=3D"text-sm text-white/70">Seats E3 =C2=B7 $1=
+6.50 =C2=B7 booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><but=
+ton type=3D"button" class=3D"text-[var(--c-link)]">Cancel</button><button t=
+ype=3D"button" class=3D"text-[var(--c-link)]">Request refund</button><butto=
+n type=3D"button" class=3D"text-[var(--c-link)]">Exchange</button></div></l=
+i><li class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"ht=
+tp://127.0.0.1:4317/#/showtimes/history-2025-11/confirmation/order-2025-11"=
+ data-discover=3D"true">order-2025-11</a><p class=3D"text-sm">Disney's Hexe=
+d =C2=B7 REELVANE DINE-IN Rosemont 12</p><p class=3D"text-sm text-white/70"=
+>Seats E4 =C2=B7 $16.75 =C2=B7 booked</p><div class=3D"mt-2 flex flex-wrap =
+gap-3 text-sm"><button type=3D"button" class=3D"text-[var(--c-link)]">Cance=
+l</button><button type=3D"button" class=3D"text-[var(--c-link)]">Request re=
+fund</button><button type=3D"button" class=3D"text-[var(--c-link)]">Exchang=
+e</button></div></li><li class=3D"py-4"><a class=3D"font-bold text-[var(--c=
+-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/history-2025-12/confirma=
+tion/order-2025-12" data-discover=3D"true">order-2025-12</a><p class=3D"tex=
+t-sm">Disney's Hexed =C2=B7 REELVANE CLASSIC Sauk Valley 8</p><p class=3D"t=
+ext-sm text-white/70">Seats E5 =C2=B7 $17.00 =C2=B7 booked</p><div class=3D=
+"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"button" class=3D"text-[=
+var(--c-link)]">Cancel</button><button type=3D"button" class=3D"text-[var(-=
+-c-link)]">Request refund</button><button type=3D"button" class=3D"text-[va=
+r(--c-link)]">Exchange</button></div></li><li class=3D"py-4"><a class=3D"fo=
+nt-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/his=
+tory-2026-01/confirmation/order-2026-01" data-discover=3D"true">order-2026-=
+01</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELVANE CLASSIC Sunnyland=
+ 10</p><p class=3D"text-sm text-white/70">Seats E2 =C2=B7 $15.25 =C2=B7 boo=
+ked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"but=
+ton" class=3D"text-[var(--c-link)]">Cancel</button><button type=3D"button" =
+class=3D"text-[var(--c-link)]">Request refund</button><button type=3D"butto=
+n" class=3D"text-[var(--c-link)]">Exchange</button></div></li><li class=3D"=
+py-4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:=
+4317/#/showtimes/history-2026-02/confirmation/order-2026-02" data-discover=
+=3D"true">order-2026-02</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELV=
+ANE Jefferson Point 18</p><p class=3D"text-sm text-white/70">Seats E3 =C2=
+=B7 $15.50 =C2=B7 booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm=
+"><button type=3D"button" class=3D"text-[var(--c-link)]">Cancel</button><bu=
+tton type=3D"button" class=3D"text-[var(--c-link)]">Request refund</button>=
+<button type=3D"button" class=3D"text-[var(--c-link)]">Exchange</button></d=
+iv></li><li class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=
+=3D"http://127.0.0.1:4317/#/showtimes/history-2026-03/confirmation/order-20=
+26-03" data-discover=3D"true">order-2026-03</a><p class=3D"text-sm">Disney'=
+s Hexed =C2=B7 REELVANE Perry Crossing 18</p><p class=3D"text-sm text-white=
+/70">Seats E4 =C2=B7 $15.75 =C2=B7 booked</p><div class=3D"mt-2 flex flex-w=
+rap gap-3 text-sm"><button type=3D"button" class=3D"text-[var(--c-link)]">C=
+ancel</button><button type=3D"button" class=3D"text-[var(--c-link)]">Reques=
+t refund</button><button type=3D"button" class=3D"text-[var(--c-link)]">Exc=
+hange</button></div></li><li class=3D"py-4"><a class=3D"font-bold text-[var=
+(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/history-2026-04/conf=
+irmation/order-2026-04" data-discover=3D"true">order-2026-04</a><p class=3D=
+"text-sm">Disney's Hexed =C2=B7 REELVANE Manhattan 13</p><p class=3D"text-s=
+m text-white/70">Seats E5 =C2=B7 $16.00 =C2=B7 booked</p><div class=3D"mt-2=
+ flex flex-wrap gap-3 text-sm"><button type=3D"button" class=3D"text-[var(-=
+-c-link)]">Cancel</button><button type=3D"button" class=3D"text-[var(--c-li=
+nk)]">Request refund</button><button type=3D"button" class=3D"text-[var(--c=
+-link)]">Exchange</button></div></li><li class=3D"py-4"><a class=3D"font-bo=
+ld text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/history-=
+2026-05/confirmation/order-2026-05" data-discover=3D"true">order-2026-05</a=
+><p class=3D"text-sm">Disney's Hexed =C2=B7 REELVANE Stonybrook 20</p><p cl=
+ass=3D"text-sm text-white/70">Seats E6 =C2=B7 $16.25 =C2=B7 booked</p><div =
+class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"button" class=
+=3D"text-[var(--c-link)]">Cancel</button><button type=3D"button" class=3D"t=
+ext-[var(--c-link)]">Request refund</button><button type=3D"button" class=
+=3D"text-[var(--c-link)]">Exchange</button></div></li><li class=3D"py-4"><a=
+ class=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/s=
+howtimes/history-2026-06/confirmation/order-2026-06" data-discover=3D"true"=
+>order-2026-06</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELVANE Birch=
+wood 10</p><p class=3D"text-sm text-white/70">Seats E7 =C2=B7 $16.50 =C2=B7=
+ booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D=
+"button" class=3D"text-[var(--c-link)]">Cancel</button><button type=3D"butt=
+on" class=3D"text-[var(--c-link)]">Request refund</button><button type=3D"b=
+utton" class=3D"text-[var(--c-link)]">Exchange</button></div></li><li class=
+=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.=
+0.1:4317/#/showtimes/history-2026-07/confirmation/order-2026-07" data-disco=
+ver=3D"true">order-2026-07</a><p class=3D"text-sm">Disney's Hexed =C2=B7 RE=
+ELVANE CLASSIC Ludington 8</p><p class=3D"text-sm text-white/70">Seats E8 =
+=C2=B7 $16.75 =C2=B7 booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text=
+-sm"><button type=3D"button" class=3D"text-[var(--c-link)]">Cancel</button>=
+<button type=3D"button" class=3D"text-[var(--c-link)]">Request refund</butt=
+on><button type=3D"button" class=3D"text-[var(--c-link)]">Exchange</button>=
+</div></li><li class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" h=
+ref=3D"http://127.0.0.1:4317/#/showtimes/history-2026-08/confirmation/order=
+-2026-08" data-discover=3D"true">order-2026-08</a><p class=3D"text-sm">Disn=
+ey's Hexed =C2=B7 REELVANE Cherry Blossom 14</p><p class=3D"text-sm text-wh=
+ite/70">Seats E1 =C2=B7 $17.00 =C2=B7 booked</p><div class=3D"mt-2 flex fle=
+x-wrap gap-3 text-sm"><button type=3D"button" class=3D"text-[var(--c-link)]=
+">Cancel</button><button type=3D"button" class=3D"text-[var(--c-link)]">Req=
+uest refund</button><button type=3D"button" class=3D"text-[var(--c-link)]">=
+Exchange</button></div></li><li class=3D"py-4"><a class=3D"font-bold text-[=
+var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/history-2026-09/c=
+onfirmation/order-2026-09" data-discover=3D"true">order-2026-09</a><p class=
+=3D"text-sm">Disney's Hexed =C2=B7 REELVANE CLASSIC Mounds View 15</p><p cl=
+ass=3D"text-sm text-white/70">Seats E2 =C2=B7 $17.25 =C2=B7 booked</p><div =
+class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"button" class=
+=3D"text-[var(--c-link)]">Cancel</button><button type=3D"button" class=3D"t=
+ext-[var(--c-link)]">Request refund</button><button type=3D"button" class=
+=3D"text-[var(--c-link)]">Exchange</button></div></li><li class=3D"py-4"><a=
+ class=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/s=
+howtimes/history-2026-10/confirmation/order-2026-10" data-discover=3D"true"=
+>order-2026-10</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELVANE Shilo=
+h 14</p><p class=3D"text-sm text-white/70">Seats E3 =C2=B7 $17.50 =C2=B7 bo=
+oked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"bu=
+tton" class=3D"text-[var(--c-link)]">Cancel</button><button type=3D"button"=
+ class=3D"text-[var(--c-link)]">Request refund</button><button type=3D"butt=
+on" class=3D"text-[var(--c-link)]">Exchange</button></div></li><li class=3D=
+"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1=
+:4317/#/showtimes/history-2026-11/confirmation/order-2026-11" data-discover=
+=3D"true">order-2026-11</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELV=
+ANE CLASSIC Billings 10</p><p class=3D"text-sm text-white/70">Seats E4 =C2=
+=B7 $17.75 =C2=B7 booked</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm=
+"><button type=3D"button" class=3D"text-[var(--c-link)]">Cancel</button><bu=
+tton type=3D"button" class=3D"text-[var(--c-link)]">Request refund</button>=
+<button type=3D"button" class=3D"text-[var(--c-link)]">Exchange</button></d=
+iv></li><li class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=
+=3D"http://127.0.0.1:4317/#/showtimes/history-2026-12/confirmation/order-20=
+26-12" data-discover=3D"true">order-2026-12</a><p class=3D"text-sm">Disney'=
+s Hexed =C2=B7 REELVANE CLASSIC Great Falls 10</p><p class=3D"text-sm text-=
+white/70">Seats E5 =C2=B7 $18.00 =C2=B7 booked</p><div class=3D"mt-2 flex f=
+lex-wrap gap-3 text-sm"><button type=3D"button" class=3D"text-[var(--c-link=
+)]">Cancel</button><button type=3D"button" class=3D"text-[var(--c-link)]">R=
+equest refund</button><button type=3D"button" class=3D"text-[var(--c-link)]=
+">Exchange</button></div></li><li class=3D"py-4"><a class=3D"font-bold text=
+-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/river-east-21~7=
+2478~dolby~20270101~1630/confirmation/order-1" data-discover=3D"true">order=
+-1</a><p class=3D"text-sm">Disney's Hexed =C2=B7 REELVANE River East 21</p>=
+<p class=3D"text-sm text-white/70">Seats A4, A5 =C2=B7 $34.00 =C2=B7 exchan=
+ged =C2=B7 refund approved</p></li><li class=3D"py-4"><a class=3D"font-bold=
+ text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/burbank-16=
+~79564~std~20270101~1130/confirmation/order-2" data-discover=3D"true">order=
+-2</a><p class=3D"text-sm">Focker In-Law =C2=B7 REELVANE Burbank 16</p><p c=
+lass=3D"text-sm text-white/70">Seats A6 =C2=B7 $12.00 =C2=B7 confirmed</p><=
+div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"button" cla=
+ss=3D"text-[var(--c-link)]">Cancel</button><button type=3D"button" class=3D=
+"text-[var(--c-link)]">Request refund</button><button type=3D"button" class=
+=3D"text-[var(--c-link)]">Exchange</button></div></li><li class=3D"py-4"><a=
+ class=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/s=
+howtimes/river-east-21~72478~dolby~20270101~1630/confirmation/order-3" data=
+-discover=3D"true">order-3</a><p class=3D"text-sm">Disney's Hexed =C2=B7 RE=
+ELVANE River East 21</p><p class=3D"text-sm text-white/70">Seats A2, A3 =C2=
+=B7 $34.00 =C2=B7 exchanged =C2=B7 refund approved</p></li><li class=3D"py-=
+4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"http://127.0.0.1:431=
+7/#/showtimes/burbank-16~79564~std~20270101~1130/confirmation/order-4" data=
+-discover=3D"true">order-4</a><p class=3D"text-sm">Focker In-Law =C2=B7 REE=
+LVANE Burbank 16</p><p class=3D"text-sm text-white/70">Seats A7 =C2=B7 $12.=
+00 =C2=B7 confirmed</p><div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><bu=
+tton type=3D"button" class=3D"text-[var(--c-link)]">Cancel</button><button =
+type=3D"button" class=3D"text-[var(--c-link)]">Request refund</button><butt=
+on type=3D"button" class=3D"text-[var(--c-link)]">Exchange</button></div></=
+li><li class=3D"py-4"><a class=3D"font-bold text-[var(--c-link)]" href=3D"h=
+ttp://127.0.0.1:4317/#/showtimes/river-east-21~72478~dolby~20270101~1345/co=
+nfirmation/order-5" data-discover=3D"true">order-5</a><p class=3D"text-sm">=
+Disney's Hexed =C2=B7 REELVANE River East 21</p><p class=3D"text-sm text-wh=
+ite/70">Seats A4, A5 =C2=B7 $43.29 =C2=B7 confirmed</p><div class=3D"mt-2 f=
+lex flex-wrap gap-3 text-sm"><button type=3D"button" class=3D"text-[var(--c=
+-link)]">Cancel</button><button type=3D"button" class=3D"text-[var(--c-link=
+)]">Request refund</button><button type=3D"button" class=3D"text-[var(--c-l=
+ink)]">Exchange</button></div></li><li class=3D"py-4"><a class=3D"font-bold=
+ text-[var(--c-link)]" href=3D"http://127.0.0.1:4317/#/showtimes/burbank-16=
+~79564~std~20270101~1415/confirmation/order-6" data-discover=3D"true">order=
+-6</a><p class=3D"text-sm">Focker In-Law =C2=B7 REELVANE Burbank 16</p><p c=
+lass=3D"text-sm text-white/70">Seats A8 =C2=B7 $12.00 =C2=B7 confirmed</p><=
+div class=3D"mt-2 flex flex-wrap gap-3 text-sm"><button type=3D"button" cla=
+ss=3D"text-[var(--c-link)]">Cancel</button><button type=3D"button" class=3D=
+"text-[var(--c-link)]">Request refund</button><button type=3D"button" class=
+=3D"text-[var(--c-link)]">Exchange</button></div></li></ul></div></main><fo=
+oter class=3D"mt-16 bg-[var(--c-card)]"><div class=3D"mx-auto max-w-[1100px=
+] px-4 py-10"><ul class=3D"mb-8 flex justify-center gap-3"><li><a aria-labe=
+l=3D"Facebook" class=3D"flex h-9 w-9 items-center justify-center rounded-fu=
+ll border border-white/40" href=3D"http://127.0.0.1:4317/#/social/facebook"=
+ data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"currentColor" ar=
+ia-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M14 9h3V6h-3c-2.2 0-4 1.8-4=
+ 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"></path></svg></a></li><li><=
+a aria-label=3D"Instagram" class=3D"flex h-9 w-9 items-center justify-cente=
+r rounded-full border border-white/40" href=3D"http://127.0.0.1:4317/#/soci=
+al/instagram" data-discover=3D"true"><svg viewBox=3D"0 0 24 24" fill=3D"cur=
+rentColor" aria-hidden=3D"true" class=3D"h-4 w-4"><path d=3D"M8 4h8a4 4 0 0=
+ 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4zm8 2H8a2 2 0 0 0-2 2=
+v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm-4 2.5A3.5 3.5 0 1 1 8.5 =
+12 3.5 3.5 0 0 1 12 8.5zm4.2-.9a.9.9 0 1 1-.9.9.9.9 0 0 1 .9-.9zM12 10a2 2 =
+0 1 0 2 2 2 2 0 0 0-2-2z"></path></svg></a></li><li><a aria-label=3D"X" cla=
+ss=3D"flex h-9 w-9 items-center justify-center rounded-full border border-w=
+hite/40" href=3D"http://127.0.0.1:4317/#/social/x" data-discover=3D"true"><=
+svg viewBox=3D"0 0 24 24" fill=3D"currentColor" aria-hidden=3D"true" class=
+=3D"h-4 w-4"><path d=3D"M5 5l5.8 7.6L5.4 19H7l4-4.8L14.8 19H19l-6-8 5.4-6H1=
+6.8L13 9.4 9.4 5H5z"></path></svg></a></li><li><a aria-label=3D"TikTok" cla=
+ss=3D"flex h-9 w-9 items-center justify-center rounded-full border border-w=
+hite/40" href=3D"http://127.0.0.1:4317/#/social/tiktok" data-discover=3D"tr=
+ue"><svg viewBox=3D"0 0 24 24" fill=3D"currentColor" aria-hidden=3D"true" c=
+lass=3D"h-4 w-4"><path d=3D"M14 4c.6 2.4 2.2 4 4.6 4.4v2.4c-1.6 0-3-.5-4.2-=
+1.3v6.2a5.2 5.2 0 1 1-5.2-5.2c.3 0 .6 0 .9.1v2.6a2.6 2.6 0 1 0 1.8 2.5V4H14=
+z"></path></svg></a></li><li><a aria-label=3D"YouTube" class=3D"flex h-9 w-=
+9 items-center justify-center rounded-full border border-white/40" href=3D"=
+http://127.0.0.1:4317/#/social/youtube" data-discover=3D"true"><svg viewBox=
+=3D"0 0 24 24" fill=3D"currentColor" aria-hidden=3D"true" class=3D"h-4 w-4"=
+><path d=3D"M21 8.5a3 3 0 0 0-2.1-2.1C17.2 6 12 6 12 6s-5.2 0-6.9.4A3 3 0 0=
+ 0 3 8.5 32 32 0 0 0 2.6 12 32 32 0 0 0 3 15.5a3 3 0 0 0 2.1 2.1C6.8 18 12 =
+18 12 18s5.2 0 6.9-.4a3 3 0 0 0 2.1-2.1 32 32 0 0 0 .4-3.5 32 32 0 0 0-.4-3=
+.5zM10.5 14.8V9.2L15.2 12l-4.7 2.8z"></path></svg></a></li></ul><div class=
+=3D"grid gap-8 sm:grid-cols-2 lg:grid-cols-4"><nav aria-label=3D"Our Compan=
+y"><h2 class=3D"mb-3 text-sm font-bold">Our Company</h2><ul class=3D"space-=
+y-2 text-sm text-white/75"><li><a class=3D"hover:text-white hover:underline=
+" href=3D"http://127.0.0.1:4317/#/our-brands" data-discover=3D"true">Our Br=
+ands</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"http=
+://127.0.0.1:4317/#/contact-us" data-discover=3D"true">Contact Us</a></li><=
+li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4=
+317/#/faqs" data-discover=3D"true">FAQs</a></li><li><a class=3D"hover:text-=
+white hover:underline" href=3D"http://127.0.0.1:4317/#/corporate-informatio=
+n" data-discover=3D"true">Corporate Information</a></li><li><a class=3D"hov=
+er:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/investor-con=
+nect" data-discover=3D"true">REELVANE Investor Connect</a></li><li><a class=
+=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/inves=
+tor-relations" data-discover=3D"true">Investor Relations</a></li><li><a cla=
+ss=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/med=
+ia-center" data-discover=3D"true">Media Center</a></li><li><a class=3D"hove=
+r:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/careers" data=
+-discover=3D"true">Careers</a></li><li><a class=3D"hover:text-white hover:u=
+nderline" href=3D"http://127.0.0.1:4317/#/associate-portal" data-discover=
+=3D"true">Associate Portal</a></li><li><a class=3D"hover:text-white hover:u=
+nderline" href=3D"http://127.0.0.1:4317/#/vulnerability-reporting" data-dis=
+cover=3D"true">Vulnerability Reporting</a></li><li><a class=3D"hover:text-w=
+hite hover:underline" href=3D"http://127.0.0.1:4317/#/california-collection=
+-notice" data-discover=3D"true">California Collection Notice</a></li><li><a=
+ class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#=
+/privacy-policy" data-discover=3D"true">REELVANE Privacy Policy</a></li><li=
+><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:431=
+7/#/terms-of-use" data-discover=3D"true">REELVANE Terms of Use</a></li><li>=
+<a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317=
+/#/stubs-terms" data-discover=3D"true">REELVANE Stubs Terms &amp; Condition=
+s</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"http://=
+127.0.0.1:4317/#/code-of-conduct" data-discover=3D"true">Code of Conduct</a=
+></li></ul></nav><nav aria-label=3D"Movies"><h2 class=3D"mb-3 text-sm font-=
+bold">Movies</h2><ul class=3D"space-y-2 text-sm text-white/75"><li><a class=
+=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/movie=
+s" data-discover=3D"true">Movies</a></li><li><a class=3D"hover:text-white h=
+over:underline" href=3D"http://127.0.0.1:4317/#/movie-theatres" data-discov=
+er=3D"true">Theatres</a></li><li><a class=3D"hover:text-white hover:underli=
+ne" href=3D"http://127.0.0.1:4317/#/ratings-information" data-discover=3D"t=
+rue">Ratings Information</a></li><li><a class=3D"hover:text-white hover:und=
+erline" href=3D"http://127.0.0.1:4317/#/imax" data-discover=3D"true">IMAX a=
+t REELVANE</a></li><li><a class=3D"hover:text-white hover:underline" href=
+=3D"http://127.0.0.1:4317/#/dolby-cinema" data-discover=3D"true">Dolby Cine=
+ma at REELVANE</a></li><li><a class=3D"hover:text-white hover:underline" hr=
+ef=3D"http://127.0.0.1:4317/#/prime" data-discover=3D"true">PRIME at REELVA=
+NE</a></li><li><a class=3D"hover:text-white hover:underline" href=3D"http:/=
+/127.0.0.1:4317/#/reald-3d" data-discover=3D"true">RealD 3D</a></li><li><a =
+class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/=
+xl" data-discover=3D"true">XL at REELVANE</a></li><li><a class=3D"hover:tex=
+t-white hover:underline" href=3D"http://127.0.0.1:4317/#/laser" data-discov=
+er=3D"true">Laser at REELVANE</a></li></ul></nav><nav aria-label=3D"Program=
+ming"><h2 class=3D"mb-3 text-sm font-bold">Programming</h2><ul class=3D"spa=
+ce-y-2 text-sm text-white/75"><li><a class=3D"hover:text-white hover:underl=
+ine" href=3D"http://127.0.0.1:4317/#/private-theatre-rentals" data-discover=
+=3D"true">Private Theatre Rentals</a></li><li><a class=3D"hover:text-white =
+hover:underline" href=3D"http://127.0.0.1:4317/#/artisan-films" data-discov=
+er=3D"true">REELVANE Artisan Films</a></li><li><a class=3D"hover:text-white=
+ hover:underline" href=3D"http://127.0.0.1:4317/#/thrills-and-chills" data-=
+discover=3D"true">REELVANE Thrills &amp; Chills</a></li><li><a class=3D"hov=
+er:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/screen-unsee=
+n" data-discover=3D"true">REELVANE Screen Unseen</a></li><li><a class=3D"ho=
+ver:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/fan-faves" =
+data-discover=3D"true">Fan Faves</a></li><li><a class=3D"hover:text-white h=
+over:underline" href=3D"http://127.0.0.1:4317/#/international-films" data-d=
+iscover=3D"true">International Films</a></li><li><a class=3D"hover:text-whi=
+te hover:underline" href=3D"http://127.0.0.1:4317/#/film-festivals" data-di=
+scover=3D"true">Film Festivals</a></li><li><a class=3D"hover:text-white hov=
+er:underline" href=3D"http://127.0.0.1:4317/#/special-events" data-discover=
+=3D"true">Special Events</a></li><li><a class=3D"hover:text-white hover:und=
+erline" href=3D"http://127.0.0.1:4317/#/fathom" data-discover=3D"true">Fath=
+om Entertainment</a></li><li><a class=3D"hover:text-white hover:underline" =
+href=3D"http://127.0.0.1:4317/#/opera" data-discover=3D"true">The Metropoli=
+tan Opera</a></li><li><a class=3D"hover:text-white hover:underline" href=3D=
+"http://127.0.0.1:4317/#/sensory-friendly" data-discover=3D"true">Sensory F=
+riendly Films</a></li></ul></nav><nav aria-label=3D"More"><h2 class=3D"mb-3=
+ text-sm font-bold">More</h2><ul class=3D"space-y-2 text-sm text-white/75">=
+<li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:=
+4317/#/amcstubs" data-discover=3D"true">REELVANE Stubs</a></li><li><a class=
+=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/offer=
+s" data-discover=3D"true">Offers &amp; Promotions</a></li><li><a class=3D"h=
+over:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/group-even=
+ts" data-discover=3D"true">Group Events</a></li><li><a class=3D"hover:text-=
+white hover:underline" href=3D"http://127.0.0.1:4317/#/birthday-parties" da=
+ta-discover=3D"true">Birthday Parties</a></li><li><a class=3D"hover:text-wh=
+ite hover:underline" href=3D"http://127.0.0.1:4317/#/gift-cards" data-disco=
+ver=3D"true">Gift Cards</a></li><li><a class=3D"hover:text-white hover:unde=
+rline" href=3D"http://127.0.0.1:4317/#/merchandise" data-discover=3D"true">=
+Movie Merchandise</a></li><li><a class=3D"hover:text-white hover:underline"=
+ href=3D"http://127.0.0.1:4317/#/cinema-merchandise" data-discover=3D"true"=
+>REELVANE Merchandise</a></li><li><a class=3D"hover:text-white hover:underl=
+ine" href=3D"http://127.0.0.1:4317/#/nfts" data-discover=3D"true">NFTs from=
+ REELVANE</a></li><li><a class=3D"hover:text-white hover:underline" href=3D=
+"http://127.0.0.1:4317/#/mobile-app" data-discover=3D"true">Mobile App</a><=
+/li><li><a class=3D"hover:text-white hover:underline" href=3D"http://127.0.=
+0.1:4317/#/scene" data-discover=3D"true">REELVANE Scene</a></li><li><a clas=
+s=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/afi"=
+ data-discover=3D"true">American Film Institute</a></li><li><a class=3D"hov=
+er:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/assistive-mo=
+viegoing" data-discover=3D"true">Assistive Moviegoing</a></li><li><a class=
+=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/photo=
+sensitivity" data-discover=3D"true">Photosensitivity Notice</a></li><li><a =
+class=3D"hover:text-white hover:underline" href=3D"http://127.0.0.1:4317/#/=
+request-refund" data-discover=3D"true">Request Refund</a></li></ul></nav></=
+div><div class=3D"mt-12 border-t border-white/10 pt-8 text-center"><span cl=
+ass=3D"inline-flex flex-col leading-none text-[var(--c-red)]"><span class=
+=3D"text-[22px] font-extrabold tracking-tight">REELVANE</span><span class=
+=3D"text-[9px] font-semibold tracking-[0.28em]">THEATRES</span></span><p cl=
+ass=3D"mt-4 text-xs text-white/60">=C2=A9 2026 REELVANE. Local academic dem=
+o.</p></div></div></footer></div>
+ =20
+
+
+</body></html>
+------MultipartBoundary--X7a0umnoaGBZbLdvG2kYUWUWljLCcqdMy5WXejWnZK------

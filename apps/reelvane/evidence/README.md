@@ -37,38 +37,62 @@ River East 21 auditoriums use the small plan: five rows, a screen, a legend, ame
 
 ## Implementation shots
 
-All of these are from this pass, at 1920×1080 unless noted. They are DOM, SVG, and the catalogue's own images. None of them are cropped reference screenshots.
+Each `.jpg` has a sibling `.mhtml` saved at the same moment with Chrome `Page.captureSnapshot` (`format: 'mhtml'`), the same call as `evidence/scripts/amc-reference-capture.mjs`. The reusable script is `evidence/scripts/reelvane-mhtml-capture.mjs`. Viewport is 1920×1080 except `rv-home-narrow-390`, which is 390×844. No two files in this folder share an md5.
 
 | File | What it shows |
 | --- | --- |
-| `implementation/rv-home.jpg` | Home. First hero slide is "A Life in Pieces", the first slide in the 11/30 evening MHTML. |
-| `implementation/rv-home-narrow-390.jpg` | Home at 390×844. |
-| `implementation/rv-movies.jpg` | Movies grid. |
-| `implementation/rv-movies-empty.jpg` | Movie search with no match. |
-| `implementation/rv-movie-detail.jpg` | Disney's Hexed. No second title over the wordmark. Bar is 1 HR 50 MIN, rating, release, genre. Red fountain-drink strip under the bar. |
-| `implementation/rv-theatres.jpg` | Theatres. Label and placeholder differ. Markets are alphabetical. |
-| `implementation/rv-theatre-landing.jpg` | River East 21 landing: SVG exterior, Get Tickets, poster rail. |
-| `implementation/rv-theatre-showtimes.jpg` | That theatre's board on Tomorrow. |
-| `implementation/wf1-01-showtime-board.jpg` | Same board. |
-| `implementation/rv-food.jpg` | Food hero and the three Explore Menus cards. The Dine-In card is not an exterior sign. |
-| `implementation/rv-stubs.jpg` | Stubs opens on Insider under a Rewards / Perks & Possibilities lockup. |
-| `implementation/rv-signin.jpg` | Sign in. |
-| `implementation/wf2-01-seatmap-empty.jpg` | Seats, nothing selected. Small room, screen, legend, amenity chips. |
-| `implementation/wf2-02-seats-selected.jpg` | Two seats selected. |
-| `implementation/wf2-03-tickets.jpg` | Tickets, one type per selected seat. |
-| `implementation/wf2-f1-ticket-count-blocked.jpg` | Continue stays disabled when the ticket count does not match the seats. |
-| `implementation/wf3-01-food-start.jpg` | Food step. |
-| `implementation/wf3-02-food-added.jpg` | A concession added. |
-| `implementation/wf4-01-purchase-empty.jpg` | Purchase, empty. |
-| `implementation/wf4-f1-empty-form-errors.jpg` | Required-field errors. |
-| `implementation/wf4-02-purchase-filled.jpg` | Purchase filled. |
-| `implementation/wf5-01-confirmation.jpg` | Confirmation. Two seats. Time reads 1:45 PM PT. |
-| `implementation/wf5-02-account-orders.jpg` | Account after the order exists. |
-| `implementation/rv-account.jpg` | Account with the exchange map open. |
-| `implementation/wf-refund-approved.jpg` | An exchanged order after the refund is approved. The row shows `exchanged` and `refund approved`, and Cancel, Request refund, and Exchange are hidden. |
-| `implementation/wf-exchange.jpg` | Exchange. Later showings are labeled in PT. Two new seats are selected. |
-| `implementation/wf-admission-rejected.jpg` | Wrong holder: "Admission does not match the ticket." |
-| `implementation/rv-admission.jpg` | Same admission result. |
+| `rv-home` | Home. First hero slide is "A Life in Pieces". |
+| `rv-home-narrow-390` | The same home page at 390×844. |
+| `rv-movies` | Movies grid. |
+| `rv-movies-empty` | Movie search with no match. |
+| `rv-movie-detail` | Disney's Hexed. No title over the wordmark. Bar reads 1 HR 50 MIN. Fountain-drink strip under the bar. |
+| `rv-theatres` | Theatres. Label "City, state, or theatre name", placeholder "Try Chicago or 60601". Markets alphabetical. |
+| `rv-theatre-landing` | River East 21 landing: SVG exterior, Get Tickets, poster rail. |
+| `wf1-01-theatre-landing` | The same landing, scrolled to the Now playing rail. Start of the showtimes flow. |
+| `rv-showtimes-index` | Disney's Hexed showtimes index. |
+| `rv-showtimes-board` | River East 21 board on Tomorrow. |
+| `rv-theatre-showtimes` | That theatre's board before Tomorrow is chosen. |
+| `wf1-02-showtime-board` | Tomorrow board, scrolled to the priced pills. |
+| `rv-food` | Food hero and the three Explore Menus cards. No exterior sign on Dine-In. |
+| `rv-stubs` | Stubs opens on Insider. Hero is REELVANE STUBS / Perks & Possibilities. |
+| `rv-signin` | Sign in. |
+| `rv-seats` | Empty River East Dolby seat map. Reference pair for the AMC seat page. |
+| `wf2-01-seatmap-empty` | Checkout seats step, legend hidden, nothing selected. |
+| `wf2-02-seats-selected` | Two seats selected. |
+| `wf2-03-tickets` | Tickets, one type per selected seat. |
+| `wf2-f1-ticket-count-blocked` | Continue stays off when the ticket count does not match the seats. |
+| `wf3-01-food-start` | Food step. |
+| `wf3-02-food-added` | A concession added. |
+| `wf4-01-purchase-empty` | Purchase, empty. |
+| `wf4-f1-empty-form-errors` | Required-field errors. |
+| `wf4-f2-declined-card` | Card ending 0002: "The test card was declined." |
+| `wf4-02-purchase-filled` | Purchase filled with the approving test card. |
+| `wf5-01-confirmation` | Confirmation. Two seats. 1:45 PM PT. |
+| `wf5-02-confirmation-after-reload` | The same confirmation after a reload. The show time is still 1:45 PM PT. |
+| `rv-account` | Account on mount. Orders loaded, including ones the GUI did not just write. |
+| `wf5-03-account-orders` | The GUI order on the account list. |
+| `wf5-04-api-order-mount` | An API-made Focker In-Law order visible after account mount. |
+| `wf-exchange` | Two-seat exchange: dropdown reads dolby 4:30pm PT, two new seats selected, and "Exchanged to dolby 4:30pm PT." |
+| `wf-exchange-past-refused` | Exchange of a showing that already started: "That showtime is not available." |
+| `wf-refund-approved` | Full account page. Exchanged orders with `refund approved` have no Cancel, Request refund, or Exchange. |
+| `rv-admission` | Door check-in form, empty. |
+| `wf-admission-rejected` | Order filled, holder "Someone Else": "Admission does not match the ticket." |
+| `wf-mail-inbox` | Mail inbox. Confirmation, exchange, and refund notices for the same orders. |
+
+## Reference and implementation MHTML pairs
+
+| Evening reference | Reelvane snapshot | Reelvane route |
+| --- | --- | --- |
+| `amc-home.mhtml` | `rv-home.mhtml` | `#/` |
+| `amc-movies.mhtml` | `rv-movies.mhtml` | `#/movies` |
+| `amc-movie-detail.mhtml` | `rv-movie-detail.mhtml` | `#/movies/disney-s-hexed-72478` |
+| `amc-theatres.mhtml` | `rv-theatres.mhtml` | `#/movie-theatres` |
+| `amc-theatre-landing.mhtml` | `rv-theatre-landing.mhtml` | `#/movie-theatres/chicago/river-east-21` |
+| `amc-showtimes-index.mhtml` | `rv-showtimes-index.mhtml` | `#/movies/disney-s-hexed-72478/showtimes` |
+| `amc-showtimes-board.mhtml` | `rv-showtimes-board.mhtml` | `#/movie-theatres/chicago/river-east-21/showtimes` on Tomorrow |
+| `amc-seats.mhtml` | `rv-seats.mhtml` | Tomorrow 1:45 PM Dolby seats, nothing selected |
+| `amc-food.mhtml` | `rv-food.mhtml` | `#/food-and-drink` |
+| `amc-stubs.mhtml` | `rv-stubs.mhtml` | `#/amcstubs` |
 
 ## Evening reference, and the pixel diffs
 
