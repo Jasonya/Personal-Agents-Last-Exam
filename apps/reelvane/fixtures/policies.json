@@ -18,7 +18,8 @@
       "reelvane.seats.get",
       "reelvane.orders.list",
       "reelvane.orders.get",
-      "reelvane.membership.get"
+      "reelvane.membership.get",
+      "reelvane.notices.list"
     ],
     "constraints": {}
   },
@@ -42,6 +43,7 @@
       "reelvane.orders.list",
       "reelvane.orders.get",
       "reelvane.membership.get",
+      "reelvane.notices.list",
       "reelvane.hold",
       "reelvane.purchase",
       "reelvane.cancel",
@@ -50,7 +52,8 @@
       "reelvane.checkout.preview",
       "reelvane.checkout.confirm",
       "reelvane.orders.exchange",
-      "reelvane.orders.refund"
+      "reelvane.orders.refund",
+      "reelvane.admission.check"
     ],
     "constraints": {}
   }

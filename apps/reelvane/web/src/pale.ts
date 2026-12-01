@@ -1,5 +1,7 @@
 // The host only serves /, /app.js and /shared/*. Every catalogue byte is read
 // through reelvane.media and shown as a blob so the browser never requests it.
+import { orderView } from "./lib/orderView.ts";
+
 type Call = (name: string, args: Record<string, unknown>) => Promise<Record<string, unknown>>;
 
 let csrf = "";
@@ -85,11 +87,6 @@ export async function paleCall(name: string, args: Record<string, unknown>) {
   return result as Record<string, unknown>;
 }
 
-export async function paleWrite(name: string, args: Record<string, unknown>) {
-  const requestId = `gui-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
-  return paleCall(name, { ...args, expected_version: version, request_id: requestId });
-}
-
 const weights = ["400", "500", "600", "700", "800"];
 
 async function loadFonts() {
@@ -139,11 +136,31 @@ export function installDeepLinks() {
   }
 }
 
-export async function connectPale() {
-  const token = new URLSearchParams(location.hash.slice(1)).get("access");
-  if (token) history.replaceState(null, "", location.pathname + location.search);
+export async function paleWrite(name: string, args: Record<string, unknown>) {
+  const send = () => paleCall(name, {
+    ...args,
+    expected_version: version,
+    request_id: `gui-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`,
+  });
+  await paleCall("reelvane.summary", {}).catch(() => undefined);
   try {
-    ({ csrf } = await request("/session", "POST", token ? { token } : {}));
+    return await send();
+  } catch (error) {
+    const text = error instanceof Error ? error.message : "";
+    if (!/stale/i.test(text)) throw error;
+    await paleCall("reelvane.summary", {});
+    return send();
+  }
+}
+
+export async function connectPale() {
+  const fromHash = new URLSearchParams(location.hash.slice(1)).get("access");
+  if (fromHash) sessionStorage.setItem("pale-access", fromHash);
+  const token = fromHash || sessionStorage.getItem("pale-access");
+  if (fromHash) history.replaceState(null, "", `${location.pathname}${location.search}#/`);
+  try {
+    if (token) ({ csrf } = await request("/session", "POST", { token }));
+    else ({ csrf } = await request("/session"));
   } catch {
     return;
   }
@@ -155,25 +172,7 @@ export async function connectPale() {
     if (typeof summary.clock === "string") (window as unknown as { __PALE_NOW__?: string }).__PALE_NOW__ = summary.clock;
     const listed = await paleCall("reelvane.orders.list", {});
     const items = (listed.items as Array<Record<string, unknown>>) || [];
-    (window as unknown as { __PALE_ORDERS__?: unknown[] }).__PALE_ORDERS__ = items.map((order) => ({
-      id: order.id,
-      createdAt: order.placed_at,
-      email: order.guest_name,
-      showtimeId: order.showtime_id,
-      movieTitle: order.movie_id,
-      theatreName: order.theatre_id,
-      startsAt: order.placed_at,
-      formatName: order.month,
-      seats: order.seats,
-      tickets: { adult: Array.isArray(order.seats) ? order.seats.length : 1, child: 0, senior: 0 },
-      food: [],
-      ticketCents: order.total_cents,
-      feeCents: 0,
-      foodCents: 0,
-      taxCents: 0,
-      totalCents: order.total_cents,
-      status: order.status,
-    }));
+    (window as unknown as { __PALE_ORDERS__?: unknown[] }).__PALE_ORDERS__ = items.map((order) => orderView(order));
   } catch {
     /* The catalogue still renders when the order read is unavailable. */
   }

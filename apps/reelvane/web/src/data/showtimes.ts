@@ -1,5 +1,5 @@
 import { brand } from "../brand.ts";
-import { appNow, dateWindow, diffDays, formatYmd, parseYmd, startOfDay } from "../lib/utils.ts";
+import { appNow, dateWindow, diffDays, formatYmd, laInstant, parseYmd, startOfDay } from "../lib/utils.ts";
 import { getMovie, movies } from "./movies.ts";
 import { TIME_SLOTS } from "./offerings.ts";
 import { getTheatre, theatres } from "./theatres.ts";
@@ -33,7 +33,8 @@ function buildShows(theatre: Theatre, movie: Movie, day: Date, offset: number): 
       const [hourText, minuteText] = slot.split(":");
       const hour = Number(hourText);
       const minute = Number(minuteText);
-      const starts = new Date(day.getFullYear(), day.getMonth(), day.getDate(), hour, minute, 0, 0);
+      const [year, month, dayNum] = formatYmd(day).split("-").map(Number);
+      const starts = laInstant(year ?? 1970, month ?? 1, dayNum ?? 1, hour, minute);
       const hhmm = `${hourText}${minuteText}`;
       shows.push({
         id: `${theatre.id}~${movie.id}~${auditorium.id}~${ymd}~${hhmm}`,

@@ -87,24 +87,8 @@ function posted(ctx, data, event) {
   return data;
 }
 function admitted(ctx, data, event) {
-  const order = data.orders.find((item) => item.id === event.payload.order_id);
-  if (!order) fail('not_found', 'Record does not exist in this account.');
-  const show = checkout.showOf(order.showtime_id, event.at);
-  const holder = order.holder || order.guest_name;
-  const start = show ? Date.parse(show.starts_at) : NaN;
-  const at = Date.parse(event.at);
-  const child = (order.tickets || []).some((ticket) => ticket.type === 'child');
-  const blocked = child && show && checkout.OFFICIAL.has(show.movie_id) && catalogueRating(show) === 'R';
-  if (event.payload.holder !== holder || !show || at + 30 * 60 * 1000 < start || at > start + 4 * 3600000 || blocked || order.status === 'used') {
-    fail('admission_rejected', 'Admission does not match the ticket.');
-  }
-  order.status = 'used';
-  touch(order, event.at, 'admitted');
+  checkout.admit(ctx, data, {order_id: event.payload.order_id, holder: event.payload.holder, at: event.at});
   return data;
-}
-function catalogueRating(show) {
-  const movie = require('./catalogue.cjs').movieById.get(show.movie_id);
-  return movie ? movie.rating : '';
 }
 function resetAllowance(ctx, data, event) {
   if (event.payload.guest === true) fail('not_a_member', 'A guest has no weekly allowance.');

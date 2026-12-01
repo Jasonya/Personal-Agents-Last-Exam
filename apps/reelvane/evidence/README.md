@@ -131,12 +131,16 @@ Host verify: `node runtime/cli.cjs verify --app apps/reelvane` gives **44/44 che
 
 ## 6. Revision after b6f2008
 
-Business tests: `node --test apps/reelvane/tests/business.test.cjs` — **16/16 pass**. Each §2 workflow has a success and a failure in that file (empty discovery, seat taken, expired hold, companion without a wheelchair, unknown concession, stacking, allowance, unofficial rating, declined card `…0002`, unavailable exchange, closed refund window, unknown showing, rejected admission, guest allowance reset, event before the clock).
+Head after this pass is recorded in git. Business tests pass 18/18 with `TZ=UTC` and with `TZ=America/Los_Angeles`. Verify with Mail passes in both zones (53 checks):
 
-Verify: `node runtime/cli.cjs verify --app apps/reelvane --with examples/apps/mail` — **passed** (Mail 1.3.0 must be passed with `--with`, because the App registry root cannot point outside `apps/reelvane`). Host: `node apps/reelvane/scripts/serve.cjs --port 4317`.
+`node runtime/cli.cjs verify --app apps/reelvane --with examples/apps/mail`
 
-Mail: `node apps/reelvane/examples/deliver-mail.cjs` published a purchase notice and `mail.get` returned the same body (`Order order-demo is confirmed.`). A second publish of the same message was `duplicate: true`. Calendar, Contacts, and Files are not package dependencies. The hold stores `companion_person_id` when the agent passes one. The order stores `qr` for a later `files.put`. Those three tools were not called in this run.
+Showtime dates are computed in `America/Los_Angeles`, not the host zone. The seat map is the rows from `reelvane.seats.get`. Account orders show film and theatre names. Cancel is refused while a refund is approved, and approving a refund does not change an exchanged order back to confirmed. `#/admission` calls `reelvane.admission.check`. Exchange is on the account order, including the `showtime_unavailable` message.
 
-GUI, checked headless at 1280×900 against the serve script: the home hero shows “Join the Magical Journey with a Gift” (the 2026-11-30 reference frame). `#/movies?q=zzzz-no-such-title` shows the empty state. The showtime board reads `reelvane.summary` clock `2026-12-31T20:00:00-08:00`. Checkout Continue calls `reelvane.holds.create`, the food step calls `reelvane.checkout.preview`, and Place Order calls `reelvane.checkout.confirm`. The account page has Cancel and Request refund.
+Mail: `node apps/reelvane/examples/checkout-mail.cjs` confirms an order through the Web Host and `mail.get` returns that order's notice. `serve.cjs` keeps a bridge that publishes new notices (purchase, exchange, refund, showing change). `node apps/reelvane/examples/deliver-dependents.cjs` calls `contacts.get`, `calendar.freebusy`, `calendar.create`, `calendar.get`, `files.put`, and `files.read`.
 
-Still open: the gift slide’s own desktop file is not in the reference pack, so slide 1 reuses the Hexed landscape image. The 11/30 page screenshots in this folder were taken at `8ba2c32` and were not reshot for this revision. YouTube frames stay blocked by the host CSP. Size checks still fail on the poster bundle.
+Images were re-encoded in place (mozjpeg quality 78, posters at most 600px wide, other images at most 1600px wide). WebP was not used because the catalogue paths are JPEG and PNG. Before: 687 files, 85,766,702 bytes (219 poster JPEGs, 12,103,293 bytes). After: 687 files, 37,884,262 bytes (219 poster JPEGs, 9,163,710 bytes). `size-checks.cjs` still fails `asset_count_limit` (219>64) and `bundle_size` (9,163,710>1,048,576). Other checks passed (2420/2422).
+
+New implementation shots: [home](implementation/rv-home.jpg), [empty search](implementation/rv-movies-empty.jpg), [showtimes](implementation/rv-theatre-showtimes.jpg), [account](implementation/rv-account.jpg), [admission rejected](implementation/wf-admission-rejected.jpg), [exchange](implementation/wf-exchange.jpg). The 11/30 AMC reference files were not changed.
+
+Still open: the gift slide’s own desktop file is not in the reference pack, so slide 1 reuses the Hexed landscape image. YouTube frames stay blocked by the host CSP. The poster bundle is still over the profile size cap. WebP was not introduced.

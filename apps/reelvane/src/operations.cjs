@@ -165,10 +165,14 @@ function handleTool(ctx, data, name, args) {
   if (name === 'reelvane.seats.get') return handleTool(ctx, data, 'reelvane.seats', args);
   if (name === 'reelvane.orders.list') return handleTool(ctx, data, 'reelvane.list', args);
   if (name === 'reelvane.orders.get') return handleTool(ctx, data, 'reelvane.get', args);
-  if (checkout.writes.has(name) || name === 'reelvane.membership.get') return checkout.handle(ctx, data, name, args);
+  if (checkout.writes.has(name) || name === 'reelvane.membership.get' || name === 'reelvane.notices.list') return checkout.handle(ctx, data, name, args);
   if (name === 'reelvane.cancel') {
     const order = findOrder(data, args.id);
     if (order.status === 'cancelled') fail('invalid_state', 'The order is already cancelled.');
+    if (order.status === 'refunded' || order.status === 'used') fail('invalid_state', 'That order cannot be cancelled.');
+    if (order.refund_state === 'requested' || order.refund_state === 'approved' || order.refund_state === 'paid') {
+      fail('invalid_state', 'Cancel the refund before cancelling the order.');
+    }
     order.status = 'cancelled';
     stamp(ctx, order, 'cancelled');
     return {data, result: {id: order.id}};

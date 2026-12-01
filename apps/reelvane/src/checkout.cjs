@@ -241,16 +241,22 @@ function exchange(ctx, data, args) {
   if (seats.length !== order.seats.length) fail('invalid_arguments', 'Exchange the same number of seats.');
   checkPairs(show, seats, ctx.virtual_now);
   if (seats.some((seat) => taken(data, show.id).has(seat))) fail('showtime_unavailable', 'That showtime is not available.');
+  const previous = order.total_cents;
+  const tickets = order.tickets && order.tickets.length ? order.tickets : seats.map((seat) => ({seat, type: 'adult'}));
+  const priced = quote({tickets, seats, lines: order.concessions || []}, show, {lines: order.concessions || [], member: order.member, discount: order.discount || (order.member ? 'member' : '')});
   order.showtime_id = show.id;
   order.theatre_id = show.theatre_id;
   order.movie_id = show.movie_id;
   order.seats = seats;
+  order.tickets = tickets.map((ticket, index) => ({seat: seats[index], type: ticket.type}));
   order.format = show.format;
+  order.total_cents = priced.cents;
+  order.concessions = priced.lines;
   order.status = 'exchanged';
   order.updated_at = ctx.virtual_now;
   order.history.push({at: ctx.virtual_now, action: 'exchanged'});
   remember(ctx, data, order, 'exchange', 'Order exchanged: ' + order.id, 'Order ' + order.id + ' moved to ' + show.id + '.');
-  return {id: order.id};
+  return {id: order.id, total_cents: order.total_cents, previous_cents: previous};
 }
 function refund(ctx, data, args) {
   const order = data.orders.find((item) => item.id === args.order_id);
@@ -259,18 +265,17 @@ function refund(ctx, data, args) {
     if (order.refund_state !== 'approved' && order.refund_state !== 'requested') fail('invalid_state', 'There is no unpaid refund to cancel.');
     delete order.refund_state;
     delete order.refund_until;
-    order.status = 'confirmed';
     order.updated_at = ctx.virtual_now;
     order.history.push({at: ctx.virtual_now, action: 'refund_cancelled'});
     return {id: order.id};
   }
-  if (order.refund_state === 'paid' || order.status === 'refunded') fail('already_refunded', 'Those seats are already refunded.');
+  if (order.status === 'cancelled' || order.status === 'used' || order.status === 'refunded') fail('invalid_state', 'That order cannot be refunded.');
+  if (order.refund_state === 'paid' || order.refund_state === 'approved' || order.refund_state === 'requested') fail('already_refunded', 'Those seats are already refunded.');
   const show = showOf(order.showtime_id, ctx.virtual_now);
   const cutoff = order.refund_until || (show ? show.starts_at : order.placed_at);
   if (Date.parse(ctx.virtual_now) > Date.parse(cutoff)) fail('refund_window_closed', 'The refund window is closed.');
   order.refund_state = 'approved';
   order.refund_until = cutoff;
-  order.status = 'confirmed';
   order.updated_at = ctx.virtual_now;
   order.history.push({at: ctx.virtual_now, action: 'refund_approved'});
   remember(ctx, data, order, 'refund', 'Refund approved: ' + order.id, 'Refund for order ' + order.id + ' is approved and not yet paid.');
@@ -282,6 +287,25 @@ function next(data, prefix) {
   while (ids.has(prefix + '-' + n)) n += 1;
   return prefix + '-' + n;
 }
+function admit(ctx, data, args) {
+  const order = data.orders.find((item) => item.id === args.order_id);
+  if (!order) fail('not_found', 'Record does not exist in this account.');
+  const at = args.at || ctx.virtual_now;
+  const show = showOf(order.showtime_id, at);
+  const holder = order.holder || order.guest_name;
+  const start = show ? Date.parse(show.starts_at) : NaN;
+  const when = Date.parse(at);
+  const child = (order.tickets || []).some((ticket) => ticket.type === 'child');
+  const movie = show ? catalogue.movieById.get(show.movie_id) : undefined;
+  const blocked = child && movie && OFFICIAL.has(movie.id) && (movie.rating === 'R' || movie.rating === 'NC-17');
+  if (args.holder !== holder || !show || when + 30 * 60 * 1000 < start || when > start + 4 * 3600000 || blocked || order.status === 'used' || order.status === 'cancelled' || order.status === 'refunded') {
+    fail('admission_rejected', 'Admission does not match the ticket.');
+  }
+  order.status = 'used';
+  order.updated_at = at;
+  order.history.push({at, action: 'admitted'});
+  return {id: order.id};
+}
 function membership(ctx, data) {
   const week = weekOf(ctx.virtual_now);
   const book = data.allowance && data.allowance.week === week ? data.allowance : {week, used: 0, limit: ALLOWANCE};
@@ -290,7 +314,7 @@ function membership(ctx, data) {
 
 const writes = new Set([
   'reelvane.holds.create', 'reelvane.holds.release', 'reelvane.checkout.preview', 'reelvane.checkout.confirm',
-  'reelvane.orders.exchange', 'reelvane.orders.refund',
+  'reelvane.orders.exchange', 'reelvane.orders.refund', 'reelvane.admission.check',
 ]);
 function handle(ctx, data, name, args) {
   if (!data.notices) data.notices = [];
@@ -301,6 +325,11 @@ function handle(ctx, data, name, args) {
   if (name === 'reelvane.checkout.confirm') return {data, result: confirm(ctx, data, args)};
   if (name === 'reelvane.orders.exchange') return {data, result: exchange(ctx, data, args)};
   if (name === 'reelvane.orders.refund') return {data, result: refund(ctx, data, args)};
+  if (name === 'reelvane.admission.check') return {data, result: admit(ctx, data, args)};
+  if (name === 'reelvane.notices.list') return {data, result: {items: copyNotices(data)}};
   return undefined;
 }
-module.exports = {handle, writes, showOf, taken, OFFICIAL, remember, weekOf};
+function copyNotices(data) {
+  return (data.notices || []).map((notice) => ({...notice}));
+}
+module.exports = {handle, writes, showOf, taken, OFFICIAL, remember, weekOf, admit};

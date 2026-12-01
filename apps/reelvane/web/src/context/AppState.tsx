@@ -95,10 +95,9 @@ function load(): Persisted {
   try {
     const seeded = (window as unknown as { __PALE_ORDERS__?: Persisted["orders"] }).__PALE_ORDERS__;
     const raw = localStorage.getItem(KEY);
-    if (!raw) return seeded?.length ? { ...empty(), orders: seeded } : empty();
-    const parsed = JSON.parse(raw) as Persisted;
-    if (parsed.v !== 1) return empty();
-    return { ...empty(), ...parsed, cookiePrefs: { ...empty().cookiePrefs, ...parsed.cookiePrefs } };
+    const parsed = raw ? JSON.parse(raw) as Persisted : empty();
+    const base = parsed.v === 1 ? { ...empty(), ...parsed, cookiePrefs: { ...empty().cookiePrefs, ...parsed.cookiePrefs } } : empty();
+    return seeded?.length ? { ...base, orders: seeded } : base;
   } catch {
     return empty();
   }

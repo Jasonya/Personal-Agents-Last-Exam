@@ -1,5 +1,9 @@
-import { isSeatOccupied, maxSeatNumber, seatRows } from "../data/seats.ts";
-import type { Seat, SeatLayoutId } from "../data/types.ts";
+export interface ApiSeat {
+  id: string;
+  kind: string;
+  taken: boolean;
+  pair?: string;
+}
 
 type SeatState = "available" | "selected" | "occupied";
 
@@ -36,35 +40,18 @@ export function SeatLegend() {
 }
 
 export function SeatMap({
-  layout,
-  showtimeId,
+  rows,
   selected,
-  expanded,
   onToggle,
-  seed = "",
-  takenIds,
 }: {
-  layout: SeatLayoutId;
-  showtimeId: string;
+  rows: { label: string; seats: ApiSeat[] }[];
   selected: string[];
-  expanded: boolean;
-  onToggle: (seat: Seat) => void;
-  seed?: string;
-  takenIds?: ReadonlySet<string>;
+  onToggle: (seat: ApiSeat) => void;
 }) {
-  const rows = seatRows(layout, seed);
-  const columns = Math.max(1, ...rows.flatMap((row) => row.seats.map((seat) => seat.number)), maxSeatNumber(layout));
-  const size = expanded ? 42 : 34;
   return (
     <div className="overflow-x-auto bg-[#07080b] px-4 py-8">
-      <div className="mx-auto" style={{ width: columns * size + 28 }}>
-        <p className="mb-2 text-center text-[11px] uppercase tracking-[0.18em] text-white/45">
-          {layout === "small" || layout === "intimate"
-            ? "Single section"
-            : layout === "medium"
-              ? "Left and right sections"
-              : "Left, center, and right sections"}
-        </p>
+      <div className="mx-auto max-w-5xl">
+        <p className="mb-2 text-center text-[11px] uppercase tracking-[0.18em] text-white/45">Seats from the theatre inventory</p>
         <svg viewBox="0 0 800 78" className="mx-auto mb-2 w-[86%]" role="img" aria-label="Screen">
           <defs>
             <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
@@ -83,12 +70,12 @@ export function SeatMap({
               <span className="w-4 text-center text-[10px] text-white/45" aria-hidden="true">
                 {row.label}
               </span>
-              <div className="grid justify-center" style={{ gridTemplateColumns: `repeat(${columns}, ${size}px)` }}>
+              <div className="flex flex-wrap gap-1">
                 {row.seats.map((seat) => {
-                  const occupied = takenIds ? takenIds.has(seat.id) : isSeatOccupied(showtimeId, seat);
+                  const occupied = seat.taken;
                   const isSelected = selected.includes(seat.id);
                   const state: SeatState = occupied ? "occupied" : isSelected ? "selected" : "available";
-                  const kindLabel = seat.kind === "standard" ? "" : `${seat.kind}, `;
+                  const kindLabel = seat.kind === "recliner" ? "" : `${seat.kind}, `;
                   return (
                     <button
                       key={seat.id}
@@ -96,8 +83,7 @@ export function SeatMap({
                       disabled={occupied}
                       aria-pressed={isSelected}
                       aria-label={`Seat ${seat.id}, ${kindLabel}${state === "occupied" ? "unavailable" : state}`}
-                      style={{ gridColumn: seat.number }}
-                      className="mx-auto flex h-8 w-8 items-center justify-center disabled:cursor-not-allowed"
+                      className="flex h-8 w-8 items-center justify-center disabled:cursor-not-allowed"
                       onClick={() => onToggle(seat)}
                     >
                       {seat.kind === "wheelchair" ? (

@@ -2,6 +2,7 @@ import { Route, Routes } from "react-router-dom";
 import { AppProvider } from "./context/AppState.tsx";
 import { SiteLayout } from "./components/SiteChrome.tsx";
 import { allStaticPages } from "./data/pages.ts";
+import { AdmissionPage } from "./pages/AdmissionPage.tsx";
 import { HomePage } from "./pages/HomePage.tsx";
 import { MoviesPage } from "./pages/MoviesPage.tsx";
 import { MovieDetailPage } from "./pages/MovieDetailPage.tsx";
@@ -29,6 +30,7 @@ export function App() {
       <Routes>
         <Route element={<SiteLayout />}>
           <Route path="/" element={<HomePage />} />
+          <Route path="/admission" element={<AdmissionPage />} />
           <Route path="/movies" element={<MoviesPage />} />
           <Route path="/movies/:slugId" element={<MovieDetailPage />} />
           <Route path="/movies/:slugId/showtimes" element={<MovieShowtimesPage />} />

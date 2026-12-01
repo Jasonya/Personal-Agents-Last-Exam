@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import { brand } from "../brand.ts";
 import { CheckoutShell } from "../components/CheckoutShell.tsx";
-import { SeatLegend, SeatMap } from "../components/SeatMap.tsx";
+import { SeatLegend, SeatMap, type ApiSeat } from "../components/SeatMap.tsx";
 import { pillSolid } from "../components/Modal.tsx";
 import { FakeQr } from "../components/Art.tsx";
 import { useApp, type TicketCounts } from "../context/AppState.tsx";
@@ -13,7 +13,6 @@ import { formatMeta } from "../data/offerings.ts";
 import { getMovie } from "../data/movies.ts";
 import { getShowtimeById, isBookable } from "../data/showtimes.ts";
 import { getTheatre } from "../data/theatres.ts";
-import type { Seat } from "../data/types.ts";
 import { quoteCart } from "../lib/pricing.ts";
 import { money } from "../lib/utils.ts";
 import { useTitle } from "../lib/useTitle.ts";
@@ -43,15 +42,20 @@ export function SeatPage() {
   const [expanded, setExpanded] = useState(false);
   const [hideLegend, setHideLegend] = useState(false);
   const [message, setMessage] = useState("No seats selected.");
-  const [takenIds, setTakenIds] = useState<ReadonlySet<string>>(new Set());
+  const [rows, setRows] = useState<{ label: string; seats: ApiSeat[] }[]>([]);
+  const [loadError, setLoadError] = useState("");
   useTitle("Select Seats");
   useEffect(() => {
     if (!showtime) return;
     const id = showtime.id;
     paleCall("reelvane.seats.get", { showtime_id: id }).then((result) => {
-      const rows = (result.rows as Array<{ seats: Array<{ id: string; taken?: boolean }> }>) || [];
-      setTakenIds(new Set(rows.flatMap((row) => row.seats.filter((seat) => seat.taken).map((seat) => seat.id))));
-    }).catch(() => undefined);
+      const next = (result.rows as Array<{ label: string; seats: ApiSeat[] }>) || [];
+      setRows(next.map((row) => ({
+        label: row.label,
+        seats: row.seats.map((seat) => ({ id: seat.id, kind: seat.kind || "recliner", taken: Boolean(seat.taken), pair: seat.pair })),
+      })));
+      setLoadError("");
+    }).catch((error: Error) => setLoadError(error.message));
   }, [showtime]);
 
   if (!showtime) return <Missing message="That showtime could not be found." />;
@@ -62,12 +66,14 @@ export function SeatPage() {
   if (!cart || cart.showtimeId !== showtime.id || ticketCount === 0) {
     return <Navigate to={`/showtimes/${showtime.id}/tickets`} replace />;
   }
-  const theatre = getTheatre(showtime.theatreId);
-  const auditorium = theatre?.auditoriums.find((item) => item.id === showtime.auditoriumId);
   const selected = cart.seats;
 
-  function toggle(seat: Seat) {
-    if (!cart || cart.showtimeId !== showtime?.id || takenIds.has(seat.id)) return;
+  function toggle(seat: ApiSeat) {
+    if (!cart || cart.showtimeId !== showtime?.id || seat.taken) return;
+    if (seat.kind === "companion" && !cart.seats.includes(seat.id) && seat.pair && !cart.seats.includes(seat.pair)) {
+      setMessage("A companion seat can be held only with its wheelchair space.");
+      return;
+    }
     const has = cart.seats.includes(seat.id);
     if (!has && cart.seats.length >= ticketCount) {
       setMessage(`Choose ${ticketCount} seat${ticketCount === 1 ? "" : "s"} to match your tickets.`);
@@ -99,7 +105,7 @@ export function SeatPage() {
               }).then((result) => {
                 setCart({ ...cart, seats: selected, holdId: String(result.id) });
                 navigate(`/showtimes/${showtime.id}/food`);
-              }).catch((error: Error) => setMessage(error.message));
+              }).catch((error: Error) => setMessage(error.message || "The hold was not saved."));
             }}
           >
             Continue
@@ -117,17 +123,9 @@ export function SeatPage() {
         >
           {expanded ? "–" : "⤢"}
         </button>
-        <p className="sr-only" aria-live="polite">{message}</p>
-        {auditorium && (
-          <SeatMap
-            layout={auditorium.layout}
-            showtimeId={showtime.id}
-            seed={`${showtime.theatreId}:${showtime.auditoriumId}`}
-            selected={selected}
-            expanded={expanded}
-            onToggle={toggle}
-            takenIds={takenIds}
-          />
+        <p className="px-4 pt-4 text-sm" role="alert">{loadError || message}</p>
+        {rows.length > 0 && (
+          <SeatMap rows={rows} selected={selected} onToggle={toggle} />
         )}
         <aside className={`mx-4 mb-4 max-w-xs bg-[#14141c]/95 p-4 text-sm lg:fixed lg:bottom-24 lg:right-4 ${hideLegend ? "" : ""}`}>
           {hideLegend ? (

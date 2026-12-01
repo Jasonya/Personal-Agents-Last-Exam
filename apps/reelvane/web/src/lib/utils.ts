@@ -39,30 +39,53 @@ const MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "S
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const WEEKDAYS_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
+const ZONE = "America/Los_Angeles";
+
+function laParts(date: Date) {
+  const bag: Record<string, string> = {};
+  for (const part of new Intl.DateTimeFormat("en-US", {
+    timeZone: ZONE, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
+  }).formatToParts(date)) {
+    if (part.type !== "literal") bag[part.type] = part.value;
+  }
+  return { y: Number(bag.year), m: Number(bag.month), d: Number(bag.day), h: Number(bag.hour) % 24, min: Number(bag.minute) };
+}
+
+export function laInstant(year: number, month: number, day: number, hour = 0, minute = 0): Date {
+  let utc = Date.UTC(year, month - 1, day, hour + 8, minute, 0);
+  for (let i = 0; i < 4; i += 1) {
+    const got = laParts(new Date(utc));
+    const delta = Date.UTC(year, month - 1, day, hour, minute) - Date.UTC(got.y, got.m - 1, got.d, got.h, got.min);
+    if (delta === 0) break;
+    utc += delta;
+  }
+  return new Date(utc);
+}
+
 export function startOfDay(date: Date): Date {
-  return new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  const part = laParts(date);
+  return laInstant(part.y, part.m, part.d, 0, 0);
 }
 
 export function addDays(date: Date, days: number): Date {
-  const next = new Date(date);
-  next.setDate(next.getDate() + days);
-  return next;
+  const part = laParts(date);
+  return laInstant(part.y, part.m, part.d + days, part.h, part.min);
 }
 
 export function diffDays(from: Date, to: Date): number {
-  const ms = startOfDay(to).getTime() - startOfDay(from).getTime();
-  return Math.round(ms / 86_400_000);
+  const a = formatYmd(startOfDay(from));
+  const b = formatYmd(startOfDay(to));
+  return Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86_400_000);
 }
 
 export function parseYmd(iso: string): Date {
   const [year, month, day] = iso.split("-").map(Number);
-  return new Date(year, (month ?? 1) - 1, day ?? 1);
+  return laInstant(year ?? 1970, month ?? 1, day ?? 1, 0, 0);
 }
 
 export function formatYmd(date: Date): string {
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  const day = String(date.getDate()).padStart(2, "0");
-  return `${date.getFullYear()}-${month}-${day}`;
+  const part = laParts(date);
+  return `${part.y}-${String(part.m).padStart(2, "0")}-${String(part.d).padStart(2, "0")}`;
 }
 
 export function appNow(): Date {

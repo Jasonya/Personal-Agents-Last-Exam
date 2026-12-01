@@ -150,6 +150,16 @@
           "name": "reelvane.orders.refund",
           "effect": "write",
           "caller": "agent"
+        },
+        {
+          "name": "reelvane.notices.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "reelvane.admission.check",
+          "effect": "write",
+          "caller": "agent"
         }
       ]
     },

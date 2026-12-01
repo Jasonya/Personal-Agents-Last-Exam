@@ -18,23 +18,47 @@ for (const theatre of theatres) {
   theatreById.set(theatre.id, theatre);
   theatreById.set(theatre.slug, theatre);
 }
+const ZONE = 'America/Los_Angeles';
+function laParts(date) {
+  const fmt = new Intl.DateTimeFormat('en-US', {
+    timeZone: ZONE, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit',
+  });
+  const bag = {};
+  for (const part of fmt.formatToParts(date instanceof Date ? date : new Date(date))) {
+    if (part.type !== 'literal') bag[part.type] = part.value;
+  }
+  return {y: Number(bag.year), m: Number(bag.month), d: Number(bag.day), h: Number(bag.hour) % 24, min: Number(bag.minute)};
+}
+function laInstant(year, month, day, hour, minute) {
+  let utc = Date.UTC(year, month - 1, day, hour + 8, minute, 0);
+  for (let i = 0; i < 4; i += 1) {
+    const got = laParts(new Date(utc));
+    const delta = Date.UTC(year, month - 1, day, hour, minute) - Date.UTC(got.y, got.m - 1, got.d, got.h, got.min);
+    if (delta === 0) break;
+    utc += delta;
+  }
+  return new Date(utc);
+}
 function startOfDay(date) {
-  return new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  const part = laParts(date);
+  return laInstant(part.y, part.m, part.d, 0, 0);
 }
 function addDays(date, days) {
-  const next = new Date(date);
-  next.setDate(next.getDate() + days);
-  return next;
+  const part = laParts(date);
+  return laInstant(part.y, part.m, part.d + days, part.h, part.min);
 }
 function diffDays(from, to) {
-  return Math.round((startOfDay(to).getTime() - startOfDay(from).getTime()) / 86400000);
+  const a = formatYmd(startOfDay(from));
+  const b = formatYmd(startOfDay(to));
+  return Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / 86400000);
 }
 function parseYmd(iso) {
   const [year, month, day] = iso.split('-').map(Number);
-  return new Date(year, (month || 1) - 1, day || 1);
+  return laInstant(year, month || 1, day || 1, 0, 0);
 }
 function formatYmd(date) {
-  return date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') + '-' + String(date.getDate()).padStart(2, '0');
+  const part = laParts(date);
+  return part.y + '-' + String(part.m).padStart(2, '0') + '-' + String(part.d).padStart(2, '0');
 }
 function compactYmd(date) {
   return formatYmd(date).replaceAll('-', '');
@@ -58,7 +82,8 @@ function buildShows(theatre, movie, day, offset) {
       const [hourText, minuteText] = slot.split(':');
       const hour = Number(hourText);
       const minute = Number(minuteText);
-      const starts = new Date(day.getFullYear(), day.getMonth(), day.getDate(), hour, minute, 0, 0);
+      const part = laParts(day);
+      const starts = laInstant(part.y, part.m, part.d, hour, minute);
       shows.push({
         id: theatre.id + '~' + movie.id + '~' + auditorium.id + '~' + ymd + '~' + hourText + minuteText,
         movie_id: movie.id,
@@ -167,5 +192,5 @@ function page(items, offset, limit) {
 module.exports = {
   movies, theatres, food, WINDOW_DAYS,
   posterCount, countShowtimes, rawShowtimes, seatsFor, seatRows, page, movieCard, movieDetail,
-  movieById, theatreById, formatYmd, parseYmd, startOfDay, dateWindow,
+  movieById, theatreById, formatYmd, parseYmd, startOfDay, addDays, dateWindow,
 };

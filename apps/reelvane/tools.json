@@ -2082,6 +2082,101 @@
         "status",
         "app_id",
         "version",
+        "id",
+        "total_cents",
+        "previous_cents"
+      ],
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "id": {
+          "type": "string"
+        },
+        "total_cents": {
+          "type": "integer"
+        },
+        "previous_cents": {
+          "type": "integer"
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.orders.refund",
+    "description": "Approve a refund inside the window, or cancel an unpaid refund.",
+    "read_only": false,
+    "scope": "reelvane.orders.refund",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order_id",
+        "expected_version",
+        "request_id"
+      ],
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "cancel": {
+          "type": "boolean"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
         "id"
       ],
       "properties": {
@@ -2116,16 +2211,72 @@
     }
   },
   {
-    "name": "reelvane.orders.refund",
-    "description": "Approve a refund inside the window, or cancel an unpaid refund.",
+    "name": "reelvane.notices.list",
+    "description": "List Mail notices recorded for this account.",
+    "read_only": true,
+    "scope": "reelvane.notices.list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {},
+      "required": []
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "items"
+      ],
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "reelvane"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "reelvane.admission.check",
+    "description": "Mark a ticket used when the holder and start time match.",
     "read_only": false,
-    "scope": "reelvane.orders.refund",
+    "scope": "reelvane.admission.check",
     "resource_target": "current account",
     "inputSchema": {
       "type": "object",
       "additionalProperties": false,
       "required": [
         "order_id",
+        "holder",
         "expected_version",
         "request_id"
       ],
@@ -2134,8 +2285,10 @@
           "type": "string",
           "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
         },
-        "cancel": {
-          "type": "boolean"
+        "holder": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
         },
         "expected_version": {
           "type": "object",

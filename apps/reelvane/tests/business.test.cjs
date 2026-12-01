@@ -82,12 +82,21 @@ test('scenario updates extend history and a logger failure does not change the r
 });
 function showFor(f, pred) {
   const now = new Date(f.ctx.virtual_now);
-  const day = catalogue.startOfDay(now);
-  for (const theatre of catalogue.theatres) {
-    const show = catalogue.rawShowtimes(theatre, day, now).find(pred);
-    if (show) return show;
+  const start = catalogue.startOfDay(now);
+  const plain = catalogue.theatres.filter((theatre) => theatre.discountMatinees !== true).slice(0, 6);
+  const matinee = catalogue.theatres.filter((theatre) => theatre.discountMatinees === true).slice(0, 6);
+  const ranked = [...plain, ...matinee];
+  for (let day = 0; day < 6; day += 1) {
+    const date = catalogue.addDays(start, day);
+    for (const theatre of ranked) {
+      const show = catalogue.rawShowtimes(theatre, date, now).find(pred);
+      if (show) return show;
+    }
   }
   assert.fail('no matching showtime');
+}
+function future(f) {
+  return (row) => Date.parse(row.starts_at) > Date.parse(f.ctx.virtual_now) + 60 * 60 * 1000;
 }
 function openSeats(f, show, count) {
   const map = f.call('reelvane.seats.get', {showtime_id: show.id});
@@ -184,13 +193,13 @@ test('official and unofficial ratings, and the declining test card', () => {
 });
 test('exchange, refund states, and a cancelled refund request', () => {
   const f = fixture();
-  const show = showFor(f, (row) => row.format === 'standard' && !row.discount);
+  const show = showFor(f, (row) => row.format === 'standard' && !row.discount && future(f)(row));
   const seat = openSeats(f, show, 1).seats[0];
   const hold = f.call('reelvane.holds.create', {showtime_id: show.id, seats: [seat.id]});
   f.call('reelvane.checkout.preview', {hold_id: hold.id});
   const order = f.call('reelvane.checkout.confirm', {hold_id: hold.id, guest_name: 'Maya Chen', card: '4242424242424242'});
   unchanged(f, () => f.call('reelvane.orders.exchange', {order_id: order.id, showtime_id: 'missing-show', seats: [seat.id]}), {code: 'showtime_unavailable'});
-  const other = showFor(f, (row) => row.id !== show.id && row.format === 'standard');
+  const other = showFor(f, (row) => row.id !== show.id && row.format === 'standard' && future(f)(row));
   const dest = openSeats(f, other, 1).seats[0];
   f.call('reelvane.orders.exchange', {order_id: order.id, showtime_id: other.id, seats: [dest.id]});
   assert.equal(f.call('reelvane.orders.get', {id: order.id}).item.status, 'exchanged');
@@ -198,7 +207,8 @@ test('exchange, refund states, and a cancelled refund request', () => {
   f.call('reelvane.orders.refund', {order_id: order.id});
   assert.equal(f.data.orders.find((item) => item.id === order.id).refund_state, 'approved');
   f.call('reelvane.orders.refund', {order_id: order.id, cancel: true});
-  assert.equal(f.data.orders.find((item) => item.id === order.id).status, 'confirmed');
+  assert.equal(f.data.orders.find((item) => item.id === order.id).status, 'exchanged');
+  assert.equal(f.data.orders.find((item) => item.id === order.id).refund_state, undefined);
   f.call('reelvane.orders.refund', {order_id: order.id});
   const at = new Date(Date.parse(f.ctx.virtual_now) + 60000).toISOString();
   f.event({event_id: 'refund-post-1', at, operation: 'reelvane.refund.posted', payload: {order_id: order.id}});
@@ -228,6 +238,33 @@ test('showing changes, admission, and the weekly allowance event', () => {
   f.event({event_id: 'allow-ok', at: f.ctx.virtual_now, operation: 'reelvane.allowance.reset', payload: {week: '2026-12-28'}});
   assert.equal(f.data.allowance.week, '2026-12-28');
   assert.equal(f.data.allowance.used, 0);
+});
+test('cancel and refund follow the legal transitions', () => {
+  const f = fixture();
+  const show = showFor(f, (row) => row.format === 'standard' && !row.discount && future(f)(row));
+  const seat = openSeats(f, show, 1).seats[0];
+  const hold = f.call('reelvane.holds.create', {showtime_id: show.id, seats: [seat.id]});
+  const order = f.call('reelvane.checkout.confirm', {hold_id: hold.id, guest_name: 'Maya Chen', card: '4242424242424242'});
+  f.call('reelvane.orders.refund', {order_id: order.id});
+  assert.equal(f.data.orders.find((item) => item.id === order.id).status, 'confirmed');
+  unchanged(f, () => f.call('reelvane.cancel', {id: order.id}), /refund/);
+  assert.equal(f.data.orders.find((item) => item.id === order.id).refund_state, 'approved');
+  f.call('reelvane.orders.refund', {order_id: order.id, cancel: true});
+  f.call('reelvane.cancel', {id: order.id});
+  assert.equal(f.data.orders.find((item) => item.id === order.id).status, 'cancelled');
+  unchanged(f, () => f.call('reelvane.cancel', {id: order.id}), /already cancelled/);
+  unchanged(f, () => f.call('reelvane.orders.refund', {order_id: order.id}), /cannot be refunded/);
+});
+test('showtime ids do not depend on the host time zone', () => {
+  const {spawnSync} = require('node:child_process');
+  const script = `const c=require('./apps/reelvane/src/catalogue.cjs'); const now=new Date('2026-12-31T20:00:00-08:00'); const day=c.startOfDay(now); const show=c.rawShowtimes(c.theatres[0], day, now)[0]; const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(new Date(show.starts_at)); const bag={}; for (const p of parts) bag[p.type]=p.value; console.log(show.id+' '+bag.year+bag.month+bag.day+' '+bag.hour+bag.minute);`;
+  const run = (tz) => spawnSync(process.execPath, ['-e', script], {cwd: '/workspace', env: {...process.env, TZ: tz}, encoding: 'utf8'});
+  const utc = run('UTC');
+  const la = run('America/Los_Angeles');
+  assert.equal(utc.status, 0, utc.stderr);
+  assert.equal(la.status, 0, la.stderr);
+  assert.equal(utc.stdout, la.stdout);
+  assert.match(utc.stdout, /20261231/);
 });
 test('an event before the run clock changes nothing', () => {
   const f = fixture();
