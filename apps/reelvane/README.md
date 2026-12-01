@@ -2,6 +2,10 @@
 
 Reelvane is a PALE environment for the cinema website. The browser page is the thing the agent operates. Theatre names come from the v8 catalogue. The chrome says Reelvane.
 
+## Evidence
+
+Review evidence (AMC reference and Reelvane screenshots, ordered GUI sequences, MCP receipts, test results and the delivery evidence index) is in [evidence/README.md](evidence/README.md). It is not a runtime asset.
+
 ## What is included
 
 - 520 theatres (10 hand-written houses plus the public sitemap seeds, expanded the same way as v8)

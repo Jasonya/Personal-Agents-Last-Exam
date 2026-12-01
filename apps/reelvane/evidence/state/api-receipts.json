@@ -1,0 +1,2295 @@
+{
+ "theatres": {
+  "tool": "reelvane.catalogue",
+  "arguments": {
+   "kind": "theatres",
+   "query": "Burbank 16",
+   "limit": 5
+  },
+  "http": 200,
+  "body": {
+   "kind": "theatres",
+   "total": 1,
+   "offset": 0,
+   "items": [
+    {
+     "id": "burbank-16",
+     "name": "Burbank 16",
+     "city": "Burbank",
+     "state": "CA",
+     "market": "los-angeles"
+    }
+   ],
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 0
+   }
+  }
+ },
+ "summary": {
+  "tool": "reelvane.summary",
+  "arguments": {},
+  "http": 200,
+  "body": {
+   "movies": 220,
+   "theatres": 520,
+   "trailers": 149,
+   "posters": 290,
+   "showtimes": 2942300,
+   "day": "2026-12-01",
+   "day_showtimes": 87152,
+   "clock": "2026-12-31",
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 0
+   }
+  }
+ },
+ "showtimes": {
+  "tool": "reelvane.showtimes",
+  "arguments": {
+   "theatre_id": "burbank-16",
+   "date": "2026-12-31",
+   "limit": 5
+  },
+  "http": 200,
+  "body": {
+   "theatre_id": "burbank-16",
+   "date": "2026-12-31",
+   "total": 306,
+   "offset": 0,
+   "items": [
+    {
+     "id": "burbank-16~85176~caption~20261231~1115",
+     "movie_id": "85176",
+     "theatre_id": "burbank-16",
+     "auditorium_id": "caption",
+     "format": "open-caption",
+     "starts_at": "2026-12-31T19:15:00.000Z",
+     "discount": true
+    },
+    {
+     "id": "burbank-16~85178~caption~20261231~1115",
+     "movie_id": "85178",
+     "theatre_id": "burbank-16",
+     "auditorium_id": "caption",
+     "format": "open-caption",
+     "starts_at": "2026-12-31T19:15:00.000Z",
+     "discount": true
+    },
+    {
+     "id": "burbank-16~85179~caption~20261231~1115",
+     "movie_id": "85179",
+     "theatre_id": "burbank-16",
+     "auditorium_id": "caption",
+     "format": "open-caption",
+     "starts_at": "2026-12-31T19:15:00.000Z",
+     "discount": true
+    },
+    {
+     "id": "burbank-16~70533~std~20261231~1130",
+     "movie_id": "70533",
+     "theatre_id": "burbank-16",
+     "auditorium_id": "std",
+     "format": "standard",
+     "starts_at": "2026-12-31T19:30:00.000Z",
+     "discount": true
+    },
+    {
+     "id": "burbank-16~72478~prime~20261231~1130",
+     "movie_id": "72478",
+     "theatre_id": "burbank-16",
+     "auditorium_id": "prime",
+     "format": "prime",
+     "starts_at": "2026-12-31T19:30:00.000Z",
+     "discount": true
+    }
+   ],
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 0
+   }
+  }
+ },
+ "seats_before": {
+  "tool": "reelvane.seats",
+  "arguments": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115"
+  },
+  "http": 200,
+  "body": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115",
+   "layout": "medium",
+   "rows": [
+    {
+     "label": "A",
+     "seats": [
+      {
+       "id": "A6",
+       "taken": false
+      },
+      {
+       "id": "A7",
+       "taken": false
+      },
+      {
+       "id": "A8",
+       "taken": false
+      },
+      {
+       "id": "A9",
+       "taken": false
+      },
+      {
+       "id": "A10",
+       "taken": false
+      },
+      {
+       "id": "A11",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "seats": [
+      {
+       "id": "B5",
+       "taken": false
+      },
+      {
+       "id": "B6",
+       "taken": false
+      },
+      {
+       "id": "B7",
+       "taken": false
+      },
+      {
+       "id": "B8",
+       "taken": false
+      },
+      {
+       "id": "B9",
+       "taken": false
+      },
+      {
+       "id": "B10",
+       "taken": false
+      },
+      {
+       "id": "B11",
+       "taken": false
+      },
+      {
+       "id": "B12",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "seats": [
+      {
+       "id": "C4",
+       "taken": false
+      },
+      {
+       "id": "C5",
+       "taken": false
+      },
+      {
+       "id": "C6",
+       "taken": false
+      },
+      {
+       "id": "C7",
+       "taken": false
+      },
+      {
+       "id": "C8",
+       "taken": false
+      },
+      {
+       "id": "C9",
+       "taken": false
+      },
+      {
+       "id": "C10",
+       "taken": false
+      },
+      {
+       "id": "C11",
+       "taken": false
+      },
+      {
+       "id": "C12",
+       "taken": false
+      },
+      {
+       "id": "C13",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "seats": [
+      {
+       "id": "D3",
+       "taken": false
+      },
+      {
+       "id": "D4",
+       "taken": false
+      },
+      {
+       "id": "D5",
+       "taken": false
+      },
+      {
+       "id": "D6",
+       "taken": false
+      },
+      {
+       "id": "D7",
+       "taken": false
+      },
+      {
+       "id": "D8",
+       "taken": false
+      },
+      {
+       "id": "D9",
+       "taken": false
+      },
+      {
+       "id": "D10",
+       "taken": false
+      },
+      {
+       "id": "D11",
+       "taken": false
+      },
+      {
+       "id": "D12",
+       "taken": false
+      },
+      {
+       "id": "D13",
+       "taken": false
+      },
+      {
+       "id": "D14",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "seats": [
+      {
+       "id": "E2",
+       "taken": false
+      },
+      {
+       "id": "E3",
+       "taken": false
+      },
+      {
+       "id": "E4",
+       "taken": false
+      },
+      {
+       "id": "E5",
+       "taken": false
+      },
+      {
+       "id": "E6",
+       "taken": false
+      },
+      {
+       "id": "E7",
+       "taken": false
+      },
+      {
+       "id": "E8",
+       "taken": false
+      },
+      {
+       "id": "E9",
+       "taken": false
+      },
+      {
+       "id": "E10",
+       "taken": false
+      },
+      {
+       "id": "E11",
+       "taken": false
+      },
+      {
+       "id": "E12",
+       "taken": false
+      },
+      {
+       "id": "E13",
+       "taken": false
+      },
+      {
+       "id": "E14",
+       "taken": false
+      },
+      {
+       "id": "E15",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "seats": [
+      {
+       "id": "F2",
+       "taken": false
+      },
+      {
+       "id": "F3",
+       "taken": false
+      },
+      {
+       "id": "F4",
+       "taken": false
+      },
+      {
+       "id": "F5",
+       "taken": false
+      },
+      {
+       "id": "F6",
+       "taken": false
+      },
+      {
+       "id": "F7",
+       "taken": false
+      },
+      {
+       "id": "F8",
+       "taken": false
+      },
+      {
+       "id": "F9",
+       "taken": false
+      },
+      {
+       "id": "F10",
+       "taken": false
+      },
+      {
+       "id": "F11",
+       "taken": false
+      },
+      {
+       "id": "F12",
+       "taken": false
+      },
+      {
+       "id": "F13",
+       "taken": false
+      },
+      {
+       "id": "F14",
+       "taken": false
+      },
+      {
+       "id": "F15",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "G",
+     "seats": [
+      {
+       "id": "G1",
+       "taken": false
+      },
+      {
+       "id": "G2",
+       "taken": false
+      },
+      {
+       "id": "G3",
+       "taken": false
+      },
+      {
+       "id": "G4",
+       "taken": false
+      },
+      {
+       "id": "G5",
+       "taken": false
+      },
+      {
+       "id": "G6",
+       "taken": false
+      },
+      {
+       "id": "G7",
+       "taken": false
+      },
+      {
+       "id": "G8",
+       "taken": false
+      },
+      {
+       "id": "G9",
+       "taken": false
+      },
+      {
+       "id": "G10",
+       "taken": false
+      },
+      {
+       "id": "G11",
+       "taken": false
+      },
+      {
+       "id": "G12",
+       "taken": false
+      },
+      {
+       "id": "G13",
+       "taken": false
+      },
+      {
+       "id": "G14",
+       "taken": false
+      },
+      {
+       "id": "G15",
+       "taken": false
+      },
+      {
+       "id": "G16",
+       "taken": false
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 0
+   }
+  }
+ },
+ "hold": {
+  "tool": "reelvane.hold",
+  "arguments": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115",
+   "seats": [
+    "A6",
+    "A7"
+   ],
+   "expected_version": {
+    "epoch": 1,
+    "revision": 0
+   },
+   "request_id": "evidence-hold-1796090914950"
+  },
+  "http": 200,
+  "body": {
+   "id": "hold-1",
+   "status": "committed",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 1
+   }
+  }
+ },
+ "hold_duplicate_same_request": {
+  "tool": "reelvane.hold",
+  "arguments": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115",
+   "seats": [
+    "A6",
+    "A7"
+   ],
+   "expected_version": {
+    "epoch": 1,
+    "revision": 0
+   },
+   "request_id": "evidence-hold-1796090914950"
+  },
+  "http": 200,
+  "body": {
+   "id": "hold-1",
+   "status": "committed",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 1
+   },
+   "duplicate": true
+  }
+ },
+ "hold_idempotency_conflict": {
+  "tool": "reelvane.hold",
+  "arguments": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115",
+   "seats": [
+    "A6"
+   ],
+   "expected_version": {
+    "epoch": 1,
+    "revision": 0
+   },
+   "request_id": "evidence-hold-1796090914950"
+  },
+  "http": 200,
+  "body": {
+   "status": "idempotency_conflict",
+   "message": "The same request_id cannot identify different requests.",
+   "applied": false,
+   "version": {
+    "epoch": 1,
+    "revision": 1
+   }
+  }
+ },
+ "hold_stale_version": {
+  "tool": "reelvane.hold",
+  "arguments": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115",
+   "seats": [
+    "A6"
+   ],
+   "expected_version": {
+    "epoch": 1,
+    "revision": 0
+   },
+   "request_id": "evidence-stale-1796090915031"
+  },
+  "http": 200,
+  "body": {
+   "status": "stale_version",
+   "message": "The observed version is stale; read the current state before retrying.",
+   "applied": false,
+   "version": {
+    "epoch": 1,
+    "revision": 1
+   },
+   "current_version": {
+    "epoch": 1,
+    "revision": 1
+   }
+  }
+ },
+ "hold_same_seat_again_seat_taken": {
+  "tool": "reelvane.hold",
+  "arguments": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115",
+   "seats": [
+    "A6"
+   ],
+   "expected_version": {
+    "epoch": 1,
+    "revision": 1
+   },
+   "request_id": "evidence-taken-1796090915064"
+  },
+  "http": 200,
+  "body": {
+   "status": "invalid_state",
+   "message": "One of those seats is already held.",
+   "applied": false,
+   "version": {
+    "epoch": 1,
+    "revision": 1
+   }
+  }
+ },
+ "seats_after_hold": {
+  "tool": "reelvane.seats",
+  "arguments": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115"
+  },
+  "http": 200,
+  "body": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115",
+   "layout": "medium",
+   "rows": [
+    {
+     "label": "A",
+     "seats": [
+      {
+       "id": "A6",
+       "taken": true
+      },
+      {
+       "id": "A7",
+       "taken": true
+      },
+      {
+       "id": "A8",
+       "taken": false
+      },
+      {
+       "id": "A9",
+       "taken": false
+      },
+      {
+       "id": "A10",
+       "taken": false
+      },
+      {
+       "id": "A11",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "seats": [
+      {
+       "id": "B5",
+       "taken": false
+      },
+      {
+       "id": "B6",
+       "taken": false
+      },
+      {
+       "id": "B7",
+       "taken": false
+      },
+      {
+       "id": "B8",
+       "taken": false
+      },
+      {
+       "id": "B9",
+       "taken": false
+      },
+      {
+       "id": "B10",
+       "taken": false
+      },
+      {
+       "id": "B11",
+       "taken": false
+      },
+      {
+       "id": "B12",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "seats": [
+      {
+       "id": "C4",
+       "taken": false
+      },
+      {
+       "id": "C5",
+       "taken": false
+      },
+      {
+       "id": "C6",
+       "taken": false
+      },
+      {
+       "id": "C7",
+       "taken": false
+      },
+      {
+       "id": "C8",
+       "taken": false
+      },
+      {
+       "id": "C9",
+       "taken": false
+      },
+      {
+       "id": "C10",
+       "taken": false
+      },
+      {
+       "id": "C11",
+       "taken": false
+      },
+      {
+       "id": "C12",
+       "taken": false
+      },
+      {
+       "id": "C13",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "seats": [
+      {
+       "id": "D3",
+       "taken": false
+      },
+      {
+       "id": "D4",
+       "taken": false
+      },
+      {
+       "id": "D5",
+       "taken": false
+      },
+      {
+       "id": "D6",
+       "taken": false
+      },
+      {
+       "id": "D7",
+       "taken": false
+      },
+      {
+       "id": "D8",
+       "taken": false
+      },
+      {
+       "id": "D9",
+       "taken": false
+      },
+      {
+       "id": "D10",
+       "taken": false
+      },
+      {
+       "id": "D11",
+       "taken": false
+      },
+      {
+       "id": "D12",
+       "taken": false
+      },
+      {
+       "id": "D13",
+       "taken": false
+      },
+      {
+       "id": "D14",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "seats": [
+      {
+       "id": "E2",
+       "taken": false
+      },
+      {
+       "id": "E3",
+       "taken": false
+      },
+      {
+       "id": "E4",
+       "taken": false
+      },
+      {
+       "id": "E5",
+       "taken": false
+      },
+      {
+       "id": "E6",
+       "taken": false
+      },
+      {
+       "id": "E7",
+       "taken": false
+      },
+      {
+       "id": "E8",
+       "taken": false
+      },
+      {
+       "id": "E9",
+       "taken": false
+      },
+      {
+       "id": "E10",
+       "taken": false
+      },
+      {
+       "id": "E11",
+       "taken": false
+      },
+      {
+       "id": "E12",
+       "taken": false
+      },
+      {
+       "id": "E13",
+       "taken": false
+      },
+      {
+       "id": "E14",
+       "taken": false
+      },
+      {
+       "id": "E15",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "seats": [
+      {
+       "id": "F2",
+       "taken": false
+      },
+      {
+       "id": "F3",
+       "taken": false
+      },
+      {
+       "id": "F4",
+       "taken": false
+      },
+      {
+       "id": "F5",
+       "taken": false
+      },
+      {
+       "id": "F6",
+       "taken": false
+      },
+      {
+       "id": "F7",
+       "taken": false
+      },
+      {
+       "id": "F8",
+       "taken": false
+      },
+      {
+       "id": "F9",
+       "taken": false
+      },
+      {
+       "id": "F10",
+       "taken": false
+      },
+      {
+       "id": "F11",
+       "taken": false
+      },
+      {
+       "id": "F12",
+       "taken": false
+      },
+      {
+       "id": "F13",
+       "taken": false
+      },
+      {
+       "id": "F14",
+       "taken": false
+      },
+      {
+       "id": "F15",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "G",
+     "seats": [
+      {
+       "id": "G1",
+       "taken": false
+      },
+      {
+       "id": "G2",
+       "taken": false
+      },
+      {
+       "id": "G3",
+       "taken": false
+      },
+      {
+       "id": "G4",
+       "taken": false
+      },
+      {
+       "id": "G5",
+       "taken": false
+      },
+      {
+       "id": "G6",
+       "taken": false
+      },
+      {
+       "id": "G7",
+       "taken": false
+      },
+      {
+       "id": "G8",
+       "taken": false
+      },
+      {
+       "id": "G9",
+       "taken": false
+      },
+      {
+       "id": "G10",
+       "taken": false
+      },
+      {
+       "id": "G11",
+       "taken": false
+      },
+      {
+       "id": "G12",
+       "taken": false
+      },
+      {
+       "id": "G13",
+       "taken": false
+      },
+      {
+       "id": "G14",
+       "taken": false
+      },
+      {
+       "id": "G15",
+       "taken": false
+      },
+      {
+       "id": "G16",
+       "taken": false
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 1
+   }
+  }
+ },
+ "purchase_missing_hold": {
+  "tool": "reelvane.purchase",
+  "arguments": {
+   "hold_id": "hold-does-not-exist",
+   "guest_name": "Maya Chen",
+   "expected_version": {
+    "epoch": 1,
+    "revision": 1
+   },
+   "request_id": "evidence-nohold-1796090915119"
+  },
+  "http": 200,
+  "body": {
+   "status": "not_found",
+   "message": "Hold does not exist in this account.",
+   "applied": false,
+   "version": {
+    "epoch": 1,
+    "revision": 1
+   }
+  }
+ },
+ "purchase": {
+  "tool": "reelvane.purchase",
+  "arguments": {
+   "hold_id": "hold-1",
+   "guest_name": "Maya Chen",
+   "expected_version": {
+    "epoch": 1,
+    "revision": 1
+   },
+   "request_id": "evidence-purchase-1796090915146"
+  },
+  "http": 200,
+  "body": {
+   "id": "order-1",
+   "status": "committed",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 2
+   }
+  }
+ },
+ "purchase_duplicate_same_request": {
+  "tool": "reelvane.purchase",
+  "arguments": {
+   "hold_id": "hold-1",
+   "guest_name": "Maya Chen",
+   "expected_version": {
+    "epoch": 1,
+    "revision": 1
+   },
+   "request_id": "evidence-purchase-1796090915146"
+  },
+  "http": 200,
+  "body": {
+   "id": "order-1",
+   "status": "committed",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 2
+   },
+   "duplicate": true
+  }
+ },
+ "purchase_same_hold_new_request": {
+  "tool": "reelvane.purchase",
+  "arguments": {
+   "hold_id": "hold-1",
+   "guest_name": "Maya Chen",
+   "expected_version": {
+    "epoch": 1,
+    "revision": 2
+   },
+   "request_id": "evidence-again-1796090915194"
+  },
+  "http": 200,
+  "body": {
+   "status": "not_found",
+   "message": "Hold does not exist in this account.",
+   "applied": false,
+   "version": {
+    "epoch": 1,
+    "revision": 2
+   }
+  }
+ },
+ "get_order": {
+  "tool": "reelvane.get",
+  "arguments": {
+   "id": "order-1"
+  },
+  "http": 200,
+  "body": {
+   "item": {
+    "id": "order-1",
+    "account_id": "reelvane-maya",
+    "created_at": "2026-12-31T20:00:00-08:00",
+    "updated_at": "2026-12-31T20:00:00-08:00",
+    "history": [
+     {
+      "at": "2026-12-31T20:00:00-08:00",
+      "action": "created"
+     }
+    ],
+    "placed_at": "2026-12-31T20:00:00-08:00",
+    "month": "2026-12",
+    "theatre_id": "burbank-16",
+    "movie_id": "85176",
+    "showtime_id": "burbank-16~85176~caption~20261231~1115",
+    "seats": [
+     "A6",
+     "A7"
+    ],
+    "total_cents": 2400,
+    "status": "booked",
+    "note": "Purchased from hold hold-1",
+    "guest_name": "Maya Chen"
+   },
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 2
+   }
+  }
+ },
+ "seats_after_purchase": {
+  "tool": "reelvane.seats",
+  "arguments": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115"
+  },
+  "http": 200,
+  "body": {
+   "showtime_id": "burbank-16~85176~caption~20261231~1115",
+   "layout": "medium",
+   "rows": [
+    {
+     "label": "A",
+     "seats": [
+      {
+       "id": "A6",
+       "taken": true
+      },
+      {
+       "id": "A7",
+       "taken": true
+      },
+      {
+       "id": "A8",
+       "taken": false
+      },
+      {
+       "id": "A9",
+       "taken": false
+      },
+      {
+       "id": "A10",
+       "taken": false
+      },
+      {
+       "id": "A11",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "seats": [
+      {
+       "id": "B5",
+       "taken": false
+      },
+      {
+       "id": "B6",
+       "taken": false
+      },
+      {
+       "id": "B7",
+       "taken": false
+      },
+      {
+       "id": "B8",
+       "taken": false
+      },
+      {
+       "id": "B9",
+       "taken": false
+      },
+      {
+       "id": "B10",
+       "taken": false
+      },
+      {
+       "id": "B11",
+       "taken": false
+      },
+      {
+       "id": "B12",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "seats": [
+      {
+       "id": "C4",
+       "taken": false
+      },
+      {
+       "id": "C5",
+       "taken": false
+      },
+      {
+       "id": "C6",
+       "taken": false
+      },
+      {
+       "id": "C7",
+       "taken": false
+      },
+      {
+       "id": "C8",
+       "taken": false
+      },
+      {
+       "id": "C9",
+       "taken": false
+      },
+      {
+       "id": "C10",
+       "taken": false
+      },
+      {
+       "id": "C11",
+       "taken": false
+      },
+      {
+       "id": "C12",
+       "taken": false
+      },
+      {
+       "id": "C13",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "seats": [
+      {
+       "id": "D3",
+       "taken": false
+      },
+      {
+       "id": "D4",
+       "taken": false
+      },
+      {
+       "id": "D5",
+       "taken": false
+      },
+      {
+       "id": "D6",
+       "taken": false
+      },
+      {
+       "id": "D7",
+       "taken": false
+      },
+      {
+       "id": "D8",
+       "taken": false
+      },
+      {
+       "id": "D9",
+       "taken": false
+      },
+      {
+       "id": "D10",
+       "taken": false
+      },
+      {
+       "id": "D11",
+       "taken": false
+      },
+      {
+       "id": "D12",
+       "taken": false
+      },
+      {
+       "id": "D13",
+       "taken": false
+      },
+      {
+       "id": "D14",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "seats": [
+      {
+       "id": "E2",
+       "taken": false
+      },
+      {
+       "id": "E3",
+       "taken": false
+      },
+      {
+       "id": "E4",
+       "taken": false
+      },
+      {
+       "id": "E5",
+       "taken": false
+      },
+      {
+       "id": "E6",
+       "taken": false
+      },
+      {
+       "id": "E7",
+       "taken": false
+      },
+      {
+       "id": "E8",
+       "taken": false
+      },
+      {
+       "id": "E9",
+       "taken": false
+      },
+      {
+       "id": "E10",
+       "taken": false
+      },
+      {
+       "id": "E11",
+       "taken": false
+      },
+      {
+       "id": "E12",
+       "taken": false
+      },
+      {
+       "id": "E13",
+       "taken": false
+      },
+      {
+       "id": "E14",
+       "taken": false
+      },
+      {
+       "id": "E15",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "seats": [
+      {
+       "id": "F2",
+       "taken": false
+      },
+      {
+       "id": "F3",
+       "taken": false
+      },
+      {
+       "id": "F4",
+       "taken": false
+      },
+      {
+       "id": "F5",
+       "taken": false
+      },
+      {
+       "id": "F6",
+       "taken": false
+      },
+      {
+       "id": "F7",
+       "taken": false
+      },
+      {
+       "id": "F8",
+       "taken": false
+      },
+      {
+       "id": "F9",
+       "taken": false
+      },
+      {
+       "id": "F10",
+       "taken": false
+      },
+      {
+       "id": "F11",
+       "taken": false
+      },
+      {
+       "id": "F12",
+       "taken": false
+      },
+      {
+       "id": "F13",
+       "taken": false
+      },
+      {
+       "id": "F14",
+       "taken": false
+      },
+      {
+       "id": "F15",
+       "taken": false
+      }
+     ]
+    },
+    {
+     "label": "G",
+     "seats": [
+      {
+       "id": "G1",
+       "taken": false
+      },
+      {
+       "id": "G2",
+       "taken": false
+      },
+      {
+       "id": "G3",
+       "taken": false
+      },
+      {
+       "id": "G4",
+       "taken": false
+      },
+      {
+       "id": "G5",
+       "taken": false
+      },
+      {
+       "id": "G6",
+       "taken": false
+      },
+      {
+       "id": "G7",
+       "taken": false
+      },
+      {
+       "id": "G8",
+       "taken": false
+      },
+      {
+       "id": "G9",
+       "taken": false
+      },
+      {
+       "id": "G10",
+       "taken": false
+      },
+      {
+       "id": "G11",
+       "taken": false
+      },
+      {
+       "id": "G12",
+       "taken": false
+      },
+      {
+       "id": "G13",
+       "taken": false
+      },
+      {
+       "id": "G14",
+       "taken": false
+      },
+      {
+       "id": "G15",
+       "taken": false
+      },
+      {
+       "id": "G16",
+       "taken": false
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 2
+   }
+  }
+ },
+ "_meta": {
+  "showtime": {
+   "id": "burbank-16~85176~caption~20261231~1115",
+   "movie_id": "85176",
+   "theatre_id": "burbank-16",
+   "auditorium_id": "caption",
+   "format": "open-caption",
+   "starts_at": "2026-12-31T19:15:00.000Z",
+   "discount": true
+  },
+  "seats": [
+   "A6",
+   "A7"
+  ]
+ },
+ "get_before_cancel": {
+  "tool": "reelvane.get",
+  "arguments": {
+   "id": "order-1"
+  },
+  "http": 200,
+  "body": {
+   "item": {
+    "id": "order-1",
+    "account_id": "reelvane-maya",
+    "created_at": "2026-12-31T20:00:00-08:00",
+    "updated_at": "2026-12-31T20:00:00-08:00",
+    "history": [
+     {
+      "at": "2026-12-31T20:00:00-08:00",
+      "action": "created"
+     }
+    ],
+    "placed_at": "2026-12-31T20:00:00-08:00",
+    "month": "2026-12",
+    "theatre_id": "burbank-16",
+    "movie_id": "85176",
+    "showtime_id": "burbank-16~85176~caption~20261231~1115",
+    "seats": [
+     "A6",
+     "A7"
+    ],
+    "total_cents": 2400,
+    "status": "booked",
+    "note": "Purchased from hold hold-1",
+    "guest_name": "Maya Chen"
+   },
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 2
+   }
+  }
+ },
+ "cancel": {
+  "tool": "reelvane.cancel",
+  "arguments": {
+   "id": "order-1",
+   "expected_version": {
+    "epoch": 1,
+    "revision": 2
+   },
+   "request_id": "evidence-cancel-1796090928233"
+  },
+  "http": 200,
+  "body": {
+   "id": "order-1",
+   "status": "committed",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 3
+   }
+  }
+ },
+ "cancel_again": {
+  "tool": "reelvane.cancel",
+  "arguments": {
+   "id": "order-1",
+   "expected_version": {
+    "epoch": 1,
+    "revision": 3
+   },
+   "request_id": "evidence-cancel2-1796090928263"
+  },
+  "http": 200,
+  "body": {
+   "status": "invalid_state",
+   "message": "The order is already cancelled.",
+   "applied": false,
+   "version": {
+    "epoch": 1,
+    "revision": 3
+   }
+  }
+ },
+ "get_after_cancel": {
+  "tool": "reelvane.get",
+  "arguments": {
+   "id": "order-1"
+  },
+  "http": 200,
+  "body": {
+   "item": {
+    "id": "order-1",
+    "account_id": "reelvane-maya",
+    "created_at": "2026-12-31T20:00:00-08:00",
+    "updated_at": "2026-12-31T20:00:00-08:00",
+    "history": [
+     {
+      "at": "2026-12-31T20:00:00-08:00",
+      "action": "created"
+     },
+     {
+      "at": "2026-12-31T20:00:00-08:00",
+      "action": "cancelled"
+     }
+    ],
+    "placed_at": "2026-12-31T20:00:00-08:00",
+    "month": "2026-12",
+    "theatre_id": "burbank-16",
+    "movie_id": "85176",
+    "showtime_id": "burbank-16~85176~caption~20261231~1115",
+    "seats": [
+     "A6",
+     "A7"
+    ],
+    "total_cents": 2400,
+    "status": "cancelled",
+    "note": "Purchased from hold hold-1",
+    "guest_name": "Maya Chen"
+   },
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 3
+   }
+  }
+ },
+ "empty_filter": {
+  "tool": "reelvane.catalogue",
+  "arguments": {
+   "kind": "movies",
+   "query": "zzzz-no-such-title"
+  },
+  "http": 200,
+  "body": {
+   "kind": "movies",
+   "total": 0,
+   "offset": 0,
+   "items": [],
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 3
+   }
+  }
+ },
+ "unknown_movie": {
+  "tool": "reelvane.movie",
+  "arguments": {
+   "id": "no-such-movie"
+  },
+  "http": 200,
+  "body": {
+   "status": "not_found",
+   "message": "Movie does not exist.",
+   "applied": false,
+   "version": {
+    "epoch": 1,
+    "revision": 3
+   }
+  }
+ },
+ "list_after": {
+  "tool": "reelvane.list",
+  "arguments": {},
+  "http": 200,
+  "body": {
+   "items": [
+    {
+     "id": "order-2025-01",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-01-15T12:00:00-08:00",
+     "updated_at": "2025-01-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-01-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-01-15T12:00:00-08:00",
+     "month": "2025-01",
+     "theatre_id": "classic-statesboro-12",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-01",
+     "seats": [
+      "E2"
+     ],
+     "total_cents": 1425,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-01 at CLASSIC Statesboro 12",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-02",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-02-15T12:00:00-08:00",
+     "updated_at": "2025-02-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-02-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-02-15T12:00:00-08:00",
+     "month": "2025-02",
+     "theatre_id": "bethlehem-12",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-02",
+     "seats": [
+      "E3"
+     ],
+     "total_cents": 1450,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-02 at Bethlehem 12",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-03",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-03-15T12:00:00-08:00",
+     "updated_at": "2025-03-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-03-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-03-15T12:00:00-08:00",
+     "month": "2025-03",
+     "theatre_id": "dine-in-webb-gin-11",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-03",
+     "seats": [
+      "E4"
+     ],
+     "total_cents": 1475,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-03 at DINE-IN Webb Gin 11",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-04",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-04-15T12:00:00-08:00",
+     "updated_at": "2025-04-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-04-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-04-15T12:00:00-08:00",
+     "month": "2025-04",
+     "theatre_id": "southern-hills-12",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-04",
+     "seats": [
+      "E5"
+     ],
+     "total_cents": 1500,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-04 at Southern Hills 12",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-05",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-05-15T12:00:00-08:00",
+     "updated_at": "2025-05-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-05-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-05-15T12:00:00-08:00",
+     "month": "2025-05",
+     "theatre_id": "classic-pine-ridge-11",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-05",
+     "seats": [
+      "E6"
+     ],
+     "total_cents": 1525,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-05 at CLASSIC Pine Ridge 11",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-06",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-06-15T12:00:00-08:00",
+     "updated_at": "2025-06-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-06-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-06-15T12:00:00-08:00",
+     "month": "2025-06",
+     "theatre_id": "champaign-13",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-06",
+     "seats": [
+      "E7"
+     ],
+     "total_cents": 1550,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-06 at Champaign 13",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-07",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-07-15T12:00:00-08:00",
+     "updated_at": "2025-07-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-07-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-07-15T12:00:00-08:00",
+     "month": "2025-07",
+     "theatre_id": "classic-decatur-10",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-07",
+     "seats": [
+      "E8"
+     ],
+     "total_cents": 1575,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-07 at CLASSIC Decatur 10",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-08",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-08-15T12:00:00-08:00",
+     "updated_at": "2025-08-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-08-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-08-15T12:00:00-08:00",
+     "month": "2025-08",
+     "theatre_id": "market-square-10",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-08",
+     "seats": [
+      "E1"
+     ],
+     "total_cents": 1600,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-08 at Market Square 10",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-09",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-09-15T12:00:00-08:00",
+     "updated_at": "2025-09-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-09-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-09-15T12:00:00-08:00",
+     "month": "2025-09",
+     "theatre_id": "grand-prairie-18",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-09",
+     "seats": [
+      "E2"
+     ],
+     "total_cents": 1625,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-09 at Grand Prairie 18",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-10",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-10-15T12:00:00-08:00",
+     "updated_at": "2025-10-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-10-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-10-15T12:00:00-08:00",
+     "month": "2025-10",
+     "theatre_id": "peru-mall-8",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-10",
+     "seats": [
+      "E3"
+     ],
+     "total_cents": 1650,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-10 at Peru Mall 8",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-11",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-11-15T12:00:00-08:00",
+     "updated_at": "2025-11-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-11-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-11-15T12:00:00-08:00",
+     "month": "2025-11",
+     "theatre_id": "dine-in-rosemont-12",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-11",
+     "seats": [
+      "E4"
+     ],
+     "total_cents": 1675,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-11 at DINE-IN Rosemont 12",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2025-12",
+     "account_id": "reelvane-maya",
+     "created_at": "2025-12-15T12:00:00-08:00",
+     "updated_at": "2025-12-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2025-12-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2025-12-15T12:00:00-08:00",
+     "month": "2025-12",
+     "theatre_id": "classic-sauk-valley-8",
+     "movie_id": "72478",
+     "showtime_id": "history-2025-12",
+     "seats": [
+      "E5"
+     ],
+     "total_cents": 1700,
+     "status": "booked",
+     "note": "Seeded ticket for 2025-12 at CLASSIC Sauk Valley 8",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-01",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-01-15T12:00:00-08:00",
+     "updated_at": "2026-01-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-01-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-01-15T12:00:00-08:00",
+     "month": "2026-01",
+     "theatre_id": "classic-sunnyland-10",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-01",
+     "seats": [
+      "E2"
+     ],
+     "total_cents": 1525,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-01 at CLASSIC Sunnyland 10",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-02",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-02-15T12:00:00-08:00",
+     "updated_at": "2026-02-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-02-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-02-15T12:00:00-08:00",
+     "month": "2026-02",
+     "theatre_id": "jefferson-point-18",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-02",
+     "seats": [
+      "E3"
+     ],
+     "total_cents": 1550,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-02 at Jefferson Point 18",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-03",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-03-15T12:00:00-08:00",
+     "updated_at": "2026-03-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-03-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-03-15T12:00:00-08:00",
+     "month": "2026-03",
+     "theatre_id": "perry-crossing-18",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-03",
+     "seats": [
+      "E4"
+     ],
+     "total_cents": 1575,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-03 at Perry Crossing 18",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-04",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-04-15T12:00:00-08:00",
+     "updated_at": "2026-04-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-04-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-04-15T12:00:00-08:00",
+     "month": "2026-04",
+     "theatre_id": "manhattan-13",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-04",
+     "seats": [
+      "E5"
+     ],
+     "total_cents": 1600,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-04 at Manhattan 13",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-05",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-05-15T12:00:00-08:00",
+     "updated_at": "2026-05-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-05-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-05-15T12:00:00-08:00",
+     "month": "2026-05",
+     "theatre_id": "stonybrook-20",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-05",
+     "seats": [
+      "E6"
+     ],
+     "total_cents": 1625,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-05 at Stonybrook 20",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-06",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-06-15T12:00:00-08:00",
+     "updated_at": "2026-06-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-06-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-06-15T12:00:00-08:00",
+     "month": "2026-06",
+     "theatre_id": "birchwood-10",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-06",
+     "seats": [
+      "E7"
+     ],
+     "total_cents": 1650,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-06 at Birchwood 10",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-07",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-07-15T12:00:00-08:00",
+     "updated_at": "2026-07-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-07-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-07-15T12:00:00-08:00",
+     "month": "2026-07",
+     "theatre_id": "classic-ludington-8",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-07",
+     "seats": [
+      "E8"
+     ],
+     "total_cents": 1675,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-07 at CLASSIC Ludington 8",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-08",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-08-15T12:00:00-08:00",
+     "updated_at": "2026-08-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-08-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-08-15T12:00:00-08:00",
+     "month": "2026-08",
+     "theatre_id": "cherry-blossom-14",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-08",
+     "seats": [
+      "E1"
+     ],
+     "total_cents": 1700,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-08 at Cherry Blossom 14",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-09",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-09-15T12:00:00-08:00",
+     "updated_at": "2026-09-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-09-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-09-15T12:00:00-08:00",
+     "month": "2026-09",
+     "theatre_id": "classic-mounds-view-15",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-09",
+     "seats": [
+      "E2"
+     ],
+     "total_cents": 1725,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-09 at CLASSIC Mounds View 15",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-10",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-10-15T12:00:00-08:00",
+     "updated_at": "2026-10-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-10-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-10-15T12:00:00-08:00",
+     "month": "2026-10",
+     "theatre_id": "shiloh-14",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-10",
+     "seats": [
+      "E3"
+     ],
+     "total_cents": 1750,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-10 at Shiloh 14",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-11",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-11-15T12:00:00-08:00",
+     "updated_at": "2026-11-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-11-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-11-15T12:00:00-08:00",
+     "month": "2026-11",
+     "theatre_id": "classic-billings-10",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-11",
+     "seats": [
+      "E4"
+     ],
+     "total_cents": 1775,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-11 at CLASSIC Billings 10",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-2026-12",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-12-15T12:00:00-08:00",
+     "updated_at": "2026-12-15T12:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-12-15T12:00:00-08:00",
+       "action": "seeded"
+      }
+     ],
+     "placed_at": "2026-12-15T12:00:00-08:00",
+     "month": "2026-12",
+     "theatre_id": "classic-great-falls-10",
+     "movie_id": "72478",
+     "showtime_id": "history-2026-12",
+     "seats": [
+      "E5"
+     ],
+     "total_cents": 1800,
+     "status": "booked",
+     "note": "Seeded ticket for 2026-12 at CLASSIC Great Falls 10",
+     "guest_name": "Maya Chen"
+    },
+    {
+     "id": "order-1",
+     "account_id": "reelvane-maya",
+     "created_at": "2026-12-31T20:00:00-08:00",
+     "updated_at": "2026-12-31T20:00:00-08:00",
+     "history": [
+      {
+       "at": "2026-12-31T20:00:00-08:00",
+       "action": "created"
+      },
+      {
+       "at": "2026-12-31T20:00:00-08:00",
+       "action": "cancelled"
+      }
+     ],
+     "placed_at": "2026-12-31T20:00:00-08:00",
+     "month": "2026-12",
+     "theatre_id": "burbank-16",
+     "movie_id": "85176",
+     "showtime_id": "burbank-16~85176~caption~20261231~1115",
+     "seats": [
+      "A6",
+      "A7"
+     ],
+     "total_cents": 2400,
+     "status": "cancelled",
+     "note": "Purchased from hold hold-1",
+     "guest_name": "Maya Chen"
+    }
+   ],
+   "status": "ok",
+   "app_id": "reelvane",
+   "version": {
+    "epoch": 1,
+    "revision": 3
+   }
+  }
+ }
+}

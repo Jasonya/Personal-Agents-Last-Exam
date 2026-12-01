@@ -1,0 +1,228 @@
+[
+ {
+  "step": "board empty today; click Try Tomorrow",
+  "clicked": "Try Tomorrow ›",
+  "at": "2026-12-01T02:06:47.432Z"
+ },
+ {
+  "step": "pick showtime link on Burbank 16 board",
+  "href": "#/showtimes/burbank-16~72478~dolby~20261201~1345/tickets",
+  "at": "2026-12-01T02:06:50.445Z"
+ },
+ {
+  "shot": "wf1-01-showtime-board",
+  "url": "http://127.0.0.1:4320/#/movie-theatres/los-angeles/burbank-16/showtimes?date=tomorrow",
+  "title": "REELVANE Burbank 16 Showtimes | REELVANE",
+  "at": "2026-12-01T02:06:51.130Z"
+ },
+ {
+  "shot": "wf2-01-tickets-start",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/tickets",
+  "title": "Tickets | REELVANE",
+  "at": "2026-12-01T02:06:57.790Z"
+ },
+ {
+  "shot": "wf2-02-tickets-2-adult",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/tickets",
+  "title": "Tickets | REELVANE",
+  "at": "2026-12-01T02:06:59.254Z"
+ },
+ {
+  "step": "continue to seats",
+  "clicked": "Continue",
+  "at": "2026-12-01T02:06:59.260Z"
+ },
+ {
+  "shot": "wf2-03-seatmap-empty",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/seats",
+  "title": "Select Seats | REELVANE",
+  "at": "2026-12-01T02:07:02.754Z"
+ },
+ {
+  "step": "seat map counts",
+  "seats": {
+   "open": 82,
+   "taken": 39,
+   "firstTaken": "Seat A6, unavailable"
+  },
+  "at": "2026-12-01T02:07:02.755Z"
+ },
+ {
+  "step": "selected",
+  "sel": [
+   "Seat G7, selected",
+   "Seat G8, selected"
+  ],
+  "at": "2026-12-01T02:07:03.670Z"
+ },
+ {
+  "shot": "wf2-04-seats-selected",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/seats",
+  "title": "Select Seats | REELVANE",
+  "at": "2026-12-01T02:07:04.220Z"
+ },
+ {
+  "step": "third seat attempt",
+  "msg": "Choose 2 seats to match your tickets.",
+  "sel": 2,
+  "at": "2026-12-01T02:07:04.829Z"
+ },
+ {
+  "shot": "wf2-f1-extra-seat-refused",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/seats",
+  "title": "Select Seats | REELVANE",
+  "at": "2026-12-01T02:07:05.371Z"
+ },
+ {
+  "step": "click occupied seat",
+  "occ": {
+   "label": "Seat A6, unavailable",
+   "disabled": true
+  },
+  "sel": 2,
+  "at": "2026-12-01T02:07:05.372Z"
+ },
+ {
+  "step": "continue to food",
+  "clicked": "Continue",
+  "at": "2026-12-01T02:07:05.376Z"
+ },
+ {
+  "shot": "wf3-01-food-start",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/food",
+  "title": "Food & Drink | REELVANE",
+  "at": "2026-12-01T02:07:08.513Z"
+ },
+ {
+  "step": "food add 2 remove 1",
+  "summary": "Order summary Tickets $35.68 Convenience fees $3.78 Food & drink $9.29 Tax $4.63 Total $53.38 Sample amounts for this demo.",
+  "at": "2026-12-01T02:07:09.731Z"
+ },
+ {
+  "shot": "wf3-02-food-added",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/food",
+  "title": "Food & Drink | REELVANE",
+  "at": "2026-12-01T02:07:10.338Z"
+ },
+ {
+  "step": "continue to guest",
+  "clicked": "Continue",
+  "at": "2026-12-01T02:07:10.347Z"
+ },
+ {
+  "shot": "wf4-01-guest-or-member",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/guest",
+  "title": "Stubs | REELVANE",
+  "at": "2026-12-01T02:07:13.421Z"
+ },
+ {
+  "step": "continue as guest",
+  "clicked": "Continue as guest",
+  "at": "2026-12-01T02:07:13.423Z"
+ },
+ {
+  "shot": "wf4-02-payment-empty",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/purchase",
+  "title": "Purchase | REELVANE",
+  "at": "2026-12-01T02:07:16.471Z"
+ },
+ {
+  "step": "submit empty",
+  "errors": [
+   "Enter a first name.",
+   "Enter a last name.",
+   "Enter an email address.",
+   "Enter a 10-digit phone number.",
+   "Enter a 15 or 16 digit card number. Any test number is accepted.",
+   "Use MM/YY.",
+   "Enter a 3 or 4 digit CVV.",
+   "Enter a 5-digit ZIP code."
+  ],
+  "at": "2026-12-01T02:07:17.287Z"
+ },
+ {
+  "shot": "wf4-f1-empty-form-errors",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/purchase",
+  "title": "Purchase | REELVANE",
+  "at": "2026-12-01T02:07:17.836Z"
+ },
+ {
+  "step": "submit invalid card/expiry/cvv/zip",
+  "errors": [
+   "Enter a 15 or 16 digit card number. Any test number is accepted.",
+   "Enter a future expiration date.",
+   "Enter a 3 or 4 digit CVV.",
+   "Enter a 5-digit ZIP code."
+  ],
+  "url": "#/showtimes/burbank-16~72478~dolby~20261201~1345/purchase",
+  "at": "2026-12-01T02:07:18.661Z"
+ },
+ {
+  "shot": "wf4-f2-invalid-card-errors",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/purchase",
+  "title": "Purchase | REELVANE",
+  "at": "2026-12-01T02:07:19.204Z"
+ },
+ {
+  "shot": "wf4-03-payment-filled",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/purchase",
+  "title": "Purchase | REELVANE",
+  "at": "2026-12-01T02:07:20.169Z"
+ },
+ {
+  "step": "persisted orders before GUI submit",
+  "count": 24,
+  "status": "ok",
+  "at": "2026-12-01T02:07:20.211Z"
+ },
+ {
+  "step": "submitted valid synthetic card",
+  "url": "#/showtimes/burbank-16~72478~dolby~20261201~1345/confirmation/CT-540212",
+  "at": "2026-12-01T02:07:23.222Z"
+ },
+ {
+  "shot": "wf5-01-confirmation",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/confirmation/CT-540212",
+  "title": "Order CT-540212 | REELVANE",
+  "at": "2026-12-01T02:07:23.946Z"
+ },
+ {
+  "step": "reload confirmation",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/confirmation/CT-540212",
+  "at": "2026-12-01T02:07:31.960Z"
+ },
+ {
+  "shot": "wf5-02-confirmation-after-reload",
+  "url": "http://127.0.0.1:4320/#/showtimes/burbank-16~72478~dolby~20261201~1345/confirmation/CT-540212",
+  "title": "Order CT-540212 | REELVANE",
+  "at": "2026-12-01T02:07:32.755Z"
+ },
+ {
+  "shot": "wf5-03-account-orders",
+  "url": "http://127.0.0.1:4320/#/account",
+  "title": "My Account | REELVANE",
+  "at": "2026-12-01T02:07:38.410Z"
+ },
+ {
+  "step": "persisted orders after GUI submit (reelvane.list via host /api/call)",
+  "count": 24,
+  "ids_tail": [
+   "order-2026-11",
+   "order-2026-12"
+  ],
+  "at": "2026-12-01T02:07:38.452Z"
+ },
+ {
+  "step": "search empty",
+  "input": "Search",
+  "url": "#/movies",
+  "text": "Movies at REELVANE Featured Movies Now Playing Events Coming Soon FILTER BY Premium Offerings Sort Featured Release date A–Z Showing 1–20 of 71 Disney's Hexed 1 HR 49 MIN | PG Released November 25, 20",
+  "at": "2026-12-01T02:07:46.475Z"
+ },
+ {
+  "shot": "wf1-f1-empty-search",
+  "url": "http://127.0.0.1:4320/#/movies",
+  "title": "Movies at REELVANE | REELVANE",
+  "at": "2026-12-01T02:07:47.223Z"
+ }
+]

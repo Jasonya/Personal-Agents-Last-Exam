@@ -1,0 +1,193 @@
+[
+ {
+  "k": "theatres",
+  "tool": "reelvane.catalogue",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:34.861Z"
+ },
+ {
+  "k": "summary",
+  "tool": "reelvane.summary",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:34.893Z"
+ },
+ {
+  "k": "showtimes",
+  "tool": "reelvane.showtimes",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:34.922Z"
+ },
+ {
+  "k": "seats_before",
+  "tool": "reelvane.seats",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:34.950Z"
+ },
+ {
+  "version_from_read": {
+   "epoch": 1,
+   "revision": 0
+  },
+  "at": "2026-12-01T02:08:34.950Z"
+ },
+ {
+  "k": "hold",
+  "tool": "reelvane.hold",
+  "http": 200,
+  "status": "committed",
+  "id": "hold-1",
+  "at": "2026-12-01T02:08:34.982Z"
+ },
+ {
+  "k": "hold_duplicate_same_request",
+  "tool": "reelvane.hold",
+  "http": 200,
+  "status": "committed",
+  "id": "hold-1",
+  "at": "2026-12-01T02:08:35.003Z"
+ },
+ {
+  "k": "hold_idempotency_conflict",
+  "tool": "reelvane.hold",
+  "http": 200,
+  "status": "idempotency_conflict",
+  "msg": "The same request_id cannot identify different requests.",
+  "at": "2026-12-01T02:08:35.030Z"
+ },
+ {
+  "k": "hold_stale_version",
+  "tool": "reelvane.hold",
+  "http": 200,
+  "status": "stale_version",
+  "msg": "The observed version is stale; read the current state before retrying.",
+  "at": "2026-12-01T02:08:35.064Z"
+ },
+ {
+  "k": "hold_same_seat_again_seat_taken",
+  "tool": "reelvane.hold",
+  "http": 200,
+  "status": "invalid_state",
+  "msg": "One of those seats is already held.",
+  "at": "2026-12-01T02:08:35.091Z"
+ },
+ {
+  "k": "seats_after_hold",
+  "tool": "reelvane.seats",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:35.118Z"
+ },
+ {
+  "k": "purchase_missing_hold",
+  "tool": "reelvane.purchase",
+  "http": 200,
+  "status": "not_found",
+  "msg": "Hold does not exist in this account.",
+  "at": "2026-12-01T02:08:35.146Z"
+ },
+ {
+  "k": "purchase",
+  "tool": "reelvane.purchase",
+  "http": 200,
+  "status": "committed",
+  "id": "order-1",
+  "at": "2026-12-01T02:08:35.173Z"
+ },
+ {
+  "k": "purchase_duplicate_same_request",
+  "tool": "reelvane.purchase",
+  "http": 200,
+  "status": "committed",
+  "id": "order-1",
+  "at": "2026-12-01T02:08:35.194Z"
+ },
+ {
+  "k": "purchase_same_hold_new_request",
+  "tool": "reelvane.purchase",
+  "http": 200,
+  "status": "not_found",
+  "msg": "Hold does not exist in this account.",
+  "at": "2026-12-01T02:08:35.220Z"
+ },
+ {
+  "k": "get_order",
+  "tool": "reelvane.get",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:35.271Z"
+ },
+ {
+  "k": "seats_after_purchase",
+  "tool": "reelvane.seats",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:35.302Z"
+ },
+ {
+  "step": "fresh browser context account page",
+  "has": true,
+  "at": "2026-12-01T02:08:43.875Z"
+ },
+ {
+  "shot": "wf5-04-api-order-visible-in-fresh-gui",
+  "url": "http://127.0.0.1:4320/#/account",
+  "title": "My Account | REELVANE",
+  "at": "2026-12-01T02:08:44.623Z"
+ },
+ {
+  "k": "get_before_cancel",
+  "tool": "reelvane.get",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:48.233Z"
+ },
+ {
+  "k": "cancel",
+  "tool": "reelvane.cancel",
+  "http": 200,
+  "status": "committed",
+  "id": "order-1",
+  "at": "2026-12-01T02:08:48.263Z"
+ },
+ {
+  "k": "cancel_again",
+  "tool": "reelvane.cancel",
+  "http": 200,
+  "status": "invalid_state",
+  "msg": "The order is already cancelled.",
+  "at": "2026-12-01T02:08:48.289Z"
+ },
+ {
+  "k": "get_after_cancel",
+  "tool": "reelvane.get",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:48.316Z"
+ },
+ {
+  "k": "empty_filter",
+  "tool": "reelvane.catalogue",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:48.341Z"
+ },
+ {
+  "k": "unknown_movie",
+  "tool": "reelvane.movie",
+  "http": 200,
+  "status": "not_found",
+  "msg": "Movie does not exist.",
+  "at": "2026-12-01T02:08:48.366Z"
+ },
+ {
+  "k": "list_after",
+  "tool": "reelvane.list",
+  "http": 200,
+  "status": "ok",
+  "at": "2026-12-01T02:08:48.394Z"
+ }
+]

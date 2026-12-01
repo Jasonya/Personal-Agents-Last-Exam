@@ -1,0 +1,56 @@
+[
+ {
+  "shot": "rv-home",
+  "url": "http://127.0.0.1:4320/#/",
+  "title": "REELVANE",
+  "at": "2026-12-01T02:04:51.738Z"
+ },
+ {
+  "shot": "rv-movies",
+  "url": "http://127.0.0.1:4320/#/movies",
+  "title": "Movies at REELVANE | REELVANE",
+  "at": "2026-12-01T02:04:58.359Z"
+ },
+ {
+  "shot": "rv-movie-detail",
+  "url": "http://127.0.0.1:4320/#/movies/disney-s-hexed-72478",
+  "title": "Disney's Hexed | REELVANE",
+  "at": "2026-12-01T02:05:04.956Z"
+ },
+ {
+  "shot": "rv-theatres",
+  "url": "http://127.0.0.1:4320/#/movie-theatres",
+  "title": "Find a Theatre | REELVANE",
+  "at": "2026-12-01T02:05:11.536Z"
+ },
+ {
+  "shot": "rv-theatre-showtimes",
+  "url": "http://127.0.0.1:4320/#/movie-theatres/los-angeles/burbank-16/showtimes",
+  "title": "REELVANE Burbank 16 Showtimes | REELVANE",
+  "at": "2026-12-01T02:05:18.101Z"
+ },
+ {
+  "shot": "rv-food",
+  "url": "http://127.0.0.1:4320/#/food-and-drink",
+  "title": "Food & Drinks at REELVANE | REELVANE",
+  "at": "2026-12-01T02:05:24.702Z"
+ },
+ {
+  "shot": "rv-stubs",
+  "url": "http://127.0.0.1:4320/#/amcstubs",
+  "title": "REELVANE Stubs | REELVANE",
+  "at": "2026-12-01T02:05:31.275Z"
+ },
+ {
+  "shot": "rv-signin",
+  "url": "http://127.0.0.1:4320/#/sign-in",
+  "title": "Sign In | REELVANE",
+  "at": "2026-12-01T02:05:37.854Z"
+ },
+ {
+  "shot": "rv-home-narrow-390",
+  "url": "http://127.0.0.1:4320/",
+  "title": "REELVANE",
+  "at": "2026-12-01T02:05:42.031Z"
+ }
+]

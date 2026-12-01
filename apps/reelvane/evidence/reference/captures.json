@@ -1,0 +1,66 @@
+{
+ "amc-home": {
+  "name": "amc-home",
+  "requested": "https://www.amctheatres.com/",
+  "final": "https://www.amctheatres.com/",
+  "title": "AMC Theatres - movie times, movie trailers, buy tickets and gift cards.",
+  "captured_at": "2026-12-01T02:01:52.563Z",
+  "challenged": false
+ },
+ "amc-movies": {
+  "name": "amc-movies",
+  "requested": "https://www.amctheatres.com/movies",
+  "final": "https://www.amctheatres.com/movies",
+  "title": "Movies at AMC | View Showtimes & Get Tickets to New Movies in Theaters",
+  "captured_at": "2026-12-01T02:02:13.207Z",
+  "challenged": false
+ },
+ "amc-movie-detail": {
+  "name": "amc-movie-detail",
+  "requested": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+  "final": "https://www.amctheatres.com/movies/disney-s-hexed-72478",
+  "title": "Disney's Hexed (2026) | Showtimes, Tickets, Trailer, Offers",
+  "captured_at": "2026-12-01T02:09:33.778Z",
+  "challenged": false
+ },
+ "amc-theatres": {
+  "name": "amc-theatres",
+  "requested": "https://www.amctheatres.com/movie-theatres",
+  "final": "https://www.amctheatres.com/movie-theatres",
+  "title": "Find a Theatre",
+  "captured_at": "2026-12-01T02:02:51.940Z",
+  "challenged": false
+ },
+ "amc-theatre-showtimes": {
+  "name": "amc-theatre-showtimes",
+  "requested": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-burbank-16/showtimes",
+  "final": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-burbank-16/showtimes",
+  "title": "AMC Burbank 16 Showtimes",
+  "captured_at": "2026-12-01T02:10:45.290Z",
+  "challenged": false
+ },
+ "amc-ticket-select": {
+  "name": "amc-ticket-select",
+  "requested": "https://www.amctheatres.com/showtimes/147919448",
+  "final": "https://www.amctheatres.com/showtimes/147919448/seats",
+  "title": "Select Seats",
+  "captured_at": "2026-12-01T02:03:39.159Z",
+  "challenged": false
+ },
+ "amc-food": {
+  "name": "amc-food",
+  "requested": "https://www.amctheatres.com/food-and-drink",
+  "final": "https://www.amctheatres.com/food-and-drink",
+  "title": "Food & Drinks at AMC | Explore Menus and View Special Offers",
+  "captured_at": "2026-12-01T02:03:58.953Z",
+  "challenged": false
+ },
+ "amc-stubs": {
+  "name": "amc-stubs",
+  "requested": "https://www.amctheatres.com/amcstubs",
+  "final": "https://www.amctheatres.com/amcstubs",
+  "title": "AMC Stubs Membership | Login or Sign Up to Get Rewards",
+  "captured_at": "2026-12-01T02:09:55.715Z",
+  "challenged": false
+ }
+}
