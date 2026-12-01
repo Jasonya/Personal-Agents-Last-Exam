@@ -256,16 +256,9 @@
     "browser": "Chrome 158 headful, fresh profile, no sign-in"
    },
    "real-seats-down.jpg": {
-    "url": "https://www.amctheatres.com/showtimes/149112585/seats",
-    "requested": null,
-    "title": "Select Seats",
-    "captured_at": "2026-12-01T03:15:21.447Z",
-    "viewport": {
-     "w": 1920,
-     "h": 1080
-    },
-    "position": "down",
-    "browser": "Chrome 158 headful, fresh profile, no sign-in"
+    "removed": true,
+    "reason": "Byte-identical to real-seats-top.jpg. The scroll did not move, so the duplicate file was deleted rather than kept as a second copy.",
+    "same_as": "real-seats-top.jpg"
    },
    "real-seats-top.jpg": {
     "url": "https://www.amctheatres.com/showtimes/149112585/seats",
@@ -280,17 +273,9 @@
     "browser": "Chrome 158 headful, fresh profile, no sign-in"
    },
    "real-showtimes-board-down.jpg": {
-    "url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21/showtimes",
-    "requested": null,
-    "title": "AMC River East 21 Showtimes",
-    "captured_at": "2026-12-01T03:16:36Z",
-    "viewport": {
-     "w": 1920,
-     "h": 1080
-    },
-    "position": "down",
-    "browser": "Chrome 158 headful, fresh profile, no sign-in",
-    "captured_at_source": "file modification time of the original capture"
+    "removed": true,
+    "reason": "Byte-identical to real-showtimes-board-top.jpg. A second AMC scroll was not available, so the duplicate was deleted.",
+    "same_as": "real-showtimes-board-top.jpg"
    },
    "real-showtimes-board-top.jpg": {
     "url": "https://www.amctheatres.com/movie-theatres/chicago/amc-river-east-21/showtimes",
@@ -318,18 +303,9 @@
     "browser": "Chrome 158 headful, fresh profile, no sign-in"
    },
    "real-showtimes-index-down.jpg": {
-    "url": "https://www.amctheatres.com/showtimes",
-    "requested": null,
-    "title": null,
-    "captured_at": "2026-12-01T03:15:02Z",
-    "viewport": {
-     "w": 1920,
-     "h": 1080
-    },
-    "position": "down",
-    "browser": "Chrome 158 headful, fresh profile, no sign-in",
-    "captured_at_source": "file modification time of the original capture",
-    "note": "An early seats attempt landed on the generic /showtimes theatre picker (\"please select a nearby theatre\"); kept as the showtimes index."
+    "removed": true,
+    "reason": "Byte-identical to real-showtimes-index-top.jpg. A second AMC scroll was not available, so the duplicate was deleted.",
+    "same_as": "real-showtimes-index-top.jpg"
    },
    "real-showtimes-index-top.jpg": {
     "url": "https://www.amctheatres.com/showtimes",

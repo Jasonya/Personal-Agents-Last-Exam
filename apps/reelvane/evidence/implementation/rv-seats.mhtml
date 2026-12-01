@@ -1,16 +1,16 @@
 From: <Saved by Blink>
 Snapshot-Content-Location: http://127.0.0.1:4321/#/showtimes/river-east-21~72478~dolby~20270101~1345/seats
 Subject: Select Seats | REELVANE
-Date: Tue, 01 Dec 2026 07:00:48 GMT
+Date: Tue, 01 Dec 2026 07:24:34 GMT
 MIME-Version: 1.0
 Content-Type: multipart/related;
 	type="text/html";
-	boundary="----MultipartBoundary--w94AR7WQqTizQNqfADt8cdUBMiL4ztexHp55XIoXSB----"
+	boundary="----MultipartBoundary--GjkcpCxvvrWr8c8cNDiiB4TlugQDi9heEF3pjq9C5U----"
 
 
-------MultipartBoundary--w94AR7WQqTizQNqfADt8cdUBMiL4ztexHp55XIoXSB----
+------MultipartBoundary--GjkcpCxvvrWr8c8cNDiiB4TlugQDi9heEF3pjq9C5U----
 Content-Type: text/html
-Content-ID: <frame-5FAC0D12959B44CAC477A68E6D182F79@mhtml.blink>
+Content-ID: <frame-9B15C5CF6FB7B3BFD17E83B72436557B@mhtml.blink>
 Content-Transfer-Encoding: quoted-printable
 Content-Location: http://127.0.0.1:4321/#/showtimes/river-east-21~72478~dolby~20270101~1345/seats
 
@@ -25,8 +25,8 @@ text/html; charset=3DUTF-8">
   <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
 1">
   <title>Select Seats | REELVANE</title>
-  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4321/373c8fe4-83e5-4eab-=
-a5aa-101cb1961ad1">
+  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4321/58280909-f102-4edc-=
+8eed-3cabeac397f2">
 </head>
 <body>
   <div id=3D"root"><div class=3D"min-h-screen bg-black text-white"><header =
@@ -46,8 +46,8 @@ EATS</span></li><li><span class=3D"text-white/50">2 TICKETS</span></li><li>=
 5 CONFIRMATION</span></li></ol></header><div class=3D"mx-auto flex max-w-5x=
 l items-center gap-3 px-4 py-3"><div class=3D"h-14 w-14 overflow-hidden rou=
 nded-full"><img alt=3D"" class=3D"object-cover h-full w-full" data-pale-src=
-=3D"/posters/disney-s-hexed-72478.jpg" src=3D"blob:http://127.0.0.1:4321/22=
-892d86-6a0b-4064-97d7-db60a9c0302d"></div><div><p class=3D"text-2xl font-bo=
+=3D"/posters/disney-s-hexed-72478.jpg" src=3D"blob:http://127.0.0.1:4321/6b=
+cc0b42-4c57-4dab-81f9-794553afec1f"></div><div><p class=3D"text-2xl font-bo=
 ld">Disney's Hexed</p><p class=3D"text-[11px] uppercase tracking-wide text-=
 white/70">REELVANE River East 21 | FRIDAY, JANUARY 1, 2027 | 1:45 PM | 1 HR=
  50 MIN | PG | Dolby Cinema | Signature Recliners | Reserved Seating | Clos=
@@ -230,8 +230,8 @@ utton" aria-pressed=3D"false" aria-label=3D"Seat C5, wheelchair, available"=
  class=3D"flex h-8 w-8 items-center justify-center disabled:cursor-not-allo=
 wed"><span class=3D"flex h-7 w-7 items-center justify-center rounded-md bg-=
 [#0b3f86]"><img alt=3D"" class=3D"h-5 w-5 object-contain" data-pale-src=3D"=
-/seatmap/wheelchair-symbol.svg" src=3D"blob:http://127.0.0.1:4321/691deb12-=
-1457-4497-9a59-553d765223b6"></span></button><button type=3D"button" aria-p=
+/seatmap/wheelchair-symbol.svg" src=3D"blob:http://127.0.0.1:4321/b5fce55f-=
+74af-4391-a5ac-0de9b4cbdd3d"></span></button><button type=3D"button" aria-p=
 ressed=3D"false" aria-label=3D"Seat C6, companion, available" class=3D"flex=
  h-8 w-8 items-center justify-center disabled:cursor-not-allowed"><svg view=
 Box=3D"0 0 64 44" class=3D"h-[22px] w-[30px]" aria-hidden=3D"true"><path d=
@@ -392,7 +392,7 @@ width=3D"2"></rect><path d=3D"M4 18v16M60 18v16" stroke=3D"#3a3a44" stroke-=
 width=3D"3" stroke-linecap=3D"round"></path></svg> Unavailable</li><li clas=
 s=3D"flex items-center gap-2"><img alt=3D"" class=3D"h-5 w-5 object-contain=
 " data-pale-src=3D"/seatmap/wheelchair-symbol.svg" src=3D"blob:http://127.0=
-.0.1:4321/691deb12-1457-4497-9a59-553d765223b6"> Wheelchair space</li><li c=
+.0.1:4321/b5fce55f-74af-4391-a5ac-0de9b4cbdd3d"> Wheelchair space</li><li c=
 lass=3D"flex items-center gap-2"><svg viewBox=3D"0 0 64 44" class=3D"h-[22p=
 x] w-[30px]" aria-hidden=3D"true"><path d=3D"M8 16c0-8 10-12 24-12s24 4 24 =
 12v16H8z" fill=3D"#241c4a" stroke=3D"#8d86c9" stroke-width=3D"3"></path><re=
@@ -425,8 +425,8 @@ fill=3D"#1c1c24" stroke=3D"#3a3a44" stroke-width=3D"2"></rect><path d=3D"M4=
  18v16M60 18v16" stroke=3D"#3a3a44" stroke-width=3D"3" stroke-linecap=3D"ro=
 und"></path></svg> Unavailable</li><li class=3D"flex items-center gap-2"><i=
 mg alt=3D"" class=3D"h-5 w-5 object-contain" data-pale-src=3D"/seatmap/whee=
-lchair-symbol.svg" src=3D"blob:http://127.0.0.1:4321/691deb12-1457-4497-9a5=
-9-553d765223b6"> Wheelchair space</li><li class=3D"flex items-center gap-2"=
+lchair-symbol.svg" src=3D"blob:http://127.0.0.1:4321/b5fce55f-74af-4391-a5a=
+c-0de9b4cbdd3d"> Wheelchair space</li><li class=3D"flex items-center gap-2"=
 ><svg viewBox=3D"0 0 64 44" class=3D"h-[22px] w-[30px]" aria-hidden=3D"true=
 "><path d=3D"M8 16c0-8 10-12 24-12s24 4 24 12v16H8z" fill=3D"#241c4a" strok=
 e=3D"#8d86c9" stroke-width=3D"3"></path><rect x=3D"6" y=3D"28" width=3D"52"=
@@ -445,10 +445,10 @@ v>
 
 
 </body></html>
-------MultipartBoundary--w94AR7WQqTizQNqfADt8cdUBMiL4ztexHp55XIoXSB----
+------MultipartBoundary--GjkcpCxvvrWr8c8cNDiiB4TlugQDi9heEF3pjq9C5U----
 Content-Type: image/svg+xml
 Content-Transfer-Encoding: quoted-printable
-Content-Location: blob:http://127.0.0.1:4321/691deb12-1457-4497-9a59-553d765223b6
+Content-Location: blob:http://127.0.0.1:4321/b5fce55f-74af-4391-a5ac-0de9b4cbdd3d
 
 <?xml version=3D"1.0" encoding=3D"UTF-8" standalone=3D"no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
@@ -509,10 +509,10 @@ v -38.4896 a 11.446991,11.446991 0 0 0 0.2713,0.02 11.446991,11.446991 0 0 =
 22,-10.0857 c -4.7835,17.8936 -21.0657,31.0291 -40.4926,31.0291 -23.199,0 -=
 41.9256,-18.7271 -41.9256,-41.9261 0,-13.6653 6.5019,-25.7734 16.584,-33.42=
 12 z" /></g></svg>=0A
-------MultipartBoundary--w94AR7WQqTizQNqfADt8cdUBMiL4ztexHp55XIoXSB----
+------MultipartBoundary--GjkcpCxvvrWr8c8cNDiiB4TlugQDi9heEF3pjq9C5U----
 Content-Type: image/jpeg
 Content-Transfer-Encoding: base64
-Content-Location: blob:http://127.0.0.1:4321/22892d86-6a0b-4064-97d7-db60a9c0302d
+Content-Location: blob:http://127.0.0.1:4321/6bcc0b42-4c57-4dab-81f9-794553afec1f
 
 /9j/2wBDAAcHBwcHBwgJCQgLDAsMCxAPDg4PEBkSExITEhklFxsXFxsXJSEoIR4hKCE7LykpLztF
 Ojc6RVNKSlNpY2mJibj/2wBDAQcHBwcHBwgJCQgLDAsMCxAPDg4PEBkSExITEhklFxsXFxsXJSEo
@@ -2315,4 +2315,4 @@ QWzmbBgiCIO4iN3hinqIOxh+wvYUHAEoOPOAcylQFCjp1g2kHJGSOpiI4AqxjwZVrFbcgVgcZEem
 KHGfMU8ERa24U585l2DyPxEtbktLLLFXceYSxUYGD16mIhBxkmLjpDnA4h8/YB2/UBm1sCN5h8T/
 2Q==
 
-------MultipartBoundary--w94AR7WQqTizQNqfADt8cdUBMiL4ztexHp55XIoXSB------
+------MultipartBoundary--GjkcpCxvvrWr8c8cNDiiB4TlugQDi9heEF3pjq9C5U------

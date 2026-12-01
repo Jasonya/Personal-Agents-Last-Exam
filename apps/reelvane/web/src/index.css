@@ -31,7 +31,8 @@ body {
   min-height: 100vh;
   background: var(--c-bg);
   color: #fff;
-  font-family: "Outfit", "Avenir Next", "Century Gothic", "Trebuchet MS", sans-serif;
+  font-family: Helvetica, Arial, "Nimbus Sans", sans-serif;
+  letter-spacing: -0.01em;
 }
 
 button,

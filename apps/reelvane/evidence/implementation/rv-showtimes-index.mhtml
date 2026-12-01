@@ -1,16 +1,16 @@
 From: <Saved by Blink>
 Snapshot-Content-Location: http://127.0.0.1:4321/#/movies/disney-s-hexed-72478/showtimes
 Subject: Disney's Hexed Showtimes | REELVANE
-Date: Tue, 01 Dec 2026 07:00:46 GMT
+Date: Tue, 01 Dec 2026 07:24:32 GMT
 MIME-Version: 1.0
 Content-Type: multipart/related;
 	type="text/html";
-	boundary="----MultipartBoundary--nJgzi548OfjW66szP3jSjGcdzB8gsmsCPMYSI06dmq----"
+	boundary="----MultipartBoundary--hwHShBlOIQ2l2ts6LfKAViBst3Pdqqu4oIsIxT4coz----"
 
 
-------MultipartBoundary--nJgzi548OfjW66szP3jSjGcdzB8gsmsCPMYSI06dmq----
+------MultipartBoundary--hwHShBlOIQ2l2ts6LfKAViBst3Pdqqu4oIsIxT4coz----
 Content-Type: text/html
-Content-ID: <frame-5FAC0D12959B44CAC477A68E6D182F79@mhtml.blink>
+Content-ID: <frame-9B15C5CF6FB7B3BFD17E83B72436557B@mhtml.blink>
 Content-Transfer-Encoding: quoted-printable
 Content-Location: http://127.0.0.1:4321/#/movies/disney-s-hexed-72478/showtimes
 
@@ -25,8 +25,8 @@ text/html; charset=3DUTF-8">
   <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
 1">
   <title>Disney's Hexed Showtimes | REELVANE</title>
-  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4321/373c8fe4-83e5-4eab-=
-a5aa-101cb1961ad1">
+  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4321/58280909-f102-4edc-=
+8eed-3cabeac397f2">
 </head>
 <body>
   <div id=3D"root"><a href=3D"http://127.0.0.1:4321/#content" class=3D"skip=
@@ -207,8 +207,8 @@ re the theatre offers them.</p><article id=3D"showtime-movie-72478" class=
 =3D"border-b-8 border-[#2a2a2a] py-6"><div class=3D"flex gap-3"><div class=
 =3D"h-14 w-14 shrink-0 overflow-hidden rounded-full"><img alt=3D"" class=3D=
 "object-cover h-full w-full" data-pale-src=3D"/posters/disney-s-hexed-72478=
-.jpg" src=3D"blob:http://127.0.0.1:4321/22892d86-6a0b-4064-97d7-db60a9c0302=
-d"></div><div><h2 class=3D"text-lg font-bold"><a href=3D"http://127.0.0.1:4=
+.jpg" src=3D"blob:http://127.0.0.1:4321/6bcc0b42-4c57-4dab-81f9-794553afec1=
+f"></div><div><h2 class=3D"text-lg font-bold"><a href=3D"http://127.0.0.1:4=
 321/#/movies/disney-s-hexed-72478" data-discover=3D"true">Disney's Hexed</a=
 ></h2><p class=3D"mt-1 flex flex-wrap items-center gap-1 text-xs uppercase"=
 ><span>1 HR 50 MIN</span><span class=3D"relative inline-flex"><button type=
@@ -229,7 +229,7 @@ iewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"=
 =3D"8"></circle><path d=3D"M12 11v5M12 8h.01"></path></svg></button></h3><i=
 mg alt=3D"" class=3D"h-8 w-auto max-w-[140px] bg-white px-1.5 py-0.5 object=
 -contain" data-pale-src=3D"/formats/dolby-cinema.svg" src=3D"blob:http://12=
-7.0.0.1:4321/0876da58-fb81-401c-996c-1a79144938ac"></div><p class=3D"mt-1 t=
+7.0.0.1:4321/c06f3eb9-f6ed-4716-8fcf-031de28ad9d6"></div><p class=3D"mt-1 t=
 ext-xs text-white/60">Signature Recliners =C2=B7 Reserved Seating =C2=B7 Cl=
 osed Caption =C2=B7 Audio Description</p><ul class=3D"mt-3 flex flex-wrap g=
 ap-3"><li class=3D"text-center"><a aria-label=3D"1:45pm Dolby Cinema" class=
@@ -407,15 +407,29 @@ t-center"><span class=3D"inline-flex flex-col leading-none text-[var(--c-re=
 d)]"><span class=3D"text-[22px] font-extrabold tracking-tight">REELVANE</sp=
 an><span class=3D"text-[9px] font-semibold tracking-[0.28em]">THEATRES</spa=
 n></span><p class=3D"mt-4 text-xs text-white/60">=C2=A9 2026 REELVANE. Loca=
-l academic demo.</p></div></div></footer></div>
+l academic demo.</p></div></div></footer><div class=3D"fixed inset-x-0 bott=
+om-0 z-[60] border-t border-white/10 bg-[#15181b]/95 px-4 py-3 backdrop-blu=
+r"><div class=3D"mx-auto flex max-w-[1200px] flex-col items-start gap-3 md:=
+flex-row md:items-center"><p class=3D"flex-1 text-xs leading-relaxed text-w=
+hite/90">We store cookies and similar data in this browser to remember your=
+ theatre, cart, and preferences for this local demo. Nothing is sent to a s=
+erver. Read the <a class=3D"text-[var(--c-link)] underline" href=3D"http://=
+127.0.0.1:4321/#/privacy-policy" data-discover=3D"true">Privacy Policy</a> =
+| <a class=3D"text-[var(--c-link)] underline" href=3D"http://127.0.0.1:4321=
+/#/terms-of-use" data-discover=3D"true">Terms and Conditions</a>.</p><butto=
+n type=3D"button" class=3D"rounded-full border border-white px-4 py-2 text-=
+sm">Manage Preferences</button><button type=3D"button" aria-label=3D"Dismis=
+s cookie notice"><svg viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"current=
+Color" stroke-width=3D"1.8" aria-hidden=3D"true" class=3D"h-5 w-5"><path d=
+=3D"M6 6l12 12M18 6L6 18"></path></svg></button></div></div></div>
  =20
 
 
 </body></html>
-------MultipartBoundary--nJgzi548OfjW66szP3jSjGcdzB8gsmsCPMYSI06dmq----
+------MultipartBoundary--hwHShBlOIQ2l2ts6LfKAViBst3Pdqqu4oIsIxT4coz----
 Content-Type: image/svg+xml
 Content-Transfer-Encoding: quoted-printable
-Content-Location: blob:http://127.0.0.1:4321/0876da58-fb81-401c-996c-1a79144938ac
+Content-Location: blob:http://127.0.0.1:4321/c06f3eb9-f6ed-4716-8fcf-031de28ad9d6
 
 <?xml version=3D"1.0" standalone=3D"no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
@@ -494,10 +508,10 @@ l107 3 39 95 c22 52 51 123 65 158 l26 62 303 0 303 0 41 -97 c22 -54 52 -125
 292 116 -292 115 -292 -112 -3z"/>
 </g>
 </svg>=0A
-------MultipartBoundary--nJgzi548OfjW66szP3jSjGcdzB8gsmsCPMYSI06dmq----
+------MultipartBoundary--hwHShBlOIQ2l2ts6LfKAViBst3Pdqqu4oIsIxT4coz----
 Content-Type: image/jpeg
 Content-Transfer-Encoding: base64
-Content-Location: blob:http://127.0.0.1:4321/22892d86-6a0b-4064-97d7-db60a9c0302d
+Content-Location: blob:http://127.0.0.1:4321/6bcc0b42-4c57-4dab-81f9-794553afec1f
 
 /9j/2wBDAAcHBwcHBwgJCQgLDAsMCxAPDg4PEBkSExITEhklFxsXFxsXJSEoIR4hKCE7LykpLztF
 Ojc6RVNKSlNpY2mJibj/2wBDAQcHBwcHBwgJCQgLDAsMCxAPDg4PEBkSExITEhklFxsXFxsXJSEo
@@ -2300,4 +2314,4 @@ QWzmbBgiCIO4iN3hinqIOxh+wvYUHAEoOPOAcylQFCjp1g2kHJGSOpiI4AqxjwZVrFbcgVgcZEem
 KHGfMU8ERa24U585l2DyPxEtbktLLLFXceYSxUYGD16mIhBxkmLjpDnA4h8/YB2/UBm1sCN5h8T/
 2Q==
 
-------MultipartBoundary--nJgzi548OfjW66szP3jSjGcdzB8gsmsCPMYSI06dmq------
+------MultipartBoundary--hwHShBlOIQ2l2ts6LfKAViBst3Pdqqu4oIsIxT4coz------

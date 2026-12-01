@@ -183,7 +183,14 @@ function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) 
   const previousCents = current ? quoteShow(current, seatCount) : order.totalCents;
   const preview = chosen && chosen.id !== baselineId ? nextCents - previousCents : 0;
   const difference = settledDiff ?? preview;
-  if (!open) return <button type="button" className="text-[var(--c-link)]" onClick={() => setOpen(true)}>Exchange</button>;
+  if (!open) {
+    return (
+      <span className="inline-flex flex-wrap items-center gap-3">
+        <button type="button" className="text-[var(--c-link)]" onClick={() => setOpen(true)}>Exchange</button>
+        {message ? <span role="alert">{message}</span> : null}
+      </span>
+    );
+  }
   return (
     <form className="mt-3 w-full space-y-2 text-sm" onSubmit={(event) => {
       event.preventDefault();
@@ -197,6 +204,7 @@ function ExchangePanel({ order, onDone }: { order: Order; onDone: () => void }) 
         const delta = total - previous;
         setSettledDiff(delta);
         setMessage(`Exchanged to ${label}. Price difference ${money(delta)}.`);
+        setOpen(false);
         onDone();
       }).catch((error: Error) => setMessage(error.message));
     }}>

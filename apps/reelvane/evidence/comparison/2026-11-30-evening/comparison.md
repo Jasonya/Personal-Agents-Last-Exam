@@ -87,50 +87,39 @@ Method is unchanged: both JPEGs are scaled to 1920×1080 with `fit: fill`, then 
 
 No page is at or below 5% on either number.
 
-| Page | Earlier full % | Full viewport % | Brand-masked % |
-| --- | ---: | ---: | ---: |
-| Home | 72.92 | 44.77 | 44.11 |
-| Movies | 28.89 | 29.99 | 29.37 |
-| Movie detail | 64.65 | 39.56 | 39.27 |
-| Theatres | 19.08 | 10.56 | 10.27 |
-| Theatre landing | 73.59 | 71.31 | 69.10 |
-| Showtimes index | — | 21.55 | 21.05 |
-| Showtimes board | 22.67 | 23.03 | 22.70 |
-| Seats | 21.29 | 24.00 | 23.92 |
-| Food | 56.34 | 46.58 | 44.59 |
-| Stubs | 62.89 | 53.57 | 50.22 |
+Latest pass, still none at or below 5%. The mask is only the header logo and the promo-bar wordmark. Title lines are not masked.
 
-The masked score ignores the rectangles below and counts every other mismatched pixel. Masking the logo and the brand words removes well under three points. It does not hide photography, prices, the seat drawing, or ordinary text.
+| Page | Previous full | Full viewport | Logo/wordmark masked |
+| --- | ---: | ---: | ---: |
+| Home | 44.77 | 40.50 | 40.23 |
+| Movies | 29.99 | 30.76 | 30.50 |
+| Movie detail | 39.56 | 40.83 | 40.56 |
+| Theatres | 10.56 | 11.38 | 11.11 |
+| Theatre landing | 71.31 | 67.07 | 66.81 |
+| Showtimes index | 21.55 | 22.43 | 21.95 |
+| Showtimes board | 23.03 | 23.11 | 22.76 |
+| Seats | 24.00 | 24.04 | 23.96 |
+| Food | 46.58 | 46.24 | 45.98 |
+| Stubs | 53.57 | 53.67 | 53.40 |
 
 ### Masked rectangles
 
-Coordinates are pixels in the 1920×1080 comparison frame (`x`, `y`, `width`, `height`). The same rectangles are applied to both sides.
-
-Shared on every page:
+Coordinates are pixels in the 1920×1080 comparison frame. The same two rectangles are applied on every page, on both sides. Nothing else is masked.
 
 | Name | x | y | width | height |
 | --- | ---: | ---: | ---: | ---: |
-| Header logo | 16 | 48 | 150 | 70 |
-| Promo-bar brand words | 760 | 8 | 280 | 36 |
-
-Added on the pages where the title itself swaps the brand:
-
-| Page | Name | x | y | width | height |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Home | Movies heading | 40 | 620 | 520 | 70 |
-| Movies | Movies heading | 40 | 200 | 560 | 80 |
-| Theatre landing | Theatre name | 40 | 280 | 700 | 80 |
-| Food | Food heading | 40 | 220 | 640 | 120 |
-| Stubs | Rewards lockup | 500 | 160 | 920 | 180 |
+| Header logo | 16 | 48 | 160 | 72 |
+| Promo-bar wordmark | 780 | 6 | 260 | 36 |
 
 ### Why 5% is not reached
 
-The evening MHTML names the face Gordita and points at `/fonts/Gordita *.woff2`. Those font files are not in the MHTML parts and are not in this package. The page uses Outfit. At threshold 0.1 every glyph edge counts, so a text page stays above 5% even when the words and columns match. The theatre directory is the counterexample: the four columns now start Albany, GA / East Brunswick / Madison / Rockaway, the same names as the evening photo, and that page is still 10.56% full and 10.27% masked.
+The evening MHTML names Gordita and points at `/fonts/Gordita *.woff2`. Those files are not embedded and are not in this package. The page now falls back to Helvetica / Arial / Nimbus Sans, with the headline tracking from the MHTML (`-0.03em` on the heavy titles, `-0.01em` on the body). That is closer to Gordita than Outfit, and it is still a different face. At threshold 0.1 the glyph edges alone keep a text page above 5%. The theatre directory is the counterexample: the columns match the evening names, and the page is still 11.38% full and 11.11% masked.
 
 The other gaps are content, not the logo:
 
 - Home, movie detail, food, and stubs use catalogue photographs. They are not the same raster as the evening JPEG after `object-fit` and after the reference is scaled from 1600×900 back to 1920×1080. The heatmaps show those photo regions solid red.
-- The theatre landing exterior is an original drawing. The evening photo is the real building. Copying that photograph out of the reference JPEG is not how this page is built.
+- The theatre landing hero is the evening content photograph with the red blade and window wordmarks painted out as flat facade blocks, not a blur of the letters. The crop, the blocks, and the text overlay still disagree with the evening framing, so the heatmap stays red across the hero. The page moved from 71.31% to 67.07%.
+- The food hero no longer shows the tub wordmark. The priority-lane sign is cropped out of the concessions card. The bundle card is a generated snack drawing with no lettering. Those replacements are why the food number did not fall with the layout work.
 - The seat map is the generated recliner drawing. Showtimes and prices are the generated tariff, not the prices printed on the evening board.
 - The cookie bar is our own notice. The evening page uses the Osano paragraph, so the bottom strip does not match.
 - Movies, the showtimes board, and seats moved up by about a point. The header is shorter and the cookie bar is in the frame. That is a real regression against the earlier full-viewport number, not a measurement change.

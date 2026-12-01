@@ -1,16 +1,16 @@
 From: <Saved by Blink>
 Snapshot-Content-Location: http://127.0.0.1:4321/#/movie-theatres
 Subject: Find a Theatre | REELVANE
-Date: Tue, 01 Dec 2026 07:00:45 GMT
+Date: Tue, 01 Dec 2026 07:24:31 GMT
 MIME-Version: 1.0
 Content-Type: multipart/related;
 	type="text/html";
-	boundary="----MultipartBoundary--0iRDuhDXuFQ50EZC2CjvDaMYh79rBIu7v1VHJU9p0V----"
+	boundary="----MultipartBoundary--tHj4hK2IaX9XsL5Lr7IGEUZJpHaOWS6kIRwfQ4fFKV----"
 
 
-------MultipartBoundary--0iRDuhDXuFQ50EZC2CjvDaMYh79rBIu7v1VHJU9p0V----
+------MultipartBoundary--tHj4hK2IaX9XsL5Lr7IGEUZJpHaOWS6kIRwfQ4fFKV----
 Content-Type: text/html
-Content-ID: <frame-5FAC0D12959B44CAC477A68E6D182F79@mhtml.blink>
+Content-ID: <frame-9B15C5CF6FB7B3BFD17E83B72436557B@mhtml.blink>
 Content-Transfer-Encoding: quoted-printable
 Content-Location: http://127.0.0.1:4321/#/movie-theatres
 
@@ -25,8 +25,8 @@ text/html; charset=3DUTF-8">
   <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
 1">
   <title>Find a Theatre | REELVANE</title>
-  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4321/373c8fe4-83e5-4eab-=
-a5aa-101cb1961ad1">
+  <link rel=3D"icon" href=3D"blob:http://127.0.0.1:4321/58280909-f102-4edc-=
+8eed-3cabeac397f2">
 </head>
 <body>
   <div id=3D"root"><a href=3D"http://127.0.0.1:4321/#content" class=3D"skip=
@@ -653,9 +653,24 @@ der-white/10 pt-8 text-center"><span class=3D"inline-flex flex-col leading-=
 none text-[var(--c-red)]"><span class=3D"text-[22px] font-extrabold trackin=
 g-tight">REELVANE</span><span class=3D"text-[9px] font-semibold tracking-[0=
 .28em]">THEATRES</span></span><p class=3D"mt-4 text-xs text-white/60">=C2=
-=A9 2026 REELVANE. Local academic demo.</p></div></div></footer></div>
+=A9 2026 REELVANE. Local academic demo.</p></div></div></footer><div class=
+=3D"fixed inset-x-0 bottom-0 z-[60] border-t border-white/10 bg-[#15181b]/9=
+5 px-4 py-3 backdrop-blur"><div class=3D"mx-auto flex max-w-[1200px] flex-c=
+ol items-start gap-3 md:flex-row md:items-center"><p class=3D"flex-1 text-x=
+s leading-relaxed text-white/90">We store cookies and similar data in this =
+browser to remember your theatre, cart, and preferences for this local demo=
+. Nothing is sent to a server. Read the <a class=3D"text-[var(--c-link)] un=
+derline" href=3D"http://127.0.0.1:4321/#/privacy-policy" data-discover=3D"t=
+rue">Privacy Policy</a> | <a class=3D"text-[var(--c-link)] underline" href=
+=3D"http://127.0.0.1:4321/#/terms-of-use" data-discover=3D"true">Terms and =
+Conditions</a>.</p><button type=3D"button" class=3D"rounded-full border bor=
+der-white px-4 py-2 text-sm">Manage Preferences</button><button type=3D"but=
+ton" aria-label=3D"Dismiss cookie notice"><svg viewBox=3D"0 0 24 24" fill=
+=3D"none" stroke=3D"currentColor" stroke-width=3D"1.8" aria-hidden=3D"true"=
+ class=3D"h-5 w-5"><path d=3D"M6 6l12 12M18 6L6 18"></path></svg></button><=
+/div></div></div>
  =20
 
 
 </body></html>
-------MultipartBoundary--0iRDuhDXuFQ50EZC2CjvDaMYh79rBIu7v1VHJU9p0V------
+------MultipartBoundary--tHj4hK2IaX9XsL5Lr7IGEUZJpHaOWS6kIRwfQ4fFKV------

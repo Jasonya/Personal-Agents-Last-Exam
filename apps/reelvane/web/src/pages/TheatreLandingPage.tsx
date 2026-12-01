@@ -19,12 +19,23 @@ export function TheatreLandingPage() {
       </div>
     );
   }
-  const playing = movies.filter((movie) => movie.status === "now-playing").slice(0, 8);
+  const lead = ["72478", "79564", "84204", "77249", "85176", "82739", "83726", "81938"];
+  const playing = movies
+    .filter((movie) => movie.status === "now-playing")
+    .slice()
+    .sort((a, b) => {
+      const rank = (id: string) => {
+        const index = lead.indexOf(id);
+        return index < 0 ? lead.length : index;
+      };
+      return rank(a.id) - rank(b.id);
+    })
+    .slice(0, 8);
   return (
     <div>
-      <section className="relative flex h-[420px] items-center overflow-hidden">
-        <img src="/amc/generated/theatre-exterior.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-black/10" />
+      <section className="relative flex h-[500px] items-center overflow-hidden">
+        <img src="/amc/generated/theatre-exterior.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-[center_42%]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/35 to-transparent" />
         <div className="relative mx-auto w-full max-w-[1248px] px-4">
           <p className="max-w-xl text-xs text-white/80">Reserved seating · recliner auditoriums · {market.name}, {market.stateCode}</p>
           <h1 className="mt-2 text-4xl font-black tracking-[-0.03em] md:text-5xl">{theatreTitle(theatre.name)}</h1>
