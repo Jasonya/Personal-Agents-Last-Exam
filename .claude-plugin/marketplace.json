@@ -11,7 +11,7 @@
       "name": "pale-env",
       "source": "./skills/env",
       "description": "Skills for the Environment Track: designing, building, testing and reviewing App environments.",
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
     {
       "name": "pale-task",

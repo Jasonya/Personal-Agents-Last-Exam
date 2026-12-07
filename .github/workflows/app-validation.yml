@@ -117,3 +117,36 @@ jobs:
           name: business-web-acceptance
           path: .artifacts/web/
           include-hidden-files: true
+
+  lyra-reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            examples/apps/lyra/package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npm ci --ignore-scripts --prefix examples/apps/lyra
+      - run: npm run build --prefix examples/apps/lyra
+      - name: Verify committed GUI and Core artifacts match source
+        run: |
+          git diff --exit-code -- examples/apps/lyra/dist examples/apps/lyra/domain/catalog.cjs examples/apps/lyra/build-manifest.json
+          test -z "$(git ls-files --others --exclude-standard -- examples/apps/lyra/dist examples/apps/lyra/domain/catalog.cjs examples/apps/lyra/build-manifest.json)"
+      - run: npm test --prefix examples/apps/lyra
+      - run: npm run test:bridge --prefix examples/apps/lyra
+      - run: npx playwright install --with-deps chromium
+      - run: node examples/apps/lyra/tests/browser.cjs
+      - name: Save Lyra browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lyra-reference-browser
+          path: .artifacts/lyra/
+          include-hidden-files: true

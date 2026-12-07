@@ -1,0 +1,26 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "lyra-assets",
+  "app_id": "lyra",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "lyra-logo",
+      "scope": {"level": "package", "app_id": "lyra"},
+      "roles": ["ui.logo"],
+      "subjects": [],
+      "mime_type": "image/png",
+      "availability": {"status": "ready"},
+      "storage": {"adapter": "storage.file", "path": "assets/ui/logo.png", "packaging": "bundled"},
+      "integrity": {"bytes": 149, "sha256": "a3321ee2b3dce9eb1ea7578107b3639849bc5656dd985502bd598c393b26817c"},
+      "provenance": {"dataset_id": "lyra-minimal", "source_ids": ["ui-generated"]},
+      "publication": "public",
+      "access": {"audience": ["reviewer"], "rule": "app_surface"},
+      "presentation": {"alt_text": "Lyra header mark"},
+      "media": {"image": {"width": 64, "height": 64}},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

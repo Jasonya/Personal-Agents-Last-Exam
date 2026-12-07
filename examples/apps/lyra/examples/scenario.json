@@ -1,0 +1,9 @@
+{
+  "event_id": "lyra-hexed-adjust-01",
+  "at": "2026-12-01T18:10:00-08:00",
+  "operation": "lyra.showing.adjust",
+  "payload": {
+    "id": "burbank-16~72478~dolby~20261203~1345",
+    "seats_open": 5
+  }
+}

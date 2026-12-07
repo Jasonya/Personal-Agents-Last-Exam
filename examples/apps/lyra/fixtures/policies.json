@@ -1,0 +1,31 @@
+{
+  "scenario": {
+    "allow": [
+      "lyra.movies.list",
+      "lyra.movies.get",
+      "lyra.showtimes.list",
+      "lyra.showtimes.get",
+      "lyra.shopping.get",
+      "lyra.checkout.quote"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "lyra.movies.list",
+      "lyra.movies.get",
+      "lyra.showtimes.list",
+      "lyra.showtimes.get",
+      "lyra.shopping.get",
+      "lyra.shopping.update",
+      "lyra.account.join",
+      "lyra.account.sign_in",
+      "lyra.account.sign_out",
+      "lyra.checkout.quote",
+      "lyra.holds.create",
+      "lyra.checkout.confirm",
+      "lyra.checkout.purchase"
+    ],
+    "constraints": {}
+  }
+}

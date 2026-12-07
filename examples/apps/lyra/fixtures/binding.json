@@ -1,0 +1,5 @@
+{
+  "people": [{"person_id": "person-ada", "name": "Ada Lang"}],
+  "accounts": [{"app_id": "lyra", "account_id": "lyra-ada", "owner_person_id": "person-ada"}],
+  "objects": {}
+}

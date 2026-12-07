@@ -24,6 +24,7 @@
       "apps/"
     ],
     "task": [
+      "lifepacks/",
       "tasks/"
     ]
   },

@@ -1,0 +1,4591 @@
+[
+  {
+    "name": "lyra.movies.list",
+    "description": "Browse the same cinema catalog shown on the website.",
+    "read_only": true,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": []
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "movies": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "movies"
+      ]
+    },
+    "scope": "lyra.movies.list",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.movies.get",
+    "description": "Read a movie by its website ID.",
+    "read_only": true,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "movie": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "movie"
+      ]
+    },
+    "scope": "lyra.movies.get",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.showtimes.list",
+    "description": "List stable showtimes and current seat availability. Default date is Core virtual today in UTC-08:00.",
+    "read_only": true,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "movie_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "theatre_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "format": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "required": []
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "showtimes": {
+          "type": "array",
+          "maxItems": 5000,
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "showtimes"
+      ]
+    },
+    "scope": "lyra.showtimes.list",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.showtimes.get",
+    "description": "Read a showtime and the exact seats currently available.",
+    "read_only": true,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "showtime": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "showtime"
+      ]
+    },
+    "scope": "lyra.showtimes.get",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.shopping.get",
+    "description": "Read shopping state, orders, seat reservations and Core virtual time for the current run.",
+    "read_only": true,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {},
+      "required": []
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "shopping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "currentTheatreId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "favorites": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "user": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "firstName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "lastName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "email": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200,
+                      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+                    }
+                  },
+                  "required": [
+                    "firstName",
+                    "lastName",
+                    "email"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cart": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "showtimeId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "seats": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 20
+                      }
+                    },
+                    "tickets": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "adult": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "child": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "senior": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        }
+                      },
+                      "required": [
+                        "adult",
+                        "child",
+                        "senior"
+                      ]
+                    },
+                    "food": {
+                      "type": "array",
+                      "maxItems": 40,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "itemId": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "qty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 20
+                          }
+                        },
+                        "required": [
+                          "itemId",
+                          "qty"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "showtimeId",
+                    "seats",
+                    "tickets",
+                    "food"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "promoDismissed": {
+              "type": "boolean"
+            },
+            "cookieDismissed": {
+              "type": "boolean"
+            },
+            "cookiePrefs": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "analytics": {
+                  "type": "boolean"
+                },
+                "marketing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "analytics",
+                "marketing"
+              ]
+            }
+          },
+          "required": [
+            "currentTheatreId",
+            "favorites",
+            "user",
+            "cart",
+            "promoDismissed",
+            "cookieDismissed",
+            "cookiePrefs"
+          ]
+        },
+        "orders": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "createdAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "email": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+              },
+              "showtimeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "movieTitle": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "theatreName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "startsAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "formatName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "seats": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                }
+              },
+              "tickets": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "adult": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "child": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "senior": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  }
+                },
+                "required": [
+                  "adult",
+                  "child",
+                  "senior"
+                ]
+              },
+              "food": {
+                "type": "array",
+                "maxItems": 40,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "itemId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "qty": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "priceCents": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "itemId",
+                    "name",
+                    "qty",
+                    "priceCents"
+                  ]
+                }
+              },
+              "ticketCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "feeCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "foodCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "taxCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "totalCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              }
+            },
+            "required": [
+              "id",
+              "createdAt",
+              "email",
+              "showtimeId",
+              "movieTitle",
+              "theatreName",
+              "startsAt",
+              "formatName",
+              "seats",
+              "tickets",
+              "food",
+              "ticketCents",
+              "feeCents",
+              "foodCents",
+              "taxCents",
+              "totalCents"
+            ]
+          }
+        },
+        "virtual_now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "format": "date-time"
+        },
+        "reservations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "maxItems": 500,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20
+            }
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "shopping",
+        "orders",
+        "virtual_now",
+        "reservations"
+      ]
+    },
+    "scope": "lyra.shopping.get",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.shopping.update",
+    "description": "Save a shopping cart or preferences in the current run.",
+    "read_only": false,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "patch": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "currentTheatreId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "favorites": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "cart": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "showtimeId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "seats": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 20
+                      }
+                    },
+                    "tickets": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "adult": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "child": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "senior": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        }
+                      },
+                      "required": [
+                        "adult",
+                        "child",
+                        "senior"
+                      ]
+                    },
+                    "food": {
+                      "type": "array",
+                      "maxItems": 40,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "itemId": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "qty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 20
+                          }
+                        },
+                        "required": [
+                          "itemId",
+                          "qty"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "showtimeId",
+                    "seats",
+                    "tickets",
+                    "food"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "promoDismissed": {
+              "type": "boolean"
+            },
+            "cookieDismissed": {
+              "type": "boolean"
+            },
+            "cookiePrefs": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "analytics": {
+                  "type": "boolean"
+                },
+                "marketing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "analytics",
+                "marketing"
+              ]
+            }
+          },
+          "required": []
+        },
+        "expected_version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "patch",
+        "expected_version",
+        "request_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "shopping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "currentTheatreId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "favorites": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "user": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "firstName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "lastName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "email": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200,
+                      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+                    }
+                  },
+                  "required": [
+                    "firstName",
+                    "lastName",
+                    "email"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cart": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "showtimeId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "seats": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 20
+                      }
+                    },
+                    "tickets": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "adult": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "child": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "senior": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        }
+                      },
+                      "required": [
+                        "adult",
+                        "child",
+                        "senior"
+                      ]
+                    },
+                    "food": {
+                      "type": "array",
+                      "maxItems": 40,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "itemId": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "qty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 20
+                          }
+                        },
+                        "required": [
+                          "itemId",
+                          "qty"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "showtimeId",
+                    "seats",
+                    "tickets",
+                    "food"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "promoDismissed": {
+              "type": "boolean"
+            },
+            "cookieDismissed": {
+              "type": "boolean"
+            },
+            "cookiePrefs": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "analytics": {
+                  "type": "boolean"
+                },
+                "marketing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "analytics",
+                "marketing"
+              ]
+            }
+          },
+          "required": [
+            "currentTheatreId",
+            "favorites",
+            "user",
+            "cart",
+            "promoDismissed",
+            "cookieDismissed",
+            "cookiePrefs"
+          ]
+        },
+        "orders": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "createdAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "email": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+              },
+              "showtimeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "movieTitle": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "theatreName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "startsAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "formatName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "seats": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                }
+              },
+              "tickets": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "adult": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "child": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "senior": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  }
+                },
+                "required": [
+                  "adult",
+                  "child",
+                  "senior"
+                ]
+              },
+              "food": {
+                "type": "array",
+                "maxItems": 40,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "itemId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "qty": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "priceCents": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "itemId",
+                    "name",
+                    "qty",
+                    "priceCents"
+                  ]
+                }
+              },
+              "ticketCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "feeCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "foodCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "taxCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "totalCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              }
+            },
+            "required": [
+              "id",
+              "createdAt",
+              "email",
+              "showtimeId",
+              "movieTitle",
+              "theatreName",
+              "startsAt",
+              "formatName",
+              "seats",
+              "tickets",
+              "food",
+              "ticketCents",
+              "feeCents",
+              "foodCents",
+              "taxCents",
+              "totalCents"
+            ]
+          }
+        },
+        "virtual_now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "format": "date-time"
+        },
+        "reservations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "maxItems": 500,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20
+            }
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "shopping",
+        "orders",
+        "virtual_now",
+        "reservations"
+      ]
+    },
+    "scope": "lyra.shopping.update",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.account.join",
+    "description": "Create and sign in a local demo account in this run. Use a test password.",
+    "read_only": false,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "firstName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "lastName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "email": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+        },
+        "password": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "expected_version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "firstName",
+        "lastName",
+        "email",
+        "password",
+        "expected_version",
+        "request_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "shopping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "currentTheatreId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "favorites": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "user": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "firstName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "lastName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "email": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200,
+                      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+                    }
+                  },
+                  "required": [
+                    "firstName",
+                    "lastName",
+                    "email"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cart": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "showtimeId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "seats": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 20
+                      }
+                    },
+                    "tickets": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "adult": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "child": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "senior": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        }
+                      },
+                      "required": [
+                        "adult",
+                        "child",
+                        "senior"
+                      ]
+                    },
+                    "food": {
+                      "type": "array",
+                      "maxItems": 40,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "itemId": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "qty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 20
+                          }
+                        },
+                        "required": [
+                          "itemId",
+                          "qty"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "showtimeId",
+                    "seats",
+                    "tickets",
+                    "food"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "promoDismissed": {
+              "type": "boolean"
+            },
+            "cookieDismissed": {
+              "type": "boolean"
+            },
+            "cookiePrefs": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "analytics": {
+                  "type": "boolean"
+                },
+                "marketing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "analytics",
+                "marketing"
+              ]
+            }
+          },
+          "required": [
+            "currentTheatreId",
+            "favorites",
+            "user",
+            "cart",
+            "promoDismissed",
+            "cookieDismissed",
+            "cookiePrefs"
+          ]
+        },
+        "orders": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "createdAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "email": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+              },
+              "showtimeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "movieTitle": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "theatreName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "startsAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "formatName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "seats": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                }
+              },
+              "tickets": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "adult": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "child": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "senior": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  }
+                },
+                "required": [
+                  "adult",
+                  "child",
+                  "senior"
+                ]
+              },
+              "food": {
+                "type": "array",
+                "maxItems": 40,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "itemId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "qty": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "priceCents": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "itemId",
+                    "name",
+                    "qty",
+                    "priceCents"
+                  ]
+                }
+              },
+              "ticketCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "feeCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "foodCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "taxCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "totalCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              }
+            },
+            "required": [
+              "id",
+              "createdAt",
+              "email",
+              "showtimeId",
+              "movieTitle",
+              "theatreName",
+              "startsAt",
+              "formatName",
+              "seats",
+              "tickets",
+              "food",
+              "ticketCents",
+              "feeCents",
+              "foodCents",
+              "taxCents",
+              "totalCents"
+            ]
+          }
+        },
+        "virtual_now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "format": "date-time"
+        },
+        "reservations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "maxItems": 500,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20
+            }
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "shopping",
+        "orders",
+        "virtual_now",
+        "reservations"
+      ]
+    },
+    "scope": "lyra.account.join",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.account.sign_in",
+    "description": "Sign in a local demo account in this run.",
+    "read_only": false,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "email": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+        },
+        "password": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "expected_version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "email",
+        "password",
+        "expected_version",
+        "request_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "shopping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "currentTheatreId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "favorites": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "user": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "firstName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "lastName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "email": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200,
+                      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+                    }
+                  },
+                  "required": [
+                    "firstName",
+                    "lastName",
+                    "email"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cart": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "showtimeId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "seats": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 20
+                      }
+                    },
+                    "tickets": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "adult": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "child": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "senior": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        }
+                      },
+                      "required": [
+                        "adult",
+                        "child",
+                        "senior"
+                      ]
+                    },
+                    "food": {
+                      "type": "array",
+                      "maxItems": 40,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "itemId": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "qty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 20
+                          }
+                        },
+                        "required": [
+                          "itemId",
+                          "qty"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "showtimeId",
+                    "seats",
+                    "tickets",
+                    "food"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "promoDismissed": {
+              "type": "boolean"
+            },
+            "cookieDismissed": {
+              "type": "boolean"
+            },
+            "cookiePrefs": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "analytics": {
+                  "type": "boolean"
+                },
+                "marketing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "analytics",
+                "marketing"
+              ]
+            }
+          },
+          "required": [
+            "currentTheatreId",
+            "favorites",
+            "user",
+            "cart",
+            "promoDismissed",
+            "cookieDismissed",
+            "cookiePrefs"
+          ]
+        },
+        "orders": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "createdAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "email": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+              },
+              "showtimeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "movieTitle": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "theatreName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "startsAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "formatName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "seats": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                }
+              },
+              "tickets": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "adult": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "child": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "senior": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  }
+                },
+                "required": [
+                  "adult",
+                  "child",
+                  "senior"
+                ]
+              },
+              "food": {
+                "type": "array",
+                "maxItems": 40,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "itemId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "qty": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "priceCents": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "itemId",
+                    "name",
+                    "qty",
+                    "priceCents"
+                  ]
+                }
+              },
+              "ticketCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "feeCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "foodCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "taxCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "totalCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              }
+            },
+            "required": [
+              "id",
+              "createdAt",
+              "email",
+              "showtimeId",
+              "movieTitle",
+              "theatreName",
+              "startsAt",
+              "formatName",
+              "seats",
+              "tickets",
+              "food",
+              "ticketCents",
+              "feeCents",
+              "foodCents",
+              "taxCents",
+              "totalCents"
+            ]
+          }
+        },
+        "virtual_now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "format": "date-time"
+        },
+        "reservations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "maxItems": 500,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20
+            }
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "shopping",
+        "orders",
+        "virtual_now",
+        "reservations"
+      ]
+    },
+    "scope": "lyra.account.sign_in",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.account.sign_out",
+    "description": "Sign out of the current local demo account.",
+    "read_only": false,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "expected_version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "expected_version",
+        "request_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "shopping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "currentTheatreId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "favorites": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "user": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "firstName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "lastName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "email": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200,
+                      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+                    }
+                  },
+                  "required": [
+                    "firstName",
+                    "lastName",
+                    "email"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cart": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "showtimeId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "seats": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 20
+                      }
+                    },
+                    "tickets": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "adult": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "child": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "senior": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        }
+                      },
+                      "required": [
+                        "adult",
+                        "child",
+                        "senior"
+                      ]
+                    },
+                    "food": {
+                      "type": "array",
+                      "maxItems": 40,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "itemId": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "qty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 20
+                          }
+                        },
+                        "required": [
+                          "itemId",
+                          "qty"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "showtimeId",
+                    "seats",
+                    "tickets",
+                    "food"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "promoDismissed": {
+              "type": "boolean"
+            },
+            "cookieDismissed": {
+              "type": "boolean"
+            },
+            "cookiePrefs": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "analytics": {
+                  "type": "boolean"
+                },
+                "marketing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "analytics",
+                "marketing"
+              ]
+            }
+          },
+          "required": [
+            "currentTheatreId",
+            "favorites",
+            "user",
+            "cart",
+            "promoDismissed",
+            "cookieDismissed",
+            "cookiePrefs"
+          ]
+        },
+        "orders": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "createdAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "email": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+              },
+              "showtimeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "movieTitle": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "theatreName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "startsAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "formatName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "seats": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                }
+              },
+              "tickets": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "adult": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "child": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "senior": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  }
+                },
+                "required": [
+                  "adult",
+                  "child",
+                  "senior"
+                ]
+              },
+              "food": {
+                "type": "array",
+                "maxItems": 40,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "itemId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "qty": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "priceCents": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "itemId",
+                    "name",
+                    "qty",
+                    "priceCents"
+                  ]
+                }
+              },
+              "ticketCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "feeCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "foodCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "taxCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "totalCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              }
+            },
+            "required": [
+              "id",
+              "createdAt",
+              "email",
+              "showtimeId",
+              "movieTitle",
+              "theatreName",
+              "startsAt",
+              "formatName",
+              "seats",
+              "tickets",
+              "food",
+              "ticketCents",
+              "feeCents",
+              "foodCents",
+              "taxCents",
+              "totalCents"
+            ]
+          }
+        },
+        "virtual_now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "format": "date-time"
+        },
+        "reservations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "maxItems": 500,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20
+            }
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "shopping",
+        "orders",
+        "virtual_now",
+        "reservations"
+      ]
+    },
+    "scope": "lyra.account.sign_out",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.checkout.quote",
+    "description": "Quote tickets, per-theatre food prices, fees and tax.",
+    "read_only": true,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cart": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "showtimeId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "seats": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 20
+              }
+            },
+            "tickets": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "adult": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                },
+                "child": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                },
+                "senior": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                }
+              },
+              "required": [
+                "adult",
+                "child",
+                "senior"
+              ]
+            },
+            "food": {
+              "type": "array",
+              "maxItems": 40,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "itemId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "qty": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20
+                  }
+                },
+                "required": [
+                  "itemId",
+                  "qty"
+                ]
+              }
+            }
+          },
+          "required": [
+            "showtimeId",
+            "seats",
+            "tickets",
+            "food"
+          ]
+        }
+      },
+      "required": [
+        "cart"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "showtime_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "unit": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "adult": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "child": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "senior": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            }
+          },
+          "required": [
+            "adult",
+            "child",
+            "senior"
+          ]
+        },
+        "ticketCents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000000
+        },
+        "feeCents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000000
+        },
+        "foodCents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000000
+        },
+        "taxCents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000000
+        },
+        "totalCents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000000
+        },
+        "foodLines": {
+          "type": "array",
+          "maxItems": 40,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "itemId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "qty": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 20
+              },
+              "priceCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000
+              }
+            },
+            "required": [
+              "itemId",
+              "name",
+              "qty",
+              "priceCents"
+            ]
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "showtime_id",
+        "unit",
+        "ticketCents",
+        "feeCents",
+        "foodCents",
+        "taxCents",
+        "totalCents",
+        "foodLines"
+      ]
+    },
+    "scope": "lyra.checkout.quote",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.holds.create",
+    "description": "Reserve the selected seats atomically at Core virtual time.",
+    "read_only": false,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cart": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "showtimeId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "seats": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 20
+              }
+            },
+            "tickets": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "adult": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                },
+                "child": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                },
+                "senior": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                }
+              },
+              "required": [
+                "adult",
+                "child",
+                "senior"
+              ]
+            },
+            "food": {
+              "type": "array",
+              "maxItems": 40,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "itemId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "qty": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20
+                  }
+                },
+                "required": [
+                  "itemId",
+                  "qty"
+                ]
+              }
+            }
+          },
+          "required": [
+            "showtimeId",
+            "seats",
+            "tickets",
+            "food"
+          ]
+        },
+        "expected_version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "cart",
+        "expected_version",
+        "request_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "hold": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "showtime_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "seats": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 8
+            },
+            "seat_ids": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 20
+              }
+            },
+            "amount_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "status": {
+              "enum": [
+                "held",
+                "purchased",
+                "released"
+              ]
+            },
+            "created_at": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "format": "date-time"
+            },
+            "cart": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "showtimeId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                "seats": {
+                  "type": "array",
+                  "maxItems": 8,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 20
+                  }
+                },
+                "tickets": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "adult": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 8
+                    },
+                    "child": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 8
+                    },
+                    "senior": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 8
+                    }
+                  },
+                  "required": [
+                    "adult",
+                    "child",
+                    "senior"
+                  ]
+                },
+                "food": {
+                  "type": "array",
+                  "maxItems": 40,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "itemId": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200
+                      },
+                      "qty": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 20
+                      }
+                    },
+                    "required": [
+                      "itemId",
+                      "qty"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "showtimeId",
+                "seats",
+                "tickets",
+                "food"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "showtime_id",
+            "seats",
+            "seat_ids",
+            "amount_cents",
+            "status",
+            "created_at",
+            "cart"
+          ]
+        },
+        "amount_cents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000000
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id",
+        "hold",
+        "amount_cents"
+      ]
+    },
+    "scope": "lyra.holds.create",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.checkout.confirm",
+    "description": "Purchase a held cart and persist a website-visible order. No real payment.",
+    "read_only": false,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "email": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+        },
+        "expected_version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "id",
+        "email",
+        "expected_version",
+        "request_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "hold": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "showtime_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "seats": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 8
+            },
+            "seat_ids": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 20
+              }
+            },
+            "amount_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "status": {
+              "enum": [
+                "held",
+                "purchased",
+                "released"
+              ]
+            },
+            "created_at": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "format": "date-time"
+            },
+            "cart": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "showtimeId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                "seats": {
+                  "type": "array",
+                  "maxItems": 8,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 20
+                  }
+                },
+                "tickets": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "adult": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 8
+                    },
+                    "child": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 8
+                    },
+                    "senior": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 8
+                    }
+                  },
+                  "required": [
+                    "adult",
+                    "child",
+                    "senior"
+                  ]
+                },
+                "food": {
+                  "type": "array",
+                  "maxItems": 40,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "itemId": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200
+                      },
+                      "qty": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 20
+                      }
+                    },
+                    "required": [
+                      "itemId",
+                      "qty"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "showtimeId",
+                "seats",
+                "tickets",
+                "food"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "showtime_id",
+            "seats",
+            "seat_ids",
+            "amount_cents",
+            "status",
+            "created_at",
+            "cart"
+          ]
+        },
+        "order": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "createdAt": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "format": "date-time"
+            },
+            "email": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+            },
+            "showtimeId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "movieTitle": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "theatreName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "startsAt": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "format": "date-time"
+            },
+            "formatName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "seats": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 20
+              }
+            },
+            "tickets": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "adult": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                },
+                "child": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                },
+                "senior": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                }
+              },
+              "required": [
+                "adult",
+                "child",
+                "senior"
+              ]
+            },
+            "food": {
+              "type": "array",
+              "maxItems": 40,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "itemId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "qty": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20
+                  },
+                  "priceCents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000
+                  }
+                },
+                "required": [
+                  "itemId",
+                  "name",
+                  "qty",
+                  "priceCents"
+                ]
+              }
+            },
+            "ticketCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "feeCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "foodCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "taxCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "totalCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            }
+          },
+          "required": [
+            "id",
+            "createdAt",
+            "email",
+            "showtimeId",
+            "movieTitle",
+            "theatreName",
+            "startsAt",
+            "formatName",
+            "seats",
+            "tickets",
+            "food",
+            "ticketCents",
+            "feeCents",
+            "foodCents",
+            "taxCents",
+            "totalCents"
+          ]
+        },
+        "shopping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "currentTheatreId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "favorites": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "user": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "firstName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "lastName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "email": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200,
+                      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+                    }
+                  },
+                  "required": [
+                    "firstName",
+                    "lastName",
+                    "email"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cart": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "showtimeId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "seats": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 20
+                      }
+                    },
+                    "tickets": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "adult": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "child": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "senior": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        }
+                      },
+                      "required": [
+                        "adult",
+                        "child",
+                        "senior"
+                      ]
+                    },
+                    "food": {
+                      "type": "array",
+                      "maxItems": 40,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "itemId": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "qty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 20
+                          }
+                        },
+                        "required": [
+                          "itemId",
+                          "qty"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "showtimeId",
+                    "seats",
+                    "tickets",
+                    "food"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "promoDismissed": {
+              "type": "boolean"
+            },
+            "cookieDismissed": {
+              "type": "boolean"
+            },
+            "cookiePrefs": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "analytics": {
+                  "type": "boolean"
+                },
+                "marketing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "analytics",
+                "marketing"
+              ]
+            }
+          },
+          "required": [
+            "currentTheatreId",
+            "favorites",
+            "user",
+            "cart",
+            "promoDismissed",
+            "cookieDismissed",
+            "cookiePrefs"
+          ]
+        },
+        "orders": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "createdAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "email": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+              },
+              "showtimeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "movieTitle": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "theatreName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "startsAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "formatName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "seats": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                }
+              },
+              "tickets": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "adult": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "child": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "senior": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  }
+                },
+                "required": [
+                  "adult",
+                  "child",
+                  "senior"
+                ]
+              },
+              "food": {
+                "type": "array",
+                "maxItems": 40,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "itemId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "qty": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "priceCents": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "itemId",
+                    "name",
+                    "qty",
+                    "priceCents"
+                  ]
+                }
+              },
+              "ticketCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "feeCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "foodCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "taxCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "totalCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              }
+            },
+            "required": [
+              "id",
+              "createdAt",
+              "email",
+              "showtimeId",
+              "movieTitle",
+              "theatreName",
+              "startsAt",
+              "formatName",
+              "seats",
+              "tickets",
+              "food",
+              "ticketCents",
+              "feeCents",
+              "foodCents",
+              "taxCents",
+              "totalCents"
+            ]
+          }
+        },
+        "virtual_now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "format": "date-time"
+        },
+        "reservations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "maxItems": 500,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20
+            }
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id",
+        "hold",
+        "order",
+        "shopping",
+        "orders",
+        "virtual_now",
+        "reservations"
+      ]
+    },
+    "scope": "lyra.checkout.confirm",
+    "resource_target": "current cinema run"
+  },
+  {
+    "name": "lyra.checkout.purchase",
+    "description": "Atomically purchase the saved cart and persist an order. No real payment.",
+    "read_only": false,
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "email": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+        },
+        "expected_version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "email",
+        "expected_version",
+        "request_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "committed",
+            "ready"
+          ]
+        },
+        "app_id": {
+          "const": "lyra"
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 999999999
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "order": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "createdAt": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "format": "date-time"
+            },
+            "email": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+            },
+            "showtimeId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "movieTitle": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "theatreName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "startsAt": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "format": "date-time"
+            },
+            "formatName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "seats": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 20
+              }
+            },
+            "tickets": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "adult": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                },
+                "child": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                },
+                "senior": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 8
+                }
+              },
+              "required": [
+                "adult",
+                "child",
+                "senior"
+              ]
+            },
+            "food": {
+              "type": "array",
+              "maxItems": 40,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "itemId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "qty": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20
+                  },
+                  "priceCents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000
+                  }
+                },
+                "required": [
+                  "itemId",
+                  "name",
+                  "qty",
+                  "priceCents"
+                ]
+              }
+            },
+            "ticketCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "feeCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "foodCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "taxCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            },
+            "totalCents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5000000
+            }
+          },
+          "required": [
+            "id",
+            "createdAt",
+            "email",
+            "showtimeId",
+            "movieTitle",
+            "theatreName",
+            "startsAt",
+            "formatName",
+            "seats",
+            "tickets",
+            "food",
+            "ticketCents",
+            "feeCents",
+            "foodCents",
+            "taxCents",
+            "totalCents"
+          ]
+        },
+        "shopping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "currentTheatreId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "favorites": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "user": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "firstName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "lastName": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "email": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200,
+                      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+                    }
+                  },
+                  "required": [
+                    "firstName",
+                    "lastName",
+                    "email"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cart": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "showtimeId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "seats": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 20
+                      }
+                    },
+                    "tickets": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "adult": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "child": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "senior": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 8
+                        }
+                      },
+                      "required": [
+                        "adult",
+                        "child",
+                        "senior"
+                      ]
+                    },
+                    "food": {
+                      "type": "array",
+                      "maxItems": 40,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "itemId": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "qty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 20
+                          }
+                        },
+                        "required": [
+                          "itemId",
+                          "qty"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "showtimeId",
+                    "seats",
+                    "tickets",
+                    "food"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "promoDismissed": {
+              "type": "boolean"
+            },
+            "cookieDismissed": {
+              "type": "boolean"
+            },
+            "cookiePrefs": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "analytics": {
+                  "type": "boolean"
+                },
+                "marketing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "analytics",
+                "marketing"
+              ]
+            }
+          },
+          "required": [
+            "currentTheatreId",
+            "favorites",
+            "user",
+            "cart",
+            "promoDismissed",
+            "cookieDismissed",
+            "cookiePrefs"
+          ]
+        },
+        "orders": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "createdAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "email": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+              },
+              "showtimeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "movieTitle": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "theatreName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              },
+              "startsAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "format": "date-time"
+              },
+              "formatName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "seats": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                }
+              },
+              "tickets": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "adult": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "child": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "senior": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 8
+                  }
+                },
+                "required": [
+                  "adult",
+                  "child",
+                  "senior"
+                ]
+              },
+              "food": {
+                "type": "array",
+                "maxItems": 40,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "itemId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "qty": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "priceCents": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "itemId",
+                    "name",
+                    "qty",
+                    "priceCents"
+                  ]
+                }
+              },
+              "ticketCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "feeCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "foodCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "taxCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              },
+              "totalCents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5000000
+              }
+            },
+            "required": [
+              "id",
+              "createdAt",
+              "email",
+              "showtimeId",
+              "movieTitle",
+              "theatreName",
+              "startsAt",
+              "formatName",
+              "seats",
+              "tickets",
+              "food",
+              "ticketCents",
+              "feeCents",
+              "foodCents",
+              "taxCents",
+              "totalCents"
+            ]
+          }
+        },
+        "virtual_now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "format": "date-time"
+        },
+        "reservations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "maxItems": 500,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20
+            }
+          }
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "id",
+        "order",
+        "shopping",
+        "orders",
+        "virtual_now",
+        "reservations"
+      ]
+    },
+    "scope": "lyra.checkout.purchase",
+    "resource_target": "current cinema run"
+  }
+]

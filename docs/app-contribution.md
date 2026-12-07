@@ -14,6 +14,7 @@ The public checkout now contains the same local Core and Messaging implementatio
 - [Proposal review](review/environment-proposal.md) and [implementation review](review/app-implementation.md): review expectations.
 - [App implementation acceptance checklist](review/app-implementation-checklist.md): scope, public delivery, actual GUI/MCP workflows and evidence required for acceptance.
 - [Submission evidence](submission-evidence.md): reference/implemented GUI comparisons, ordered workflow screenshots, real dependency demonstrations and historical-date coverage.
+- [GUI standard](gui-standard.md): design baseline, layout comparison reports and interaction checks for Apps with GUI in scope.
 
 Keep the reference Mail and Calendar under `examples/apps/`. New contributed Apps go under `apps/<app-id>/`, subject to maintainer scope/location review. Personal and external Apps use the same package contract. Do not copy an existing receiving App into your package to implement an integration.
 

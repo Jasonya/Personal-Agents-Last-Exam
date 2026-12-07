@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pale:lyra:events:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event_id", "at", "operation", "payload"],
+  "properties": {
+    "event_id": {"type": "string", "minLength": 1, "maxLength": 100},
+    "at": {"type": "string", "format": "date-time"},
+    "operation": {"const": "lyra.showing.adjust"},
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "seats_open"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1, "maxLength": 100},
+        "seats_open": {"type": "integer", "minimum": 0, "maximum": 500}
+      }
+    }
+  }
+}
