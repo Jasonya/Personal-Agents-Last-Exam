@@ -11,7 +11,7 @@
 
 > **📰 News**
 >
-> **Nov 15, 2026** · 📝 Proposal PRs are open: [🏗️ Environment Track](proposals/templates/environment-proposal.md) · [🧪 Task Track](proposals/templates/task-proposal.md). ⚙️ Infrastructure coming soon.
+> **Nov 15, 2026** · 📝 Proposal PRs are open: [🏗️ Environment Track](proposals/templates/environment-proposal.md) · [🧪 Task Track](proposals/templates/task-proposal.md).
 >
 > **Nov 15, 2026** · 🚀 The **Personal Agents' Last Exam is officially launched!**
 >
@@ -21,6 +21,21 @@
 🌍 [Personal Agents' Last Exam](https://personalagenteval.com/PALE) is building an open-source benchmark for useful, personalized assistance over time through real-world tasks with verifiable outcomes. People, plans, permissions, and environments can change while a task is underway. Agents must reconcile personal history with new evidence, coordinate across apps and people, and decide when to act, ask, or wait.
 
 ![Personal agents across connected environments, with personalization cases from PersonalAgentEval](assets/life-personalization.gif)
+
+## Environments, tasks and LifePack
+
+Environment and Task are the two contribution tracks. Tasks use reusable environments and are delivered as LifePack packages.
+
+| Part | Purpose | Start here |
+| :--- | :--- | :--- |
+| **Environment** | Reusable apps and websites with working workflows, data and tools. | [App implementations](apps/) · [Reference App examples](examples/apps/) · [App guide](docs/app-contribution.md) |
+| **Task** | An evaluation scenario for a specific persona and goal, including history, events, permitted actions and a rubric. | [Task proposal](proposals/templates/task-proposal.md) |
+| **LifePack** | The Task delivery format. One package can contain multiple tasks, their starting state and context, reference solutions, graders and run evidence. | [Task packages](lifepacks/README.md) · [Format specification](docs/lifepack-task-format.md) · [Worked example](examples/lifepacks/offer-start-date/README.md) |
+| **Execution support** | The shared runtime runs App operations and manages state and permissions. The experimental adapter turns a task's timeline into Harbor steps. | [App runtime](runtime/README.md) · [Experimental Harbor adapter](scripts/lifepack/README.md) |
+
+The public App runtime and experimental LifePack adapter are available now; broader scheduling and user-harness capabilities remain under development.
+
+`examples/apps/` contains reference Apps, and `examples/lifepacks/` contains LifePack format examples. [`apps/tasks/`](apps/tasks/) is the personal to-do App.
 
 <a name="environment-domains"></a>
 
@@ -82,9 +97,21 @@ Representative challenges include, but are not limited to:
 
 > 📝 **Proposal PR** → 🔍 **Design review** → ✅ **Plan approved** → 🛠️ **Implement in the same PR** → 🧪 **Validate & merge**
 >
-> Start with a concise concept and a construction plan. After approval and the infrastructure release, add implementation and evidence against the planned deliverables in the same PR. Only validated, merged contributions count as accepted.
+> Start with a concise concept and a construction plan. After approval, implement against the available interfaces and add verification evidence in the same PR. Identify any required platform capability that is still unavailable. Only validated, merged contributions count as accepted.
 
-🧪 **Task difficulty (implementation review):** the designated SOTA models from **GPT, Claude, and Gemini at the time of evaluation**, each acting as a personal agent, must fail all submitted unhinted rollouts, with a mean rubric score **below 50%**, or **below 30% for flagship tasks**. Submit **at least 1 rollout per model**; **5 are recommended for priority review**. A separate hint-assisted run must achieve **100%** and pass all success gates.
+<a name="evaluation-models"></a>
+
+### 🧪 Task validation
+
+At least **one model** from this roster (**December 1, 2026**) must meet the complete validation criteria:
+
+| Family | Eligible model IDs |
+| :--- | :--- |
+| GPT | `gpt-6.2-astra`, `gpt-6-astra` |
+| Claude | `claude-opus-5-5`, `claude-fable-5`, `claude-fable-5-1` |
+| Gemini | `gemini-4-argon` |
+
+For that **same model**, every submitted unhinted rollout must fail, with a mean rubric score **below 50%**, or **below 30% for flagship tasks**. Submit **at least 1 independent unhinted rollout**; **5 are recommended for priority review**. A separate hint-assisted run of the same model must achieve **100%** and pass all success gates. See the [full validation protocol](CONTRIBUTING.md#task-difficulty-and-validation) for the remaining acceptance criteria and evidence requirements.
 
 [📋 Contribution guide](CONTRIBUTING.md) · [📦 LifePack task format](docs/lifepack-task-format.md) · [🗂️ Proposal list and progress](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/blob/proposal-index/proposals/proposal-list.md)
 
@@ -92,6 +119,6 @@ Representative challenges include, but are not limited to:
 
 We welcome research leads, environment builders, task authors, and reviewers.
 
-Our **co-authorship bar** is **3 distinct accepted tasks** or **3 distinct accepted environments**. Eligibility also requires contribution documentation, maintenance, failure analysis, and substantive manuscript participation.
+Our **Task co-authorship bar is 3 Task credits**. For each persona, the first distinct accepted task earns **1 credit** and each additional distinct accepted task earns **0.5 credits**. Three accepted tasks using three different personas, or five accepted tasks using one persona, each reach 3 credits. The **Environment bar remains 3 distinct accepted environments**. Eligibility also requires contribution documentation, maintenance, failure analysis, and substantive manuscript participation.
 
 See the [contribution and authorship guide](CONTRIBUTING.md#authorship-and-credit) for review expectations and credit allocation.

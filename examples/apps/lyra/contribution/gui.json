@@ -1,0 +1,76 @@
+{
+  "schema_version": "pale.gui.v1",
+  "status": "implemented",
+  "surface_id": "lyra-web",
+  "audience": [
+    "reviewer"
+  ],
+  "state_connection": {
+    "app_ids": [
+      "lyra"
+    ],
+    "adapter": "pale.mcp_bridge",
+    "authoritative_state": "app_runtime"
+  },
+  "routes": [
+    {
+      "route_id": "home",
+      "path": "/",
+      "asset_bindings": [
+        {
+          "slot": "header.logo",
+          "asset_id": "lyra-logo",
+          "required": true
+        }
+      ]
+    },
+    {
+      "route_id": "movies",
+      "path": "/movies",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "account",
+      "path": "/account",
+      "asset_bindings": []
+    }
+  ],
+  "content_policy": {
+    "untrusted_html": "text_only",
+    "svg": "disabled",
+    "remote_fetch": "disabled",
+    "remote_allowlist": [],
+    "missing_asset_behavior": "placeholder"
+  },
+  "observation": {
+    "mechanism": "screen_observation",
+    "payload_policy": "visible_surface_only"
+  },
+  "extensions": [
+    {
+      "namespace": "pale.web",
+      "version": "1",
+      "required": false,
+      "data": {
+        "page": "dist/index.html",
+        "controller": "gui/boot.js",
+        "icon": "public/favicon.svg",
+        "root": "dist",
+        "public": "public",
+        "spa": true,
+        "audience": [
+          "agent",
+          "user"
+        ],
+        "host": "runtime/web/server.cjs",
+        "transport": "agent-mcp-bridge",
+        "status": "implemented"
+      }
+    }
+  ],
+  "entrypoint": {
+    "kind": "local_web",
+    "location": "#example"
+  },
+  "renderer_ref": "gui/boot.js"
+}

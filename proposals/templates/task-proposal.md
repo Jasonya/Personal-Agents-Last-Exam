@@ -6,7 +6,7 @@ Example: `[Task Proposal] [Travel & commuting] Adapt an airport pickup after a f
 
 Copy this template to `proposals/task/<slug>.md`. Keep the persona, story and personalization insight concise. Section 5 defines how the task is scored. The construction plan defines the scope, deliverables, quality checks and effort that reviewers will follow through implementation and merge in this same PR.
 
-Completed implementations use the [LifePack v1.0 task delivery format](../../docs/lifepack-task-format.md). This proposal defines the plan; the package and run evidence follow approval.
+Completed implementations use the [LifePack v1.0 task delivery format](../../docs/lifepack-task-format.md): packages live under `lifepacks/<package>/`, with each task at `tasks/<task-id>/` inside its package. This proposal defines the plan; the package and run evidence follow approval. See the [format example](../../examples/lifepacks/offer-start-date/README.md).
 
 ✍️ Replace each `[Fill in: …]` with your answer. Optional fields can be `None`. For unresolved details, use `TBD` and explain how they will be resolved. See the [worked example](../task/lena-spring-gathering.md).
 
@@ -33,7 +33,9 @@ Use the exact names from the [homepage](../../README.md#environment-domains). Ch
 
 Who is the user? Briefly describe the background, preferences and prior experiences that matter to this task.
 
-**✍️ Your answer (required):** `[Fill in: user persona and relevant history]`
+**✍️ Your answer (required):** `[Fill in: user persona and relevant history; stable persona ID and version or source; whether the persona is new or reused, with links to reused persona/history sources and related Task PRs where applicable]`
+
+Keep the same persona identity across tasks about the same person. A new name, ID or history version alone does not create a different persona. This is the benchmark user's identity, not an author's GitHub handle. See [Task authorship credit](../../CONTRIBUTING.md#authorship-and-credit).
 
 ## 3. Story outline
 
@@ -76,7 +78,7 @@ Write the exact hint text. The hint points to the records that hold the decisive
 
 **✍️ Hint (required):** `[Fill in: the exact hint text]`
 
-- **Injection:** `[Fill in: when and where the hint is shown; identical for all models]`
+- **Injection:** `[Fill in: when and where the hint is shown; identical across evaluated models if more than one is run]`
 
 ### Reference solution
 
@@ -90,7 +92,7 @@ Give one timeline that completes the task with a full score: what triggers each 
 
 **✍️ Other accepted approaches (required):** `[Fill in: other ways to reach a full score that the grader must accept]`
 
-At implementation, the reference becomes a replayable sequence of tool calls, in the format set by the infrastructure release. The first accepted approach above is also run, to show that the grader accepts it.
+At implementation, the reference becomes a replayable solution through the task's declared interfaces and tested runtime/adapter, packaged under LifePack's `solution/` entry point. The first accepted approach above is also run, to show that the grader accepts it.
 
 ## 6. Construction plan and effort
 
@@ -104,7 +106,9 @@ Specify the work needed to turn the story into an executable, scoreable task. In
 | User rollout and scenario script | **Sessions:** `[Fill in: number of sessions]`<br>**Simulated world time span:** `[Fill in: hours, days, months or years covered]`<br>**Estimated total tokens:** `[Fill in: range or order of magnitude across all sessions]`<br>Use timestamps with UTC offsets for sessions and events (e.g. `2026-11-12T08:30:00-08:00`). | `[Fill in: executable user script, response/no-reply paths, changes over simulated time and state carried across sessions]` | `[Fill in: estimate]` |
 | Environment integration | `[Fill in: apps/environments, pinned public interfaces, fixtures, actions and missing dependencies]` | `[Fill in: runnable task and reset checks; real dependency demonstrations with target records/file versions/receipts; GUI workflow screenshot sequences when used, alongside MCP tests]` | `[Fill in: estimate]` |
 | Rubrics, reference and hints | `[Fill in: grader work for the items in Section 5, the reference and any accepted alternative to be run]` | `[Fill in: checks that the reference earns a full score, doing nothing earns none, and accepted alternatives pass]` | `[Fill in: estimate]` |
-| Agent rollouts and analysis | `[Fill in: planned runs per designated GPT, Claude and Gemini model, hinted runs and analysis work]` | `[Fill in: traces, scores and failure analysis meeting the linked validation protocol]`<br>Timestamp agent actions and observations on the same simulated timeline as the user script; record real execution dates and wall-clock duration separately. | `[Fill in: estimate]` |
+| Agent rollouts and analysis | `[Fill in: chosen model ID(s) from the current evaluation-model list, planned independent unhinted runs and a separate hinted run for each model used to claim qualification, plus analysis work]` | `[Fill in: complete traces, scores and failure analysis showing at least one listed model independently meets the linked validation protocol; disclose all attempted runs, including optional-model results]`<br>Timestamp agent actions and observations on the same simulated timeline as the user script; record real execution dates and wall-clock duration separately. | `[Fill in: estimate]` |
+
+Choose from the [current evaluation-model list](../../README.md#evaluation-models). At least one listed model must meet both the unhinted difficulty and hinted full-score requirements; evaluating every model or every family is not required. Other optional models passing the task do not invalidate that qualification. Follow the [validation protocol](../../CONTRIBUTING.md#task-difficulty-and-validation), including complete run disclosure and no selection of only unsuccessful runs within a model's batch.
 
 Estimate token volume for **one complete scenario across all sessions** and state what is included, such as dialogue, prior context and tool outputs. The simulated time span is the time elapsed in the user's world; development duration is recorded below.
 

@@ -6,7 +6,9 @@
 
 LifePack preserves the [Harbor task structure](https://docs.harborframework.com/tasks/overview) and adds personal context and delivery evidence. This is the format for **completed Task Track implementations**. Initial [proposal PRs](../proposals/templates/task-proposal.md) describe the plan; authors deliver the package and validation evidence in the same PR after plan approval.
 
-The format is finalized here. The shared LifePack loader, global scheduler and user harness remain separate infrastructure work. A delivery must identify and demonstrate its tested runtime/adapter; a directory tree alone does not establish execution support. See the [environment architecture](environment-architecture.md).
+The format is finalized here. An experimental [LifePack-to-Harbor adapter](../scripts/lifepack/README.md) and [worked example](../examples/lifepacks/offer-start-date/README.md) are available; the shared LifePack loader, general scheduler and user harness remain separate infrastructure work. A delivery must identify and demonstrate its tested runtime/adapter; a directory tree alone does not establish execution support. See the [environment architecture](environment-architecture.md).
+
+In this repository, Task Track packages live in [`lifepacks/<package>/`](../lifepacks/README.md); format examples live in [`examples/lifepacks/`](../examples/lifepacks/README.md). One package can contain multiple tasks. Reusable App implementations belong in `apps/` (reference Apps in `examples/apps/`). A task's `environment/` directory defines its execution environment and initial workspace; it does not duplicate the Apps. `apps/tasks/` is the personal to-do App.
 
 ## Package layout
 

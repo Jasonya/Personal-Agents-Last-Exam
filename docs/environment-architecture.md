@@ -12,7 +12,7 @@ Keep one implementation per App and one shared runtime. Domains classify workflo
 | Task package ([LifePack v1.0](lifepack-task-format.md)) | Persona, history, timeline, initial workspace, instructions and grading | A separate implementation of each App |
 | Runner / user harness | Loading the task, scheduling sessions/events, user interaction and aligned evidence | App business rules |
 
-The LifePack adapter, global scheduler and user harness are planned components. `examples/scenario.json` is an App event example, not a competing full task format.
+An experimental [LifePack-to-Harbor adapter](../scripts/lifepack/README.md) is available, with a [worked Task example](../examples/lifepacks/offer-start-date/README.md). Its supported capabilities are version-specific; a general scheduler and user harness remain separate infrastructure work. `examples/scenario.json` is an App event example, not a competing full task format.
 
 ## Current reference profile
 

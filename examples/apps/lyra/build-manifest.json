@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "inputs": [
+    {
+      "path": "index.html",
+      "sha256": "81f1d7e28e0f21869163ac1032f54908ae6c05efae667a922f9969a096e69210"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "220208a5be100f8fe5dfcea595e5f40f37f60079463a2ca78892924df6738b7b"
+    },
+    {
+      "path": "package.json",
+      "sha256": "8e22cccb4cd2b4ea3f2fd6b6f381f7b600961e3ac92b1da721eb3d3fc0cb53e2"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "sha256": "4e789bc7bb32f732eed3fca01b339c87ca0a661e509b93c3797b394364455274"
+    },
+    {
+      "path": "src/App.tsx",
+      "sha256": "f89481fe29eb21f98c5d80276b49a6e3f62b0b699a67bee6b3bf8358a5cf1aaf"
+    },
+    {
+      "path": "src/brand.ts",
+      "sha256": "f10b558f553cfd2f14e89e6ef6edd027ac6b2d52402af0288952dae83ff88df8"
+    },
+    {
+      "path": "src/business.ts",
+      "sha256": "63d0d9d4d7329d1e05de96728f802debaa8b05bf1e4f23effb45912de431b6ea"
+    },
+    {
+      "path": "src/components/Art.tsx",
+      "sha256": "7ad2f3b7dd5af1ab8d3904daa29a4dc46ea5bf7137c42c0a4951e15213388494"
+    },
+    {
+      "path": "src/components/CheckoutShell.tsx",
+      "sha256": "644905dac40094f240db3b64304bf5e493571dfd707aee5904c7da51544189bb"
+    },
+    {
+      "path": "src/components/Filters.tsx",
+      "sha256": "5ee40568d542ea41585a16e71fad5428b3dc8f2ea6a35cbcf8bf14a567dfcccf"
+    },
+    {
+      "path": "src/components/Icons.tsx",
+      "sha256": "f3921474d091b08b8fa7700d42a169d0eefa7c473664419fe1fff4362196a052"
+    },
+    {
+      "path": "src/components/Modal.tsx",
+      "sha256": "ca7b344bcbaa083b99cb669b969bcc53a310958f20801423294669479ceac4bc"
+    },
+    {
+      "path": "src/components/MovieCard.tsx",
+      "sha256": "bfa2204cc176e1817cd985126b4726f54a2f6ca0d38b670c58c38cdd998adf5c"
+    },
+    {
+      "path": "src/components/Poster.tsx",
+      "sha256": "6bd50b9793e537dbc81bd4a77e0616bbec765c0fb7ec518e534e42e9aac0cfda"
+    },
+    {
+      "path": "src/components/SeatMap.tsx",
+      "sha256": "8004dfbf92c9a1c306bfd666842e8bb6b0feac074e8e5582aa4192b3bca13916"
+    },
+    {
+      "path": "src/components/ShowtimeBoard.tsx",
+      "sha256": "3b4b86d66bf47c051fa10d9f613f66a5b78f2b84bfd542b7e68239b8cca00417"
+    },
+    {
+      "path": "src/components/SiteChrome.tsx",
+      "sha256": "9f7ed79ed517254412c533ea464d822af62963e41fe2a1f8fb7cf55eee58705e"
+    },
+    {
+      "path": "src/context/AppState.tsx",
+      "sha256": "bab66ccd83849d8afc47611607773ef4a3a7a2d0dcdb077c8b71eab2acbcc219"
+    },
+    {
+      "path": "src/data/catalog/events.ts",
+      "sha256": "d44d743e9ec8c7dd7e2f6a627c681f57dafc9fa2b973a57e22bab6841d4a20ea"
+    },
+    {
+      "path": "src/data/catalog/expandTheatres.ts",
+      "sha256": "8ba611a7b3325be677113e0d47396e9d20d90e845f02a52400715fe9c5e83add"
+    },
+    {
+      "path": "src/data/catalog/food.ts",
+      "sha256": "963edc4c3ba0071a61f6aebb059dfb0239bbee533eb22bd588e4025e72534bd4"
+    },
+    {
+      "path": "src/data/catalog/giftCards.ts",
+      "sha256": "da1667c06d5960eb3afbf4f6a88a10eed0816605af336cd6f017881287e5d65a"
+    },
+    {
+      "path": "src/data/catalog/promos.ts",
+      "sha256": "2d2a88b3b53a9f85b9d2a0023121a8da7b0dc82299f02c3a1f13813fa11b86fc"
+    },
+    {
+      "path": "src/data/catalog/realSeeds.ts",
+      "sha256": "f7c47f613ad83a1a5fdce9d2e4d68104fe09c696006211a146d942c5ad627989"
+    },
+    {
+      "path": "src/data/catalog/theatreSeeds.ts",
+      "sha256": "e9a2baaf30ce4b8223492f7b7b646e31df0db4abf2a5a79a3c2f7c2004c66b9d"
+    },
+    {
+      "path": "src/data/catalog/theatres.ts",
+      "sha256": "57165d04c9921f02177117802ce5aa4b2bff0250903394f26f58230e2a23b679"
+    },
+    {
+      "path": "src/data/constants.ts",
+      "sha256": "01d358c9fcd3305617f938045546189273d13ff2d1e4592475479ca5e936eb10"
+    },
+    {
+      "path": "src/data/food.ts",
+      "sha256": "0cacda17c1b009787af33f34add9c331ccb15e343ab4b5949460132322325850"
+    },
+    {
+      "path": "src/data/index.ts",
+      "sha256": "cf1a544aec42b86d9edcc22ee6d923c92a01d383260f858ec6dd6ca5e97d9ce9"
+    },
+    {
+      "path": "src/data/mediaCatalog.ts",
+      "sha256": "61125080948c56aac30bb8ab1c13f2686030cbab139d39fb3ae0a9a159ff0aaf"
+    },
+    {
+      "path": "src/data/moreMovies.ts",
+      "sha256": "380f650a2d66776eaff893954ab4482f9153a9ba98e0567f3d39d6a5a741562c"
+    },
+    {
+      "path": "src/data/movies.ts",
+      "sha256": "158460df396391efb0d1d0dbd9ad0873defe4376f0e7025f6256cc7b3161d391"
+    },
+    {
+      "path": "src/data/offerings.ts",
+      "sha256": "9bf23209b446cf9876ed50c6a5398d07c394db7bdc3f8273158f840674867564"
+    },
+    {
+      "path": "src/data/pack3.ts",
+      "sha256": "89c1c1019ca79270d334b77eb17110b812769c1e2125970120cf9e467db0a1c8"
+    },
+    {
+      "path": "src/data/pages.ts",
+      "sha256": "8171d2586d42b1bd6c337588061ecafea25436bb2d268765f5f13db9e9ed95d0"
+    },
+    {
+      "path": "src/data/promos.ts",
+      "sha256": "5f35cf4f4cb9c1979f008237c53fa11e312b21b002ca7672e4f81dde3a40012d"
+    },
+    {
+      "path": "src/data/realMovies.ts",
+      "sha256": "f88366a7109dba6cc780ab39306e046556d092592f340d5d8a971dc9de0b608a"
+    },
+    {
+      "path": "src/data/seats.ts",
+      "sha256": "3d44439e3c9c0aba2e8e65f6a47c32c52c60de1945030c7d36db98b9bde5ff90"
+    },
+    {
+      "path": "src/data/showtimes.ts",
+      "sha256": "0b0e82da48dd8fcb7b487b52f5236bc32c286cea149b3a1e720234fd3a34ae38"
+    },
+    {
+      "path": "src/data/stubs.ts",
+      "sha256": "4da93598362872059c93baea285392897fef186eba1c85851f32905e40841701"
+    },
+    {
+      "path": "src/data/theatres.ts",
+      "sha256": "3ee819b4bc38ac872727c216bf41b0bbb75b45c8fd18eb0b453a3b5e8c9ae821"
+    },
+    {
+      "path": "src/data/types.ts",
+      "sha256": "20c694e68de245bff1beb62759733a09a40d7e5eb0945eefa203b8cf7069968d"
+    },
+    {
+      "path": "src/index.css",
+      "sha256": "61e077bb19d1f1bc3786286bac84bd1f5b1ab799f86788f62c43dfcfbe982b15"
+    },
+    {
+      "path": "src/lib/bridge.ts",
+      "sha256": "0e88cc969b3fa38042eb39869428e1c88b327dc5271f4086fde08c5fd8bd7b85"
+    },
+    {
+      "path": "src/lib/clock.ts",
+      "sha256": "703da4c74d8388e355d40006fcd06c86760004ba87a37229bdce8882f21c4792"
+    },
+    {
+      "path": "src/lib/filters.ts",
+      "sha256": "b5542ff14c62a366c0dde3d69595445704566f67eec7c8615cbb0ce20d7041c7"
+    },
+    {
+      "path": "src/lib/paint.ts",
+      "sha256": "4e642f46dc2f2159e2506837deac19dfdd0d14e633a6a1a1d7df50a03248fb58"
+    },
+    {
+      "path": "src/lib/pricing.ts",
+      "sha256": "6fd7b58abecd45192f26750c6c72de28b58851f2046a6f890a997da55f93bd92"
+    },
+    {
+      "path": "src/lib/useTitle.ts",
+      "sha256": "168f3ec15777fb885a5064efb1e2e3dba7eef63406c42da94bc8a9b1d9cd1f45"
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "sha256": "189a03118519f4224695df5d1989174b29bc83ac7f8d63eafa3badd1b1e1a095"
+    },
+    {
+      "path": "src/main.tsx",
+      "sha256": "7c6ab06ca0ae25a8c03b4387e9b2d5cdd69c7e516748ac8adf8f3cf6d9bb4664"
+    },
+    {
+      "path": "src/pages/AccountPages.tsx",
+      "sha256": "82c7d92867ff3ca6534d6ee1228575c0e0fadec00e26cb1dfececc3d61788867"
+    },
+    {
+      "path": "src/pages/CheckoutPages.tsx",
+      "sha256": "c140740376418a99362213c420ff8681ae85603ff408bfc6d04156251e5c852a"
+    },
+    {
+      "path": "src/pages/FoodPage.tsx",
+      "sha256": "2066204415bb10ce14ed32c25448261729926c186ed26d496a4e370f412b5a32"
+    },
+    {
+      "path": "src/pages/HomePage.tsx",
+      "sha256": "e907797c3455359747911761fbf14f88e4d57d3afbe8a29588c0473c20cabb4f"
+    },
+    {
+      "path": "src/pages/MarketPage.tsx",
+      "sha256": "5ca1be19282b0fd2161244e2ffd6c74387e161725bdd5142cfd0eb6b46daf1fe"
+    },
+    {
+      "path": "src/pages/MovieDetailPage.tsx",
+      "sha256": "46ed3c5c5b3c672da3a132cb6dcceeb62431d6864b1a1aa56bce95cccf75bb7b"
+    },
+    {
+      "path": "src/pages/MovieShowtimesPage.tsx",
+      "sha256": "3edb82fd39c61934b07edafd572df2f7509d0b08c8d004ed763895411dd87b7c"
+    },
+    {
+      "path": "src/pages/MoviesPage.tsx",
+      "sha256": "00d4501407a457a55e33b994d97345efe248fe3bfc0681a4b020598e5f9e2316"
+    },
+    {
+      "path": "src/pages/StaticPage.tsx",
+      "sha256": "7ac169221b5b263f5a088655efb327f4fd644676a9973f70502e73f7053f1517"
+    },
+    {
+      "path": "src/pages/StubsPage.tsx",
+      "sha256": "971af59cf648e5decf91a9a722ed3dae4caedf86c5bcccaee0ee26c5b6ecc9ef"
+    },
+    {
+      "path": "src/pages/TheatreShowtimesPage.tsx",
+      "sha256": "67fa1af90561331a529a5a53f0c224be93e479dab25d6baea852c79cc551d7f1"
+    },
+    {
+      "path": "src/pages/TheatresPage.tsx",
+      "sha256": "1a6d384c30da081872c94daf420851b05164caf0a009fa710cc72028c68c7b89"
+    },
+    {
+      "path": "tsconfig.app.json",
+      "sha256": "7fedb14fcb4c8a5c7f62eb835cb454b549b9b8552bfc6eca36c77e63897395d3"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "sha256": "d366cc0827139db39c61815f22491bbfda56c654354a42ad7795143d314e45e8"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "ec277ac5c7fd3a7efc2732fccdba33b29e6e7e1587fd7c9c93941a85d7dd4629"
+    }
+  ]
+}
