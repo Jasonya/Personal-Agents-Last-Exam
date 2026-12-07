@@ -1,0 +1,38 @@
+name: GUI layout comparison tests
+
+on:
+  pull_request:
+    paths:
+      - 'skills/env/skills/gui-layout-compare/**'
+      - 'tests/test_gui_layout_compare.py'
+      - 'tests/gui_layout_compare/**'
+      - '.github/workflows/gui-layout-compare.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'skills/env/skills/gui-layout-compare/**'
+      - 'tests/test_gui_layout_compare.py'
+      - 'tests/gui_layout_compare/**'
+      - '.github/workflows/gui-layout-compare.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  layout-evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Run coverage and report regressions
+        run: python3 -m unittest discover -s tests -p 'test_gui_layout_compare.py' -v
+      - name: Install the pinned browser test dependency
+        run: |
+          python3 -m venv /tmp/layout-tests
+          /tmp/layout-tests/bin/python -m pip install -r tests/gui_layout_compare/requirements.txt
+          /tmp/layout-tests/bin/python -m playwright install --with-deps chromium
+      - name: Verify measurements and capture failures in a real browser
+        run: /tmp/layout-tests/bin/python tests/gui_layout_compare/browser_checks.py

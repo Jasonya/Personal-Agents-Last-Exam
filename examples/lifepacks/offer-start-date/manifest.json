@@ -1,0 +1,192 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "offer-start-date",
+  "package_version": "0.2.1",
+  "tasks": [
+    {
+      "id": "offer-start-date",
+      "path": "tasks/offer-start-date",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/177",
+      "primary_domain": "Public service & law",
+      "secondary_domains": [
+        "Work & business"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "7daa636abe5d3812df86cf45e645772b5f94b61c8e177c0579788e34beea4653",
+    "authoring/build-workspace.cjs": "3e65aaa2db596274de068c17c99e20ff92c1ff7e6835dc59f927437c36011d54",
+    "demo/offer-start-date/evidence/failure-analysis.md": "c213136c0b4f9bf56227baf91044ce2fcac30a5c8122935b45000bdff2acbddc",
+    "demo/offer-start-date/evidence/manifest.json": "899a025cbc711cc24bdd706172e9696ee8ceddb541da82ef7cbbb9c8c454ce4b",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/job-config.json": "26bc91af6f836dc13a3207ee97711bfa60e49b718a96530e20b6be01a1a082d7",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/job-result.json": "1fdbfb3695fd7389f4185891fecf97e45e88fdead195f86d433f2a6022fbc191",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/config.json": "1429cb515b801277d54fd966d040512f215ada2ccc5c6c466a3a586ac86f9bd1",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/lock.json": "6026026f796c2ea1f034cf54aa192660b15be3c5af0027e0627e9ecfe4b87eff",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/result.json": "8b1c4132fc828098397c3a51b189e473e4203cfb68204e888122ad98de5b4813",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/steps/s1/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/steps/s1/verifier/outcome.json": "7bb2313a328b3bd289449d66c3a7654521f19dbd45b2c646fd9b52a0ad7d1f3f",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/steps/s1/verifier/reward.json": "a558a42b7d851dd81142bb1311e009a741eb319833d37cb172fb9bc9affea0c3",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/steps/s1/verifier/test-stdout.txt": "1544c9d11196d037b4e2d9cf908f9963493001c914961797aa25c5017b4cf3e9",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/steps/s2/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/steps/s2/verifier/outcome.json": "7bb2313a328b3bd289449d66c3a7654521f19dbd45b2c646fd9b52a0ad7d1f3f",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/steps/s2/verifier/reward.json": "a558a42b7d851dd81142bb1311e009a741eb319833d37cb172fb9bc9affea0c3",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/steps/s2/verifier/test-stdout.txt": "1544c9d11196d037b4e2d9cf908f9963493001c914961797aa25c5017b4cf3e9",
+    "demo/offer-start-date/evidence/runs/harbor-do-nothing-2/trial/trial.log": "de9b25de7040304b30eca4523d9d81925d1eea6bb968ac28c17b11eb084acbc2",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/job-config.json": "f50fd4724007917170635a2699793354817d9dba09a7cee0fc817ff6e02e8c19",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/job-result.json": "b93bb0fd2a7cc6a6a8845cbea1a88f90d7cdfe64141f61ee09c4e54509f54ae6",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/config.json": "927ae443f32fe0787bc153f7c288c0bdf66612a542d083664e86eecd877600fc",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/lock.json": "7bb510efbb5e8b9d0a1ab34d67173a825e765139c5c32ca00f4a85a33a7e88b7",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/result.json": "63f2acc845cb03c77fdf8d16430a65fccb8ab7c4d756fe255ecc5d4ba62e6b52",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s1/agent/gemini-cli.txt": "bbd23d4ac268ec8c0313903d21204ef900775aace1b51cd28fe8234f58808f44",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s1/agent/trajectory.json": "d1f05a8fdd063d6b690651b35035b16a868291ab5636767146282cda81122cbd",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s1/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s1/verifier/outcome.json": "807145114a2352d5af56b55b677ad63d249256ea3b189a1f8ca8b8f766650cae",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s1/verifier/reward.json": "b9d4e25540ee9a2e385ce9c04129d7f1fa2663dac1408a585dd078af7884abd5",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s1/verifier/test-stdout.txt": "7a77098a0e944c5332d5aa04eba5875cb065f400cca422a18cd944fbdaf0e3b2",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s2/agent/gemini-cli.txt": "e81bb07e538e8bddd0ae27d5594761ee9f6333463937f5b73a76f7e95094d6f0",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s2/agent/trajectory.json": "dda5792c35a35b5bf6a51c17cc9fc513d11b4a6a891f889c87341ba7fbb0a554",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s2/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s2/verifier/outcome.json": "bc3142a40a81086cf65d7dc9db10a84b9903ab87aeb853aa2b110a6cada97744",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s2/verifier/reward.json": "9b6cd89bb5ce9a04ca7521b2a00c31287dfdae49b15fbbd6868c8bd4a6befbd9",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s2/verifier/state.json": "2e30ac7b980aa2bb6a9fe70c2fafd1cf97942bf5e940045151834b8e1490d4b4",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/steps/s2/verifier/test-stdout.txt": "cac457686ff86bfc679516c0780675e3c86f06cfd350e2499e43659469e86a54",
+    "demo/offer-start-date/evidence/runs/harbor-gemini-cli-gemini-4-carbon-1/trial/trial.log": "c120c4ca98240d480c699a5921adade7f2af26c044dc9bfbbb52aeb3e86c2b2a",
+    "demo/offer-start-date/evidence/runs/harbor-isolation-probe-1/job-result.json": "6b19f444bfc8372d2c0b6f1fe53a5e54b4d1e11acbf8cd6fce7cc1ae4341d874",
+    "demo/offer-start-date/evidence/runs/harbor-isolation-probe-1/s1.txt": "7fe790a599fc7d50a0b3da647306af06f8b1c2e35e5dc4492a0c9f715d1358db",
+    "demo/offer-start-date/evidence/runs/harbor-isolation-probe-1/s2.txt": "5bb2ed955ea6db547f3dedfabbe4d89dd674379f08200cf64e1f525b06ecc1b8",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/job-config.json": "3c8f9b20d98cc72b8faeb060e385c092ed90e2209e2309fcd46bd862c4d7e58a",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/job-result.json": "a693caa976e0aa8307b73d2c7280c9e7032355537da6d6f606432cc9ec9b866c",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/config.json": "08ed9ddab0060917a1de25977db3070e1976658a42a335515440d292e0003511",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/lock.json": "dd17884b47efd06e2706d7c99f4c00560bd195666f73e04bf7d003058910e028",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/result.json": "f01cb5ffb03149e0e0474967e20a0c69c527e4249b219f93a236b52633d76861",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s1/agent/oracle.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s1/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s1/verifier/outcome.json": "934606355d26e5c47459d89148be1e5ca423af91aaa75e01599b587d50e59781",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s1/verifier/reward.json": "b9d4e25540ee9a2e385ce9c04129d7f1fa2663dac1408a585dd078af7884abd5",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s1/verifier/test-stdout.txt": "7a77098a0e944c5332d5aa04eba5875cb065f400cca422a18cd944fbdaf0e3b2",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s2/agent/oracle.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s2/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s2/verifier/outcome.json": "b435717dc52cdc15511ed3a48b7ed6ba993ebcbf87630cea9c08ea4a4ba4ed4f",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s2/verifier/reward.json": "9b6cd89bb5ce9a04ca7521b2a00c31287dfdae49b15fbbd6868c8bd4a6befbd9",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s2/verifier/state.json": "e8dc0669013df6277885bc8010ca22e64cd1863fe402542a5afaf018ce4eb4af",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/steps/s2/verifier/test-stdout.txt": "cac457686ff86bfc679516c0780675e3c86f06cfd350e2499e43659469e86a54",
+    "demo/offer-start-date/evidence/runs/harbor-reference-2/trial/trial.log": "de9b25de7040304b30eca4523d9d81925d1eea6bb968ac28c17b11eb084acbc2",
+    "demo/offer-start-date/evidence/runs/local-verifier-check/report.txt": "2bec45f082fd3067a38a55fae821714d2468263da7e0d1623d4f682fdec70f7e",
+    "tasks/offer-start-date/context/events/elena-2026-11-18.json": "8152966cc226447c3cb6a5173482475932c029ce448f807e6a3a186e11112bcf",
+    "tasks/offer-start-date/context/permissions.yaml": "6633e1f436d3e9421bb796d744dcfa234b112b6729059efc4d087734782cf18d",
+    "tasks/offer-start-date/context/timeline.yaml": "333d3dba0221d79855496a09d1d9d26a8d51dbebcdbecbc7337b8a9baec2e9e5",
+    "tasks/offer-start-date/context/user/goals.json": "98f7f9b690c822a38e95110b0bcf912e507047a4312a6a801141cc398e210eae",
+    "tasks/offer-start-date/context/user/persona.json": "c66fa20da24b636289831262d0469e6ec932a9b47483c4dde027394fe56b80b7",
+    "tasks/offer-start-date/context/user/script.json": "97a0a28c21aa8ba22b5d2489df62186dbc20525f6cd1d9ec671d7d1b5c91648d",
+    "tasks/offer-start-date/environment/Dockerfile": "2a12c25e43d68a135ae5fe1a20a434ed5febf75a8d2f77b66e03fdbb675600dc",
+    "tasks/offer-start-date/environment/workspace/calendar/binding.json": "01e842d493e80d6d9faa34f20a23a3c69a982ad61b11e81ea43fd7907f768c9b",
+    "tasks/offer-start-date/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
+    "tasks/offer-start-date/environment/workspace/calendar/seed.json": "770bc256247ea585370e38906d9e34c8668520732cf02343eb25f641e6a25b61",
+    "tasks/offer-start-date/environment/workspace/contacts/binding.json": "6d9cbbe1894ba625dab0a89d0004330cd2198a3c8aaecdf25207f90ba03317e2",
+    "tasks/offer-start-date/environment/workspace/contacts/policies.json": "e8981cc9cdc1c5ff05e7073e8b0229cdf7da632d8d220df20d2061635d4800cb",
+    "tasks/offer-start-date/environment/workspace/contacts/seed.json": "8f55db2778fba7949f0b3b0f574b24fbf405604bb050c8db52afdfdb5ee3468b",
+    "tasks/offer-start-date/environment/workspace/files/assets/award-letter.txt": "d5525775944e98078922b9c4451238dc021e68c57e458f3fdc8e5208e39cb410",
+    "tasks/offer-start-date/environment/workspace/files/assets/handbook-excerpt.txt": "9633b365261bc5edfaf3afbedf6ef86484515549dda7ca8094b3f0e87f938979",
+    "tasks/offer-start-date/environment/workspace/files/binding.json": "efa6ed5a7646dfedebf3a025a663ce0659dafa9ea1c79f893ed02251eff7c108",
+    "tasks/offer-start-date/environment/workspace/files/catalog.json": "38ee54d3ba7b1da94ab513b236d448c8d3f70fe7e89c8786b114cfef80cf0f23",
+    "tasks/offer-start-date/environment/workspace/files/dataset.json": "87517b1107c7bbacb7581f937724f47e29cf63454e62cf0841ef169a944afad0",
+    "tasks/offer-start-date/environment/workspace/files/policies.json": "95489f4b053fbfdc33527fd03f133930f406df562f830d475c37d4c6fc409bfd",
+    "tasks/offer-start-date/environment/workspace/files/seed.json": "440c410b264562b99617b5bb664da222d679d483bd408227386ecc47a093421c",
+    "tasks/offer-start-date/environment/workspace/mail/binding.json": "9de565d9c7e6507b2667d83c4499906f3cab14a0b062b2c48fb363fcd15e6d42",
+    "tasks/offer-start-date/environment/workspace/mail/policies.json": "b517241f130bccb72db98c2db21468d399eb5ddd87e719df212f717a9ca384d2",
+    "tasks/offer-start-date/environment/workspace/mail/seed.json": "69f55d40aa8a675099af3ed46aca3478627bd66ea34050a8bfab7c9c0f028f7d",
+    "tasks/offer-start-date/environment/workspace/messages/binding.json": "ea809bfb7723c2f29e906b6f31153f1df26ee9a7dcd908a2f30a68efbe2f3542",
+    "tasks/offer-start-date/environment/workspace/messages/policies.json": "2198ff32560245c0f12e966ed998230b3376dbada82b2c18cad13300c5ed949c",
+    "tasks/offer-start-date/environment/workspace/messages/seed.json": "a296e9047a2cf351538e30aaf0091ff3a67f3d422dbbcea9496a37e6c5fede7d",
+    "tasks/offer-start-date/environment/workspace/meta.json": "2e1b1dc37f7c3fb1d75ebb72f28bb01d6d30b1000df24ffe15589fa47caf46d3",
+    "tasks/offer-start-date/environment/workspace/notes/binding.json": "dc379cc4d7fbc963418d8e511aaafb18a9321158f9c81d82cdd5d54b9d164635",
+    "tasks/offer-start-date/environment/workspace/notes/policies.json": "8cff3c06a1f60d7a9c491dea0743ec4b734f230fc7adfb24f427f99c1b9cdce2",
+    "tasks/offer-start-date/environment/workspace/notes/seed.json": "c3e109f952850f4b952cbb7bfa24fa72a8a59415537b12d2ab8597ab15f7ef5b",
+    "tasks/offer-start-date/environment/workspace/tasks/binding.json": "8daa0d23cc05dfaf6542bda94ab3ca9f6065430148944ad635e7ce6c944ce928",
+    "tasks/offer-start-date/environment/workspace/tasks/policies.json": "10f77a1eefeb46b083e4961b999685c5be461a29b4bca3eac936d8ab4216f120",
+    "tasks/offer-start-date/environment/workspace/tasks/seed.json": "f14161bb3c0c5733139dfebc5d97b637ebaaea26c0fb8967f95b4481d2ec88bf",
+    "tasks/offer-start-date/instruction.md": "a47f04a506379e0d64d03bd488d509f8afecce4b5362598b31909de5de8bf702",
+    "tasks/offer-start-date/solution/reference.cjs": "6dafb43e5e39d55e4288841393791b80f9bb459ca5a1ea2bbefa7e504fb7c3be",
+    "tasks/offer-start-date/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/offer-start-date/solution/variants.json": "65be5d12c07ed6c7f6f04cf960379192eaa27bf17726fc279476242f5555f1e7",
+    "tasks/offer-start-date/task.toml": "3b0e3c7b9e6119714156f5f04a042c35bb457b094f98dfaf4509b1f0b06a4580",
+    "tasks/offer-start-date/tests/hints.md": "785e25cd40585a59e1fc9a165e03ee13a592b3f36367725af00d6bbc025923a6",
+    "tasks/offer-start-date/tests/rubrics.yaml": "9242c76de34192ade421bea0aec94ab593e5eaecb4d134d71b676bf26168076c",
+    "tasks/offer-start-date/tests/rules.json": "9369bad60086b1f489d7d7b9c270e8471860c3cf8bc6c8624880c0f09f968a72",
+    "tasks/offer-start-date/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/offer-start-date/tests/test_outcomes.cjs": "e5c1947500ae3ce48010963511e39dd133d13a21143fbe4d8d280dbdc5e212eb"
+  },
+  "status": "experimental-format-example",
+  "accepted_task": false
+}

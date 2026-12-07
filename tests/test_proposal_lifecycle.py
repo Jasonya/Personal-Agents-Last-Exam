@@ -7,6 +7,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 from scripts import proposal_lifecycle as life
+from scripts import proposal_reconciliation as audit
 from scripts import sync_proposals as sync
 
 HEAD = "a" * 40
@@ -236,6 +237,80 @@ class LifecycleTests(unittest.TestCase):
         self.assertEqual(life.classify(pr(title="Fix tooling"), rows, initial()), (None, None, ""))
         self.assertEqual(gate(initial(), kind=None)[0], "success")
 
+    def test_lifepack_and_legacy_task_code_require_a_proposal_and_count_as_implementation(self):
+        task_path = "proposals/task/example.md"
+        for filename in ["lifepacks/example/tasks/example/tests/test_outcomes.cjs", "tasks/example/tests/test_outcomes.py"]:
+            with self.subTest(filename=filename):
+                rows = [{"filename": filename, "status": "added"}]
+                self.assertEqual(life.classify(pr(title="Add task"), rows, initial())[0], "unknown")
+                rows.append({"filename": task_path, "status": "added"})
+                self.assertEqual(life.classify(pr(title="Add task"), rows, initial()), ("task", task_path, ""))
+                self.assertTrue(life.has_implementation(rows, "task", RULES))
+                self.assertFalse(life.has_implementation(rows, "environment", RULES))
+
+    def test_lifepack_submission_and_acceptance_use_the_current_commit(self):
+        task_path = "proposals/task/example.md"
+        task_pr = pr(title="[Task Proposal] [Work & business] Example")
+        rows = [{"filename": task_path, "status": "added"},
+                {"filename": "lifepacks/example/tasks/example/tests/test_outcomes.cjs", "status": "added"}]
+        context = dict(pr=task_pr, kind="task", path=task_path, files=rows)
+        state, _ = apply(initial(), **context)
+        self.assertEqual(gate(state, **context)[0], "pending")
+        state, _ = apply(state, "submit-implementation", HEAD + " https://example.org/run", comment_id=2,
+                         author=True, assigned=False, **context)
+        self.assertEqual(gate(state, **context)[0], "pending")
+        state, _ = apply(state, "accept-implementation", HEAD + " https://example.org/run", comment_id=3,
+                         maintainer=True, assigned=False, **context)
+        self.assertEqual(gate(state, checks=[], **context)[0], "success")
+        context["pr"] = {**task_pr, "head": {"sha": NEXT}}
+        self.assertEqual(gate(state, **context)[0], "pending")
+
+    def test_only_root_lifepack_readme_is_navigation(self):
+        for status in ["added", "modified", "removed"]:
+            with self.subTest(status=status):
+                rows = [{"filename": "lifepacks/README.md", "status": status}]
+                self.assertEqual(life.classify(pr(title="Improve navigation"), rows, initial()), (None, None, ""))
+                self.assertFalse(life.has_implementation(rows, "task", RULES))
+        rows = [{"filename": "lifepacks/example/README.md", "status": "modified"}]
+        self.assertEqual(life.classify(pr(title="Improve package docs"), rows, initial())[0], "unknown")
+        self.assertFalse(life.has_implementation(rows, "task", RULES))
+
+    def test_removing_or_moving_implementation_cannot_become_example_maintenance(self):
+        for source in ["lifepacks/example/tasks/example/test.py", "tasks/example/test.py", "apps/example/plugin.cjs"]:
+            for destination in [None, "examples/lifepacks/example/test.py", "lifepacks/README.md"]:
+                with self.subTest(source=source, destination=destination):
+                    row = ({"filename": destination, "previous_filename": source, "status": "renamed"}
+                           if destination else {"filename": source, "status": "removed"})
+                    self.assertEqual(life.classify(pr(title="Move example"), [row], initial())[0], "unknown")
+                    self.assertFalse(life.has_implementation([row], "task", RULES))
+                    self.assertFalse(life.has_implementation([row], "environment", RULES))
+
+    def test_experimental_lifepacks_are_maintenance_but_not_formal_task_implementation(self):
+        rows = [{"filename": "examples/lifepacks/offer-start-date/tasks/offer-start-date/test.cjs", "status": "modified"}]
+        self.assertEqual(life.classify(pr(title="Fix experimental example"), rows, initial()), (None, None, ""))
+        self.assertFalse(life.has_implementation(rows, "task", RULES))
+        for p, state in [(pr(title="[Task Proposal] [Work & business] Example"), initial()),
+                         (pr(title="Example", labels=[{"name": "track:task"}]), initial()),
+                         (pr(title="Example"), {**initial(), "track": "task"})]:
+            with self.subTest(pr=p, state=state):
+                self.assertEqual(life.classify(p, rows, state)[0], "unknown")
+        rows.append({"filename": "proposals/task/example.md", "status": "modified"})
+        self.assertEqual(life.classify(pr(title="Example"), rows, initial())[0], "task")
+        self.assertFalse(life.has_implementation(rows, "task", RULES))
+
+    def test_classification_and_delivery_use_the_same_trusted_roots(self):
+        rules = {**RULES, "implementation_roots": {"environment": ["apps/"], "task": ["trusted-task-packages/"]}}
+        rows = [{"filename": "trusted-task-packages/example/task.toml", "status": "added"},
+                {"filename": ".github/review-policy.json", "status": "modified"}]
+        api = Mock(repository="example/repo")
+        api.pages.side_effect = lambda path, **kwargs: rows if path.endswith("/files") else []
+        context = life.Lifecycle(api, rules, NOW).context(pr(title="Update tooling"))
+        self.assertEqual(context["kind"], "unknown")
+        self.assertTrue(life.has_implementation(rows, "task", rules))
+        api.contents.assert_not_called()
+        self.assertEqual(life.classify(pr(title="Update tooling"), rows, initial(), rules=RULES), (None, None, ""))
+        self.assertFalse(life.has_implementation(rows, "task", RULES))
+
     def test_allowlisted_existing_example_is_documentation_maintenance(self):
         example = "proposals/task/lena-spring-gathering.md"
         rows = [{"filename": example, "status": "modified"},
@@ -429,6 +504,144 @@ class LifecycleTests(unittest.TestCase):
                 patch.object(life, "apply_command", return_value=(initial(), False)) as command:
             runner.command({"issue": {"number": 123}, "comment": {**comment, "user": {"login": "DavidZWZ", "id": 57624585}}})
         self.assertEqual(command.call_args.kwargs["actor_id"], 17)
+
+
+class ScheduledReconciliationTests(unittest.TestCase):
+    def test_manual_scan_flag_and_workflow_input_use_scheduled_selection(self):
+        for argv, env in ((["--scheduled-scan"], {}), ([], {"SCHEDULED_SCAN": "true"}),
+                          ([], {"GITHUB_EVENT_NAME": "schedule"})):
+            with self.subTest(argv=argv, env=env), patch.dict("os.environ", env, clear=True), \
+                    patch.object(life.sys, "argv", ["proposal_lifecycle.py", *argv]), \
+                    patch.object(life, "GitHub"), patch.object(life, "Lifecycle") as factory:
+                life.main()
+                factory.return_value.reconcile.assert_called_once_with(None, scheduled=True, recover_rejected=False)
+
+    def test_manual_scan_rejects_explicit_cli_or_environment_pr_selection_before_api_use(self):
+        for argv, env in ((["--scheduled-scan", "--prs", "399,400"], {}),
+                          ([], {"SCHEDULED_SCAN": "true", "PR_NUMBERS": "399"})):
+            with self.subTest(argv=argv, env=env), patch.dict("os.environ", env, clear=True), \
+                    patch.object(life.sys, "argv", ["proposal_lifecycle.py", *argv]), \
+                    patch.object(life, "GitHub") as api, self.assertRaisesRegex(ValueError, "explicit PR numbers"):
+                life.main()
+            api.assert_not_called()
+
+    def test_manual_default_and_targeted_recovery_preserve_existing_behavior(self):
+        for argv, numbers in (([], None), (["--prs", "399,400"], {399, 400})):
+            with self.subTest(argv=argv), patch.dict("os.environ", {"SCHEDULED_SCAN": "false"}, clear=True), \
+                    patch.object(life.sys, "argv", ["proposal_lifecycle.py", *argv]), \
+                    patch.object(life, "GitHub"), patch.object(life, "Lifecycle") as factory:
+                life.main()
+                factory.return_value.reconcile.assert_called_once_with(numbers, scheduled=False, recover_rejected=False)
+
+    def setup_api(self, pulls):
+        api = Mock(repository="example/repo")
+        api.pages.return_value = pulls
+        saved_checks, saved_statuses = {}, {}
+        def request(path, method="GET", data=None):
+            if method == "GET" and "/pulls/" in path:
+                return next(p for p in pulls if path.endswith("/" + str(p["number"])))
+            if method == "GET" and path.split("?")[0].endswith("/status"):
+                head = path.split("?")[0].split("/")[-2]
+                return {"statuses": saved_statuses.get(head, [])}
+            if method == "GET" and "/check-runs?" in path:
+                head = path.split("/")[-2]
+                return {"check_runs": list(saved_checks.get(head, {}).values())}
+            if method == "POST" and "/statuses/" in path:
+                saved_statuses[path.split("/")[-1]] = [copy.deepcopy(data)]
+                return data
+            if method == "POST" and path.endswith("/check-runs"):
+                head = data["head_sha"]
+                created = {**copy.deepcopy(data), "id": len(saved_checks) + 100, "app": {"id": 15368}}
+                saved_checks.setdefault(head, {})[created["id"]] = created
+                return created
+            if method == "PATCH" and "/check-runs/" in path:
+                number = int(path.split("/")[-1])
+                for checks in saved_checks.values():
+                    if number in checks:
+                        checks[number].update(copy.deepcopy(data))
+                        return checks[number]
+            raise AssertionError((path, method))
+        api.request.side_effect = request
+        return api, saved_checks
+
+    def context(self, pull):
+        return {"pr": pull, "files": files(), "comments": [],
+                "state": {**initial(), "number": pull["number"]}, "comment_id": None,
+                "kind": "environment", "path": PATH, "blob": BLOB, "issue": ""}
+
+    def test_schedule_restores_old_missing_gates_outside_their_modulo_hour(self):
+        pulls = [pr(number=n, head={"sha": f"{n:040x}"}, updated_at="2026-11-01T00:00:00Z")
+                 for n in range(399, 403)]
+        api, saved = self.setup_api(pulls)
+        runner = life.Lifecycle(api, RULES, NOW.replace(hour=8))
+        with patch.object(runner, "context", side_effect=self.context):
+            runner.reconcile(scheduled=True)
+        self.assertEqual(set(saved), {p["head"]["sha"] for p in pulls})
+        for snapshot in audit.read_reconciliation_snapshots(api, pulls, RULES).values():
+            self.assertEqual(snapshot["reconciled_at"], life.iso(runner.now))
+            # Successful reconciliation is not proposal approval or acceptance.
+            self.assertEqual(snapshot["check"]["conclusion"], "action_required")
+        self.assertFalse(any("/reviews" in c.args[0] or "/merge" in c.args[0] for c in api.request.call_args_list))
+
+    def test_unchanged_pending_gate_records_new_successful_audit_without_duplicate_check(self):
+        pulls = [pr(updated_at="2026-11-01T00:00:00Z")]
+        api, saved = self.setup_api(pulls)
+        for at in (NOW, NOW + timedelta(hours=7)):
+            runner = life.Lifecycle(api, RULES, at)
+            with patch.object(runner, "context", side_effect=self.context):
+                runner.reconcile(scheduled=True)
+        self.assertEqual(len(saved[HEAD]), 1)
+        snapshot = audit.read_reconciliation_snapshots(api, pulls, RULES)[HEAD]
+        self.assertEqual(snapshot["reconciled_at"], life.iso(NOW + timedelta(hours=7)))
+        posts = [c for c in api.request.call_args_list if len(c.args) > 1 and c.args[1] == "POST"]
+        self.assertEqual(sum(c.args[0].endswith("/check-runs") for c in posts), 1)
+
+    def test_failed_member_cannot_create_successful_shared_head_audit(self):
+        pulls = [pr(number=399), pr(number=400)]
+        api, _ = self.setup_api(pulls)
+        runner = life.Lifecycle(api, RULES, NOW)
+        def context(pull):
+            if pull["number"] == 400:
+                raise ValueError("Malformed trusted lifecycle record")
+            return self.context(pull)
+        with patch.object(runner, "context", side_effect=context), self.assertRaises(ValueError):
+            runner.reconcile({399})
+        snapshot = audit.read_reconciliation_snapshots(api, pulls, RULES)[HEAD]
+        self.assertEqual(snapshot["pull_numbers"], [399, 400])
+        self.assertEqual(snapshot["attempted_at"], life.iso(NOW))
+        self.assertIsNone(snapshot["reconciled_at"])
+        self.assertEqual(snapshot["check"]["conclusion"], "action_required")
+
+    def test_uncertain_check_write_does_not_advance_successful_record(self):
+        pulls = [pr()]
+        api, _ = self.setup_api(pulls)
+        first = life.Lifecycle(api, RULES, NOW)
+        with patch.object(first, "context", side_effect=self.context): first.reconcile()
+        original_request = api.request.side_effect
+        def fail_check(path, method="GET", data=None):
+            if method == "PATCH" and "/check-runs/" in path:
+                raise sync.APIError(0, "Unknown write outcome")
+            return original_request(path, method, data)
+        api.request.side_effect = fail_check
+        second = life.Lifecycle(api, RULES, NOW + timedelta(hours=7))
+        with patch.object(second, "context", side_effect=self.context), self.assertRaises(sync.APIError):
+            second.reconcile()
+        snapshot = audit.read_reconciliation_snapshots(api, pulls, RULES)[HEAD]
+        self.assertEqual(snapshot["reconciled_at"], life.iso(NOW))
+
+    def test_status_write_failure_never_publishes_an_audit_marker(self):
+        pulls = [pr()]
+        api, saved = self.setup_api(pulls)
+        original_request = api.request.side_effect
+        def fail_status(path, method="GET", data=None):
+            if method == "POST" and "/statuses/" in path:
+                raise sync.APIError(503, "Status write failed")
+            return original_request(path, method, data)
+        api.request.side_effect = fail_status
+        runner = life.Lifecycle(api, RULES, NOW)
+        with patch.object(runner, "context", side_effect=self.context), self.assertRaises(sync.APIError):
+            runner.reconcile()
+        self.assertEqual(saved, {})
 
 
 if __name__ == "__main__":

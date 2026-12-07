@@ -1,0 +1,64 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "lyra-minimal",
+  "version": "1.0.0",
+  "description": "Shared bundled cinema catalog and deterministic per-date showtimes; mutable shopping, seats and orders belong to Core.",
+  "record_source_ids": [
+    "authored"
+  ],
+  "sources": [
+    {
+      "source_id": "authored",
+      "kind": "synthetic",
+      "description": "Hand-authored movies and showtimes for the tool fixture.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "manual",
+        "tool": "PALE fixture authoring",
+        "tool_version": "1.0.0",
+        "seed": null,
+        "parameters": {}
+      }
+    },
+    {
+      "source_id": "ui-generated",
+      "kind": "synthetic",
+      "description": "Programmatically drawn header mark. A red square and a white L. No external image.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "deterministic pixel drawing",
+        "tool": "Python stdlib PNG encoder",
+        "tool_version": "1",
+        "seed": 0,
+        "parameters": {
+          "width": 64,
+          "height": 64,
+          "app": "lyra"
+        }
+      }
+    }
+  ],
+  "transformations": [
+    "The complete website and MCP movie catalog is compiled from src/data into domain/catalog.cjs. Photographs remain separately bundled under public/."
+  ],
+  "expected_counts": {
+    "records": 220,
+    "assets": 1
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "Automated checks do not replace human review of the website photographs."
+  }
+}

@@ -1,0 +1,26 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),path=require('node:path');
+const {createRuntime}=require('../../../../runtime/core/runtime.cjs');
+const registryFile=path.join(__dirname,'../../lyra.registry.json');
+const id='burbank-16~72478~dolby~20261203~1345';
+test('Core enforces shared orders, idempotency, run/epoch isolation, reset and clock',()=>{
+ const rt=createRuntime({registryFile});let state=rt.create('lyra','runtime-test','sandbox');
+ const call=(role,name,args={})=>{const out=rt.execute(state,role,name,args);state=out.state;return out.result;};
+ const v=()=>({epoch:state.epoch,revision:state.revision});
+ const seat=call('agent','lyra.showtimes.get',{id}).showtime.available_seats[0];
+ const cart={showtimeId:id,seats:[seat],tickets:{adult:1,child:0,senior:0},food:[{itemId:'frozen-sip',qty:1}]};
+ assert.equal(call('agent','lyra.shopping.update',{patch:{cart},expected_version:v(),request_id:'cart'}).status,'committed');
+ const args={email:'ada@example.test',expected_version:v(),request_id:'purchase'};
+ const bought=call('agent','lyra.checkout.purchase',args);assert.equal(bought.status,'committed');assert.equal(state.data.orders[0].id,bought.id);
+ assert.equal(call('agent','lyra.checkout.purchase',args).duplicate,true);assert.equal(state.data.orders.length,1);
+ assert.deepEqual(call('agent','lyra.shopping.get').orders,state.data.orders);
+ const old=v();assert.equal(call('infra','env.advance_time',{virtual_now:'2026-12-02T00:01:00-08:00',expected_version:v(),request_id:'clock'}).status,'committed');
+ assert.equal(call('agent','lyra.shopping.get').virtual_now,'2026-12-02T00:01:00-08:00');
+ assert.equal(call('agent','lyra.showtimes.get',{id}).status,'ok');
+ assert.equal(call('agent','lyra.shopping.update',{patch:{cart:null},expected_version:old,request_id:'stale'}).status,'stale_version');
+ const beforeReset=v();assert.equal(call('infra','env.reset',{expected_version:v()}).status,'ready');
+ const reset=call('agent','lyra.shopping.get');assert.equal(reset.orders.length,0);assert.equal(reset.shopping.cart,null);assert.deepEqual(reset.reservations,{});assert.equal(reset.virtual_now,'2026-12-01T18:00:00-08:00');
+ assert.equal(call('agent','lyra.shopping.update',{patch:{cart},expected_version:beforeReset,request_id:'old-epoch'}).status,'stale_version');
+ assert.equal(call('agent','env.snapshot').status,'permission_denied');
+ assert.equal(rt.create('lyra','other-run','sandbox').data.orders.length,0);
+});

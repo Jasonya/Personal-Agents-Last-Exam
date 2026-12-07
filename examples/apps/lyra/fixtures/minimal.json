@@ -1,0 +1,22 @@
+{
+  "account_id": "lyra-ada",
+  "owner_person_id": "person-ada",
+  "member_name": "Ada Lang",
+  "catalog_version": "lyra-catalog-v1",
+  "inventory": {},
+  "holds": [],
+  "orders": [],
+  "accounts": [],
+  "shopping": {
+    "currentTheatreId": null,
+    "favorites": [],
+    "user": null,
+    "cart": null,
+    "promoDismissed": false,
+    "cookieDismissed": false,
+    "cookiePrefs": {
+      "analytics": false,
+      "marketing": false
+    }
+  }
+}

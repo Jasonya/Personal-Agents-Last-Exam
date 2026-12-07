@@ -1,0 +1,91 @@
+name: LifePack experimental example
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/lifepack/**'
+      - 'tests/lifepack/**'
+      - 'examples/lifepacks/**'
+      - 'runtime/**'
+      - 'apps/**'
+      - 'examples/apps/**'
+      - '*registry.json'
+      - 'examples/registry.json'
+      - 'package.json'
+      - 'LICENSE'
+      - '.github/workflows/lifepack-example.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/lifepack/**'
+      - 'tests/lifepack/**'
+      - 'examples/lifepacks/**'
+      - 'runtime/**'
+      - 'apps/**'
+      - 'examples/apps/**'
+      - '*registry.json'
+      - 'examples/registry.json'
+      - 'package.json'
+      - 'LICENSE'
+      - '.github/workflows/lifepack-example.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  example-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 22]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node scripts/lifepack/manifest.cjs examples/lifepacks/offer-start-date --check
+      - run: node --test tests/lifepack/*.test.cjs
+      - name: Build and check the seven scripted paths
+        run: |
+          node scripts/lifepack/to-harbor.cjs examples/lifepacks/offer-start-date/tasks/offer-start-date --out .artifacts/lifepack/offer-start-date
+          node scripts/lifepack/local-run.cjs .artifacts/lifepack/offer-start-date --check
+
+  harbor-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'harbor==0.27.0'
+      - name: Build the runnable example and isolation probe
+        run: |
+          node scripts/lifepack/to-harbor.cjs examples/lifepacks/offer-start-date/tasks/offer-start-date --out .artifacts/lifepack/offer-start-date
+          node scripts/lifepack/to-harbor.cjs examples/lifepacks/offer-start-date/tasks/offer-start-date --out .artifacts/lifepack/offer-start-date.probe --probe
+      - name: Run reference, do-nothing and isolation probe without model credentials
+        run: |
+          harbor run -p .artifacts/lifepack/offer-start-date -a oracle --jobs-dir .artifacts/harbor --job-name reference
+          harbor run -p .artifacts/lifepack/offer-start-date -a nop --jobs-dir .artifacts/harbor --job-name nop
+          harbor run -p .artifacts/lifepack/offer-start-date.probe -a oracle --jobs-dir .artifacts/harbor --job-name probe
+          node tests/lifepack/check-harbor.cjs .artifacts/harbor
+      - name: Retain current-revision evidence, including failed runs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: experimental-lifepack-harbor
+          path: |
+            .artifacts/harbor/
+            .artifacts/lifepack/*/lifepack-build.json
+          include-hidden-files: true
+          if-no-files-found: warn
