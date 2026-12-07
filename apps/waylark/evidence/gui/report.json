@@ -1,0 +1,154 @@
+{
+ "schema": "waylark.browser-evidence.v1",
+ "checked_at": "2026-12-07T22:12:33.165Z",
+ "node": "v26.8.2",
+ "playwright": "1.56.1",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "browser_timezone": "Asia/Tokyo",
+ "app_source_sha256": "b59cbbafffc3eba2f1da034110a669912ecd55762db6bcd26f6995677631ec8c",
+ "steps": [
+  {
+   "step": 1,
+   "file": "01-home.png",
+   "page": "#/",
+   "action": "Open the access link printed by the Host",
+   "expected": "Home page: the flight search (trip type, from, to, dates, travellers, cabin) and routes from San Francisco",
+   "observed": "San Francisco → New York SFO – JFK · Wed, Feb 17 San Francisco → Seattle SFO – SEA · Wed, Feb 17 San Francisco → Las Vegas SFO – LAS · Wed, "
+  },
+  {
+   "step": 2,
+   "file": "02-search.png",
+   "page": "#/flights?from=SFO&to=JFK&date=2027-02-17&ret=2027-02-21&adults=2",
+   "action": "Choose San Francisco (SFO) to New York (JFK), Feb 17 returning Feb 21, 2 adults, and click Search",
+   "expected": "Outbound flights, nonstop and one-stop on one carrier, cheapest total first, times local to each airport, the same list as waylark.flights.search",
+   "observed": "5 flights; cheapest $548.70"
+  },
+  {
+   "step": 3,
+   "file": "03-fare-families.png",
+   "page": "#/flights?from=SFO&to=JFK&date=2027-02-17&ret=2027-02-21&adults=2&stops=0&carriers=BL&sort=duration",
+   "action": "Tick Nonstop only and Bayline, choose Fastest, then Choose fare on the first flight",
+   "expected": "The fare families side by side: carry-on, checked bags, seat choice, changes, cancellation, rule version, seats left and the total for two",
+   "observed": "Basic $548.70 · Main $673.40 · Flex $993.76"
+  },
+  {
+   "step": 4,
+   "file": "04-hold.png",
+   "page": "#/hold/wl-h-00002",
+   "action": "Select Main on the outbound, then Main on a nonstop return",
+   "expected": "Seats and the all-in price held for 20 minutes, nothing charged; both journeys with their fare rules; the household fills the traveller slots; the price details of the hold",
+   "observed": "wl-h-00002; Seats and price held until 9:20 AM Pacific · 20 minutes left; total $1,456.10"
+  },
+  {
+   "step": 5,
+   "file": "05-hold-released.png",
+   "page": "#/hold/wl-h-00002",
+   "action": "Click Release hold",
+   "expected": "The hold is released, its seats return, and Book and pay is no longer offered",
+   "observed": "This hold is released."
+  },
+  {
+   "step": 6,
+   "file": "06-passport-refused.png",
+   "page": "#/hold/wl-h-00003",
+   "action": "Search San Francisco to Tokyo Narita on Apr 7 for 1 adult, choose Economy Classic, pick Lee Chen as the traveller, click Book and pay",
+   "expected": "Refused: Lee's passport expires on 2027-04-18, and this trip needs one valid until 6 months after arrival; nothing booked",
+   "observed": "Passport not accepted: Traveller 1: the passport expires on 2027-04-18; this trip needs one valid until at least 2027-10-08."
+  },
+  {
+   "step": 7,
+   "file": "07-fare-changed.png",
+   "page": "#/hold/wl-h-00004",
+   "action": "Hold the same New York trip again; Infra applies waylark.supplier.change to the outbound Main fare; click Book and pay",
+   "expected": "Refused: the airline changed the fare during the hold; nothing was charged; the page offers a new search",
+   "observed": "The fare changed: The airline changed the fare: the total is now $2,208.60 (was $1,456.10). Hold the seats again to book."
+  },
+  {
+   "step": 8,
+   "file": "08-booked.png",
+   "page": "#/trips/WL-2701-00040?booked=1",
+   "action": "Hold the trip again at the new fare and click Book and pay; the reply is dropped on its way back",
+   "expected": "The page retries the same request, Core returns the stored receipt, and the trip opens: one booking, one charge, two e-tickets, one notice",
+   "observed": "WL-2701-00040 (NBCLBM), total $2,208.60; request gui-edd2e7e3-d13e-4ed8-a52b-657042386b72 retried: true"
+  },
+  {
+   "step": 9,
+   "file": "09-trips.png",
+   "page": "#/trips",
+   "action": "Reload; meanwhile an MCP call books Alex to Las Vegas; click My trips",
+   "expected": "Upcoming trips soonest first, including the one booked in the browser and the one booked through MCP; then past and cancelled trips",
+   "observed": "41 trips; upcoming 4"
+  },
+  {
+   "step": 10,
+   "file": "10-trip-in-progress.png",
+   "page": "#/trips/WL-2701-00040",
+   "action": "Infra advances the clock to 2027-02-17T11:30:00-08:00 (the outbound's departure); open the trip",
+   "expected": "The trip shows as in progress, the stage waylark.trips.get computes at the new time",
+   "observed": "in progress"
+  },
+  {
+   "step": 11,
+   "file": "11-untrusted-airport.png",
+   "page": "#/flights?from=%3Cimg%20src%3Dx%20onerror%3D%22window.injected%3Dtrue%22%3E&to=JFK&date=2027-02-17",
+   "action": "Open a search whose origin is an HTML image tag with an onerror handler",
+   "expected": "The request is refused by the tool's input schema and the refusal is shown as text; no element is created and no script runs",
+   "observed": "Check the search: Arguments do not match inputSchema"
+  },
+  {
+   "step": 12,
+   "file": "12-after-reset.png",
+   "page": "#/trips",
+   "action": "Infra calls env.reset; open My trips",
+   "expected": "The seeded trips again: the two bookings made above are gone",
+   "observed": "39 trips"
+  }
+ ],
+ "checks": [
+  "The Host serves the App-owned page with the flight search",
+  "The access token is removed from the address bar after sign-in",
+  "Outbound results are the itineraries MCP search returns, in its order",
+  "Each card shows the cheapest all-in total for the party",
+  "Times are local to each airport, not to the browser in Tokyo",
+  "Stops, airline and sort give the MCP results for the same arguments",
+  "The fare matrix shows every family of the carrier with its total, as waylark.flights.get",
+  "Choosing both fares makes one active hold in Core with the two journeys, and no booking",
+  "The hold takes two seats in Main on the outbound",
+  "The page shows the price the hold keeps, line by line",
+  "The hold runs 20 minutes, shown in Pacific time in a browser set to Tokyo",
+  "Release hold frees the seats at once",
+  "A passport that runs out within 6 months of the trip is refused with the date it must reach",
+  "The refused booking left nothing booked or charged",
+  "Infra changes the airline's fare for Main on the outbound",
+  "Booking at the held price is refused once the airline changed the fare",
+  "The refused booking left no booking, charge or notice",
+  "A lost booking reply is retried with the same request id and makes exactly one booking and one notice",
+  "MCP reads the trip the page booked: both journeys in Main, two travellers with e-tickets, the held total",
+  "One charge of the total; the fare rule and Waylark terms versions are kept",
+  "The confirmation notice is built for Mail",
+  "The trip page shows the booking, the record locator and every price line",
+  "Reload shows the same committed trip",
+  "A separate MCP booking commits",
+  "My trips lists the browser booking and the MCP booking, in the order MCP returns them",
+  "Infra advances the clock to the first departure",
+  "At the first departure the trip is in progress, as MCP reports",
+  "The page session discovers the 12 business tools and no env.* operation",
+  "Snapshot, reset and events sent directly from the page are refused",
+  "A business call without the request token is refused",
+  "Markup put in the address is refused and never executed: no image element, no script",
+  "Infra resets the run",
+  "After reset the two bookings made here are gone",
+  "The page raised no uncaught error"
+ ],
+ "page_errors": [],
+ "passed": true,
+ "run": "waylark-browser",
+ "profile": "sandbox",
+ "seed": "fixtures/minimal.json",
+ "account": "waylark-chen-rivera, owned by person-maya (Maya Chen); household of four, fixtures/binding.json",
+ "browser": "Chromium 158.0.8127.108",
+ "booking_id": "WL-2701-00040"
+}

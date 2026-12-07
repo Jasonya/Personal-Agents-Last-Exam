@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "initial_time": "2027-01-05T09:00:00-08:00",
+  "apps": [
+    {"app_id": "waylark", "version": "0.1.0", "path": "waylark"}
+  ]
+}

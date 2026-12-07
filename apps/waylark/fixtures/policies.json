@@ -1,0 +1,33 @@
+{
+  "scenario": {
+    "allow": [
+      "waylark.airports.list",
+      "waylark.flights.search",
+      "waylark.flights.get",
+      "waylark.fares.families",
+      "waylark.policies.get",
+      "waylark.account.get",
+      "waylark.holds.get",
+      "waylark.trips.list",
+      "waylark.trips.get"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "waylark.airports.list",
+      "waylark.flights.search",
+      "waylark.flights.get",
+      "waylark.fares.families",
+      "waylark.policies.get",
+      "waylark.account.get",
+      "waylark.holds.get",
+      "waylark.trips.list",
+      "waylark.trips.get",
+      "waylark.holds.create",
+      "waylark.holds.release",
+      "waylark.bookings.confirm"
+    ],
+    "constraints": {}
+  }
+}

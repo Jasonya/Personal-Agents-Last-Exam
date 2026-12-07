@@ -1,0 +1,4 @@
+{
+  "read": {"name": "waylark.flights.search", "args": {"origin": "SFO", "destination": "JFK", "date": "2027-02-17"}},
+  "write": {"name": "waylark.holds.create", "args": {"journeys": [{"itinerary_id": "2027-02-17.BL1456", "family_id": "BL-main"}], "passengers": {"adults": 1}}}
+}

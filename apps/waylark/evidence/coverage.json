@@ -1,0 +1,372 @@
+[
+ {
+  "seed": "fixtures/minimal.json",
+  "bytes": 147475,
+  "sha256": "fd30651113a38f43f1e36a77c084cf4e6853913e304a36f75811de5e5295e5de",
+  "counting_zone": "America/Los_Angeles",
+  "window": [
+   "2025-01-01",
+   "2026-12-31"
+  ],
+  "seed_clock": "2027-01-05T09:00:00-08:00",
+  "airports": 18,
+  "carriers": 6,
+  "flights": 206,
+  "people": 4,
+  "bookings": 39,
+  "outcomes": {
+   "flown": 34,
+   "cancelled_by_traveller": 2,
+   "cancelled_by_carrier": 1,
+   "upcoming": 2
+  },
+  "months": [
+   {
+    "month": "2025-01",
+    "booked": 1,
+    "travel": 0,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 1,
+    "distinct_dates": 1
+   },
+   {
+    "month": "2025-02",
+    "booked": 2,
+    "travel": 2,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 3,
+    "distinct_dates": 4
+   },
+   {
+    "month": "2025-03",
+    "booked": 1,
+    "travel": 4,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 3,
+    "distinct_dates": 7
+   },
+   {
+    "month": "2025-04",
+    "booked": 1,
+    "travel": 2,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 2,
+    "distinct_dates": 3
+   },
+   {
+    "month": "2025-05",
+    "booked": 1,
+    "travel": 2,
+    "cancellations": 1,
+    "refunds": 0,
+    "credits": 1,
+    "notices": 3,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2025-06",
+    "booked": 2,
+    "travel": 0,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 2,
+    "distinct_dates": 2
+   },
+   {
+    "month": "2025-07",
+    "booked": 2,
+    "travel": 3,
+    "cancellations": 1,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 5,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2025-08",
+    "booked": 2,
+    "travel": 4,
+    "cancellations": 0,
+    "refunds": 1,
+    "credits": 0,
+    "notices": 5,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-09",
+    "booked": 2,
+    "travel": 2,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 3,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2025-10",
+    "booked": 2,
+    "travel": 4,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 4,
+    "distinct_dates": 7
+   },
+   {
+    "month": "2025-11",
+    "booked": 1,
+    "travel": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 2,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2025-12",
+    "booked": 2,
+    "travel": 5,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 5,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2026-01",
+    "booked": 1,
+    "travel": 4,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 2,
+    "distinct_dates": 6
+   },
+   {
+    "month": "2026-02",
+    "booked": 2,
+    "travel": 4,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 4,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2026-03",
+    "booked": 1,
+    "travel": 4,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 3,
+    "distinct_dates": 7
+   },
+   {
+    "month": "2026-04",
+    "booked": 1,
+    "travel": 0,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 1,
+    "distinct_dates": 1
+   },
+   {
+    "month": "2026-05",
+    "booked": 1,
+    "travel": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 3,
+    "distinct_dates": 6
+   },
+   {
+    "month": "2026-06",
+    "booked": 2,
+    "travel": 2,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 3,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2026-07",
+    "booked": 2,
+    "travel": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 5,
+    "distinct_dates": 7
+   },
+   {
+    "month": "2026-08",
+    "booked": 2,
+    "travel": 5,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 5,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2026-09",
+    "booked": 1,
+    "travel": 6,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 4,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2026-10",
+    "booked": 1,
+    "travel": 1,
+    "cancellations": 1,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 2,
+    "distinct_dates": 3
+   },
+   {
+    "month": "2026-11",
+    "booked": 3,
+    "travel": 1,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 4,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2026-12",
+    "booked": 3,
+    "travel": 7,
+    "cancellations": 0,
+    "refunds": 0,
+    "credits": 0,
+    "notices": 7,
+    "distinct_dates": 12
+   }
+  ],
+  "months_without_records": [],
+  "distinct_dates_total": 145,
+  "first": "2025-01-24",
+  "last": "2026-12-28",
+  "outside_window": [
+   {
+    "date": "2027-02-10",
+    "source": "travel",
+    "id": "WL-2612-00039",
+    "scheduled": true
+   },
+   {
+    "date": "2027-02-10",
+    "source": "travel",
+    "id": "WL-2612-00039",
+    "scheduled": true
+   },
+   {
+    "date": "2027-02-14",
+    "source": "travel",
+    "id": "WL-2612-00039",
+    "scheduled": true
+   },
+   {
+    "date": "2027-02-14",
+    "source": "travel",
+    "id": "WL-2612-00039",
+    "scheduled": true
+   },
+   {
+    "date": "2027-03-20",
+    "source": "travel",
+    "id": "WL-2611-00035",
+    "scheduled": true
+   },
+   {
+    "date": "2027-03-20",
+    "source": "travel",
+    "id": "WL-2611-00035",
+    "scheduled": true
+   },
+   {
+    "date": "2027-03-29",
+    "source": "travel",
+    "id": "WL-2611-00035",
+    "scheduled": true
+   },
+   {
+    "date": "2027-03-30",
+    "source": "travel",
+    "id": "WL-2611-00035",
+    "scheduled": true
+   }
+  ],
+  "real_fields": "airport names, IATA and ICAO codes, countries, municipalities and positions (OurAirports, public domain)",
+  "synthetic_fields": "carriers, routes, schedules, fare families, seats, fares, taxes and fees, Waylark terms, the household, its documents, trips, cancellations, refunds, credits, schedule changes and notices"
+ },
+ {
+  "seed": "fixtures/seeds/first-time.json",
+  "bytes": 53346,
+  "sha256": "11ea88367aa0aed74685a5609228b942f66ec288c0d6cdde45607288c5a40a83",
+  "counting_zone": "America/Los_Angeles",
+  "window": [
+   "2025-01-01",
+   "2026-12-31"
+  ],
+  "seed_clock": "2027-01-05T09:00:00-08:00",
+  "airports": 18,
+  "carriers": 6,
+  "flights": 206,
+  "people": 1,
+  "bookings": 0,
+  "outcomes": {},
+  "months": [],
+  "months_without_records": [
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11",
+   "2026-12"
+  ],
+  "distinct_dates_total": 0,
+  "first": null,
+  "last": null,
+  "outside_window": [],
+  "real_fields": "airport names, IATA and ICAO codes, countries, municipalities and positions (OurAirports, public domain)",
+  "synthetic_fields": "carriers, routes, schedules, fare families, seats, fares, taxes and fees, Waylark terms, the household, its documents, trips, cancellations, refunds, credits, schedule changes and notices"
+ }
+]

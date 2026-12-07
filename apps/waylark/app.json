@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "app_id": "waylark",
+  "version": "0.1.0",
+  "core_api_version": "1.2.0",
+  "maintainer": {
+    "contact": "Repository issue / PR tagged app:waylark (@Jasonya)"
+  },
+  "license": "MIT",
+  "entrypoint": "plugin.cjs",
+  "service": "service.cjs",
+  "tools": "tools.json",
+  "schemas": {
+    "seed": "schemas/seed.schema.json",
+    "state": "schemas/state.schema.json",
+    "events": "schemas/events.schema.json"
+  },
+  "fixtures": {
+    "seed": "fixtures/minimal.json",
+    "binding": "fixtures/binding.json",
+    "policies": "fixtures/policies.json"
+  },
+  "dependencies": [],
+  "event_types": [
+    "waylark.supplier.change"
+  ],
+  "capabilities": {
+    "modes": [
+      "synthetic"
+    ],
+    "resources": true,
+    "ui": "reviewer bridge",
+    "real_delivery": false
+  },
+  "limitations": [
+    "Synthetic travel agency: no real ticket, payment, airline or hotel is contacted.",
+    "First version: flight search, fare families, holds, booking with passengers and documents, trips and the booking-confirmation Mail notice; hotels and rate plans, changes, cancellations and refunds under both policies, supplier requests, packages, travellers and permissions, Calendar, Contacts and Files follow (see README).",
+    "Airports come from OurAirports (public domain); carriers, schedules, fares and seats are generated."
+  ],
+  "resources": {
+    "catalog": "contribution/assets.catalog.json",
+    "directory": "assets"
+  },
+  "dataset": "contribution/dataset.json",
+  "contribution": "contribution/contribution.json"
+}

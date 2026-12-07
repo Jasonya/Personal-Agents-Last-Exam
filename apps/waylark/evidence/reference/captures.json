@@ -1,0 +1,76 @@
+{
+ "schema": "waylark.reference-captures.v1",
+ "pack": "Trip.com US recordings made by a computer-use agent on its own lanes, 2026-11-20 to 2026-12-02 (raw/captures-us100)",
+ "captures": [
+  {
+   "file": "ref-1-flight-results.png",
+   "workflow": "1. Flight search",
+   "source_url": "https://us.trip.com/flights/showfarefirst?dcity=nyc&acity=atl&dcityid=633&acityid=704&ddate=2027-02-10&rdate=2027-02-13&dairport=jfk&aairport=atl&triptype=ow&class=y&lowpricesource=searchform&quantity=1&searchboxarg=t&nonstoponly=off&locale=en-US&curr=USD",
+   "captured_at": "2026-12-01T09:05:33.055+00:00",
+   "capture": "3554",
+   "lane": "lane1",
+   "lane_id": "3553",
+   "viewport": {
+    "width": 1336,
+    "height": 798,
+    "device_pixel_ratio": 1
+   },
+   "scroll": {
+    "x": 0,
+    "y": 0
+   },
+   "browser": "158.0.8127.36",
+   "sha256": "85eacb70554376aab90caf5a0bd50f0f127f57c66da187dc6cb6d98c98e03203",
+   "bytes": 429811,
+   "signed_in": false,
+   "masked": "nothing: signed out, no form filled"
+  },
+  {
+   "file": "ref-2-fare-families.png",
+   "workflow": "1. Fare families",
+   "source_url": "https://us.trip.com/flights/showfarefirst?dcity=nyc&acity=atl&dcityid=633&acityid=704&ddate=2027-02-10&rdate=2027-02-13&dairport=jfk&aairport=atl&triptype=ow&class=y&lowpricesource=searchform&quantity=1&searchboxarg=t&nonstoponly=off&locale=en-US&curr=USD&midpolicyid=1%3ANYC-CLT%3AAA2624%7C2%3ACLT-ATL%3AAA553",
+   "captured_at": "2026-12-02T01:51:17.458+00:00",
+   "capture": "5278",
+   "lane": "lane1",
+   "lane_id": "5277",
+   "viewport": {
+    "width": 1336,
+    "height": 798,
+    "device_pixel_ratio": 1
+   },
+   "scroll": {
+    "x": 0,
+    "y": 0
+   },
+   "browser": "158.0.8127.36",
+   "sha256": "7d0ebc3feb51c5be2dbf3c5379e0d22edc84e03af2ee916f072c5f4d3f29b82d",
+   "bytes": 257771,
+   "signed_in": false,
+   "masked": "nothing: signed out, no form filled"
+  },
+  {
+   "file": "ref-3-traveller-details.png",
+   "workflow": "3. Booking: travellers and price",
+   "source_url": "https://us.trip.com/flights/passenger?pagesource=list&triptype=OW&class=Y&quantity=1&childqty=0&babyqty=0&dcity=nyc&acity=alb&dairport=jfk&aairport=alb&ddate=2027-02-10&dcityid=633&acityid=1865&dcityName=New+York&acityName=Albany&midSelectPrice=212.69&locale=en-US&curr=USD&txid=1-mf-20261202005832021-WEB",
+   "captured_at": "2026-12-02T00:59:37.986+00:00",
+   "capture": "5208",
+   "lane": "lane1",
+   "lane_id": "5207",
+   "viewport": {
+    "width": 1336,
+    "height": 798,
+    "device_pixel_ratio": 1
+   },
+   "scroll": {
+    "x": 0,
+    "y": 0
+   },
+   "browser": "158.0.8127.36",
+   "sha256": "b1b328eb996ba5e91594a8302538e6035ceccd4bf1a39b39262299598d23385b",
+   "bytes": 187474,
+   "signed_in": false,
+   "masked": "nothing: signed out, no form filled",
+   "url_note": "session parameters removed: jumpTime, remarkTokenKey, shortPolicyId"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "schema": "waylark.airports-sample.v1",
+ "source": {
+  "name": "OurAirports",
+  "url": "https://ourairports.com/data/",
+  "file": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+  "licence": "Public domain (OurAirports data dedication)",
+  "retrieved_at": "2026-12-07T21:36:11Z",
+  "sha256": "9cd57b5d5553a332a43d44e69eb2f0c893c64cc8a0d19c8391b912c5d4783f39"
+ },
+ "set_by_hand": "city as shown and the IANA time zone of each airport",
+ "airports": [
+  {
+   "code": "JFK",
+   "icao": "KJFK",
+   "name": "John F. Kennedy International Airport",
+   "municipality": "New York",
+   "city": "New York",
+   "country": "US",
+   "zone": "America/New_York",
+   "position": [
+    40.6394,
+    -73.7793
+   ],
+   "ourairports_id": 3622
+  },
+  {
+   "code": "BOS",
+   "icao": "KBOS",
+   "name": "Boston Logan International Airport",
+   "municipality": "Boston",
+   "city": "Boston",
+   "country": "US",
+   "zone": "America/New_York",
+   "position": [
+    42.362,
+    -71.0079
+   ],
+   "ourairports_id": 3422
+  },
+  {
+   "code": "ALB",
+   "icao": "KALB",
+   "name": "Albany International Airport",
+   "municipality": "Albany",
+   "city": "Albany",
+   "country": "US",
+   "zone": "America/New_York",
+   "position": [
+    42.7483,
+    -73.8017
+   ],
+   "ourairports_id": 3371
+  },
+  {
+   "code": "IAD",
+   "icao": "KIAD",
+   "name": "Washington Dulles International Airport",
+   "municipality": "Dulles",
+   "city": "Washington",
+   "country": "US",
+   "zone": "America/New_York",
+   "position": [
+    38.9445,
+    -77.4558
+   ],
+   "ourairports_id": 3602
+  },
+  {
+   "code": "ATL",
+   "icao": "KATL",
+   "name": "Hartsfield Jackson Atlanta International Airport",
+   "municipality": "Atlanta",
+   "city": "Atlanta",
+   "country": "US",
+   "zone": "America/New_York",
+   "position": [
+    33.6367,
+    -84.4281
+   ],
+   "ourairports_id": 3384
+  },
+  {
+   "code": "MIA",
+   "icao": "KMIA",
+   "name": "Miami International Airport",
+   "municipality": "Miami",
+   "city": "Miami",
+   "country": "US",
+   "zone": "America/New_York",
+   "position": [
+    25.796,
+    -80.2898
+   ],
+   "ourairports_id": 3685
+  },
+  {
+   "code": "ORD",
+   "icao": "KORD",
+   "name": "Chicago O'Hare International Airport",
+   "municipality": "Chicago",
+   "city": "Chicago",
+   "country": "US",
+   "zone": "America/Chicago",
+   "position": [
+    41.9786,
+    -87.9048
+   ],
+   "ourairports_id": 3754
+  },
+  {
+   "code": "DFW",
+   "icao": "KDFW",
+   "name": "Dallas Fort Worth International Airport",
+   "municipality": "Dallas-Fort Worth",
+   "city": "Dallas",
+   "country": "US",
+   "zone": "America/Chicago",
+   "position": [
+    32.8968,
+    -97.038
+   ],
+   "ourairports_id": 3488
+  },
+  {
+   "code": "DEN",
+   "icao": "KDEN",
+   "name": "Denver International Airport",
+   "municipality": "Denver",
+   "city": "Denver",
+   "country": "US",
+   "zone": "America/Denver",
+   "position": [
+    39.86,
+    -104.6738
+   ],
+   "ourairports_id": 3486
+  },
+  {
+   "code": "LAS",
+   "icao": "KLAS",
+   "name": "Harry Reid International Airport",
+   "municipality": "Las Vegas",
+   "city": "Las Vegas",
+   "country": "US",
+   "zone": "America/Los_Angeles",
+   "position": [
+    36.0834,
+    -115.1518
+   ],
+   "ourairports_id": 3631
+  },
+  {
+   "code": "LAX",
+   "icao": "KLAX",
+   "name": "Los Angeles International Airport",
+   "municipality": "Los Angeles",
+   "city": "Los Angeles",
+   "country": "US",
+   "zone": "America/Los_Angeles",
+   "position": [
+    33.9425,
+    -118.408
+   ],
+   "ourairports_id": 3632
+  },
+  {
+   "code": "SFO",
+   "icao": "KSFO",
+   "name": "San Francisco International Airport",
+   "municipality": "San Francisco",
+   "city": "San Francisco",
+   "country": "US",
+   "zone": "America/Los_Angeles",
+   "position": [
+    37.6198,
+    -122.3748
+   ],
+   "ourairports_id": 3878
+  },
+  {
+   "code": "SEA",
+   "icao": "KSEA",
+   "name": "Seattle–Tacoma International Airport",
+   "municipality": "Seattle",
+   "city": "Seattle",
+   "country": "US",
+   "zone": "America/Los_Angeles",
+   "position": [
+    47.4479,
+    -122.3103
+   ],
+   "ourairports_id": 3875
+  },
+  {
+   "code": "HNL",
+   "icao": "PHNL",
+   "name": "Daniel K. Inouye International Airport",
+   "municipality": "Honolulu, Oahu",
+   "city": "Honolulu",
+   "country": "US",
+   "zone": "Pacific/Honolulu",
+   "position": [
+    21.3184,
+    -157.9257
+   ],
+   "ourairports_id": 5453
+  },
+  {
+   "code": "LHR",
+   "icao": "EGLL",
+   "name": "London Heathrow Airport",
+   "municipality": "London",
+   "city": "London",
+   "country": "GB",
+   "zone": "Europe/London",
+   "position": [
+    51.4707,
+    -0.4599
+   ],
+   "ourairports_id": 2434
+  },
+  {
+   "code": "CDG",
+   "icao": "LFPG",
+   "name": "Charles de Gaulle International Airport",
+   "municipality": "Paris (Roissy-en-France, Val-d'Oise)",
+   "city": "Paris",
+   "country": "FR",
+   "zone": "Europe/Paris",
+   "position": [
+    49.009,
+    2.5541
+   ],
+   "ourairports_id": 4185
+  },
+  {
+   "code": "NRT",
+   "icao": "RJAA",
+   "name": "Narita International Airport",
+   "municipality": "Narita",
+   "city": "Tokyo",
+   "country": "JP",
+   "zone": "Asia/Tokyo",
+   "position": [
+    35.7686,
+    140.3887
+   ],
+   "ourairports_id": 5531
+  },
+  {
+   "code": "CUN",
+   "icao": "MMUN",
+   "name": "Cancún International Airport",
+   "municipality": "Cancún",
+   "city": "Cancún",
+   "country": "MX",
+   "zone": "America/Cancun",
+   "position": [
+    21.0408,
+    -86.8735
+   ],
+   "ourairports_id": 4762
+  }
+ ]
+}

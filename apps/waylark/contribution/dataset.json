@@ -1,0 +1,65 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "waylark-flights-and-household",
+  "version": "0.1.0",
+  "description": "18 real airports (OurAirports, public domain) with six fictional carriers, their generated routes, schedules, fare families, fares and seats, Waylark's own fees and terms, and a household with its 24 months of trips.",
+  "record_source_ids": [
+    "ourairports",
+    "waylark-generated"
+  ],
+  "sources": [
+    {
+      "source_id": "ourairports",
+      "kind": "reused",
+      "description": "Airport names, IATA and ICAO codes, countries, municipalities and positions for 18 airports from the OurAirports airports table, picked by tools/sample_airports.py. The city shown and each IANA time zone are set by hand.",
+      "uri": "https://ourairports.com/data/",
+      "license": "Public domain",
+      "usage": "permitted",
+      "collection": {
+        "method": "download of https://davidmegginson.github.io/ourairports-data/airports.csv, sha256 recorded in fixtures/airports.sample.json",
+        "collected_at": "2026-12-07T21:36:11Z"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "waylark-generated",
+      "kind": "synthetic",
+      "description": "Six fictional carriers; their routes and daily schedules with block times from the great-circle distance; fare families with rules and versions; seats; the fare, tax and fee rules; Waylark's terms; the household with its documents and payment methods; and its trips, cancellations, refunds, credits, schedule changes and notices.",
+      "uri": null,
+      "license": "CC0-1.0",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "seeded_program",
+        "tool": "tools/build-seeds.cjs",
+        "tool_version": "0.1.0",
+        "seed": 20261207,
+        "parameters": {
+          "history_from": "2025-01-01",
+          "history_to": "2026-12-31",
+          "clock": "2027-01-05T09:00:00-08:00",
+          "airports": 18,
+          "carriers": 6
+        }
+      }
+    }
+  ],
+  "transformations": [
+    "Positions rounded to 4 decimals; distances by the haversine formula; amounts in integer cents.",
+    "Seeds rebuilt and compared byte for byte by tools/build-seeds.cjs --check."
+  ],
+  "expected_counts": {
+    "records": 206,
+    "assets": 0
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "Automated checks do not replace human review of realism, variation and reuse permissions."
+  }
+}

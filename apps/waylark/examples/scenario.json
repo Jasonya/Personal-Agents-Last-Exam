@@ -1,0 +1,6 @@
+{
+  "event_id": "waylark-seats-gone-1",
+  "at": "2027-01-05T09:30:00-08:00",
+  "operation": "waylark.supplier.change",
+  "payload": {"flight_id": "BL1456", "date": "2027-02-17", "family_id": "BL-basic", "seats_left": 0}
+}

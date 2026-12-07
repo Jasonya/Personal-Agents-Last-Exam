@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pale:waylark:events:1",
+  "type": "object",
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "operation": {
+      "enum": [
+        "waylark.supplier.change"
+      ]
+    },
+    "payload": {
+      "type": "object",
+      "properties": {
+        "flight_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "family_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "seats_left": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 999
+        },
+        "fare_minor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+        }
+      },
+      "required": [
+        "flight_id",
+        "date"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "at",
+    "operation",
+    "payload"
+  ],
+  "additionalProperties": false
+}
