@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "app_id": "openstay",
+  "version": "0.1.0",
+  "core_api_version": "1.2.0",
+  "maintainer": {
+    "contact": "Repository issue / PR tagged app:openstay (@Jasonya)"
+  },
+  "license": "MIT",
+  "entrypoint": "plugin.cjs",
+  "service": "service.cjs",
+  "tools": "tools.json",
+  "schemas": {
+    "seed": "schemas/seed.schema.json",
+    "state": "schemas/state.schema.json",
+    "events": "schemas/events.schema.json"
+  },
+  "fixtures": {
+    "seed": "fixtures/minimal.json",
+    "binding": "fixtures/binding.json",
+    "policies": "fixtures/policies.json"
+  },
+  "dependencies": [],
+  "event_types": [
+    "openstay.listing.adjust"
+  ],
+  "capabilities": {
+    "modes": [
+      "synthetic"
+    ],
+    "resources": true,
+    "ui": "reviewer bridge",
+    "real_delivery": false
+  },
+  "limitations": [
+    "Synthetic vacation rentals: no real booking, payment or host is contacted.",
+    "First version: search with the map, listing pages and calendars, the price breakdown, Instant Book, trips and the booking-confirmation Mail notice; request-to-book, host responses, changes, cancellations and refunds, wishlists, party permissions, Calendar, Contacts and Files follow (see README).",
+    "Listing facts, prices, calendars, ratings and review dates come from Inside Airbnb (CC BY 4.0); titles, descriptions, names and review text are generated."
+  ],
+  "resources": {
+    "catalog": "contribution/assets.catalog.json",
+    "directory": "assets"
+  },
+  "dataset": "contribution/dataset.json",
+  "contribution": "contribution/contribution.json"
+}

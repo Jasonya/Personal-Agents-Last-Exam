@@ -1,0 +1,34 @@
+{
+  "scenario": {
+    "allow": [
+      "openstay.cities.list",
+      "openstay.cities.get",
+      "openstay.listings.search",
+      "openstay.listings.get",
+      "openstay.calendar.get",
+      "openstay.stays.quote",
+      "openstay.policies.get",
+      "openstay.account.get",
+      "openstay.trips.list",
+      "openstay.trips.get"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "openstay.cities.list",
+      "openstay.cities.get",
+      "openstay.listings.search",
+      "openstay.listings.get",
+      "openstay.calendar.get",
+      "openstay.stays.quote",
+      "openstay.policies.get",
+      "openstay.account.get",
+      "openstay.trips.list",
+      "openstay.trips.get",
+      "openstay.bookings.preview",
+      "openstay.bookings.confirm"
+    ],
+    "constraints": {}
+  }
+}

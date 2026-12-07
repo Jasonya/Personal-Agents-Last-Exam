@@ -1,0 +1,8 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "openstay-assets",
+  "app_id": "openstay",
+  "dataset_ref": "dataset.json",
+  "assets": [],
+  "extensions": []
+}

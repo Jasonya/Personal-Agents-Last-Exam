@@ -1,0 +1,9 @@
+{
+  "event_id": "openstay-host-blocks-nights-1",
+  "at": "2027-01-05T09:30:00-08:00",
+  "operation": "openstay.listing.adjust",
+  "payload": {
+    "listing_id": "os-par-022",
+    "close": {"from": "2027-02-19", "to": "2027-02-21"}
+  }
+}

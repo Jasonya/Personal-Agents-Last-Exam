@@ -1,0 +1,180 @@
+{
+ "schema": "openstay.browser-evidence.v1",
+ "checked_at": "2026-12-07T21:29:52.272Z",
+ "node": "v26.8.2",
+ "playwright": "1.56.1",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "browser_timezone": "Asia/Tokyo",
+ "app_source_sha256": "ed8b0f33758611aebf16d15b946e72ef9d2cbfaa1d5320b323a2e2b9e9a7c569",
+ "steps": [
+  {
+   "step": 1,
+   "file": "01-home.png",
+   "page": "#/",
+   "action": "Open the access link printed by the Host",
+   "expected": "Home page: the search bar, the three cities with their listing counts and currencies, and room types",
+   "observed": "⌂ San Francisco San Francisco United States · 100 stays · prices in USD ⌂ London London United Kingdom · 100 stays · prices in GBP ⌂ Paris Paris France · 100 st"
+  },
+  {
+   "step": 2,
+   "file": "02-search.png",
+   "page": "#/s?city=paris&checkin=2027-02-10&checkout=2027-02-13&adults=2",
+   "action": "In the search bar choose Paris, Feb 10 to Feb 13, 2 adults, and click Search",
+   "expected": "Stays that can be booked for those nights and two guests, each with its nightly price and total; the map shows one pin per listing on the page",
+   "observed": "49 stays in Paris · Feb 10 – 13, 2027 · 2 guests; 18 pins"
+  },
+  {
+   "step": 3,
+   "file": "03-search-filtered.png",
+   "page": "#/s?city=paris&checkin=2027-02-10&checkout=2027-02-13&adults=2&instant=1&amenity=kitchen&sort=price_asc",
+   "action": "Tick Instant Book and Kitchen, choose Sort: Price: low to high, then click a pin on the map",
+   "expected": "Fewer stays, cheapest total first, the same list as MCP search with instant_only, amenities [kitchen] and price_asc; the clicked pin and its card are highlighted",
+   "observed": "25 stays in Paris · Feb 10 – 13, 2027 · 2 guests; totals start €509.14, €534.77, €646.08"
+  },
+  {
+   "step": 4,
+   "file": "04-listing.png",
+   "page": "#/rooms/os-par-001?checkin=2027-02-10&checkout=2027-02-13&adults=2",
+   "action": "Click the highlighted listing",
+   "expected": "Listing page: drawn pictures, host and response record, amenities, two months of calendar with the stay marked, house rules, the cancellation policy with its version, reviews with dates, and the exact price breakdown",
+   "observed": "Cozy 1-bedroom rental unit in Batignolles-Monceau; total €509.14"
+  },
+  {
+   "step": 5,
+   "file": "05-calendar-min-stay.png",
+   "page": "#/rooms/os-par-001?checkin=2027-02-10&checkout=2027-02-11&adults=2",
+   "action": "On the calendar click Feb 10, then Feb 11",
+   "expected": "A one-night stay: the booking box names the minimum stay for that check-in date and Reserve is not offered",
+   "observed": "Minimum stay for this check-in date is 3 nights"
+  },
+  {
+   "step": 6,
+   "file": "06-too-many-guests.png",
+   "page": "#/rooms/os-par-001?checkin=2027-02-10&checkout=2027-02-13&adults=5",
+   "action": "Pick Feb 10 to Feb 13 again, then set Adults to 5",
+   "expected": "The booking box names the most guests the place holds; Reserve is not offered",
+   "observed": "This place has a maximum of 4 guests"
+  },
+  {
+   "step": 7,
+   "file": "07-confirm-and-pay.png",
+   "page": "#/book/os-par-001?checkin=2027-02-10&checkout=2027-02-13&adults=2&pv=os-pv-00001",
+   "action": "Set Adults back to 2 and click Reserve",
+   "expected": "Confirm and pay: the trip, the household's payment methods, the cancellation policy with its version and the price details of the preview",
+   "observed": "preview os-pv-00001, total €509.14"
+  },
+  {
+   "step": 8,
+   "file": "08-card-declined.png",
+   "page": "#/book/os-par-001?checkin=2027-02-10&checkout=2027-02-13&adults=2&pv=os-pv-00001",
+   "action": "Choose the Lumen card ending 0004 and click Confirm and pay",
+   "expected": "Refused: the card was declined; no booking, no charge; the other cards can still be chosen",
+   "observed": "Payment declined: Lumen ending 0004 was declined. Choose another payment method."
+  },
+  {
+   "step": 9,
+   "file": "09-price-changed.png",
+   "page": "#/book/os-par-001?checkin=2027-02-10&checkout=2027-02-13&adults=2&pv=os-pv-00001",
+   "action": "Infra applies openstay.listing.adjust (+€10.00 a night); choose the Harbor card ending 4417 and click Confirm and pay",
+   "expected": "Refused: the total changed since the review; nothing was charged; the page offers a new review",
+   "observed": "The price changed: The total is now €542.74 (was €509.14). Review the stay again."
+  },
+  {
+   "step": 10,
+   "file": "10-booked.png",
+   "page": "#/trips/OS-2701-00038?booked=1",
+   "action": "Review again and click Confirm and pay; the reply to the first confirm is dropped on its way back",
+   "expected": "The page retries the same request, Core returns the stored receipt, and the trip opens: one booking, one charge, one notice",
+   "observed": "OS-2701-00038, total €542.74; request gui-58a8395f-d37e-464c-b694-011b7d30814d retried: true"
+  },
+  {
+   "step": 11,
+   "file": "11-trips.png",
+   "page": "#/trips",
+   "action": "Reload; meanwhile an MCP call books London for one adult; click Trips",
+   "expected": "Upcoming trips soonest first, including the one booked in the browser and the one booked through MCP; then where you have been, then cancelled",
+   "observed": "39 trips; upcoming 4"
+  },
+  {
+   "step": 12,
+   "file": "12-trip-checked-in.png",
+   "page": "#/trips/OS-2701-00038",
+   "action": "Infra advances the clock to 2027-02-10T16:00:00+01:00 (check-in time in Paris); open the trip",
+   "expected": "The trip shows as in progress, the stage openstay.trips.get computes at the new time in the city's zone",
+   "observed": "in progress"
+  },
+  {
+   "step": 13,
+   "file": "13-untrusted-city.png",
+   "page": "#/s?city=%3Cimg%20src%3Dx%20onerror%3D%22window.injected%3Dtrue%22%3E",
+   "action": "Open a search whose city is an HTML image tag with an onerror handler",
+   "expected": "The request is refused by the tool's input schema and the refusal is shown as text; no element is created and no script runs",
+   "observed": "Arguments do not match inputSchema"
+  },
+  {
+   "step": 14,
+   "file": "14-after-reset.png",
+   "page": "#/trips",
+   "action": "Infra calls env.reset; open Trips",
+   "expected": "The seeded trips again: the two bookings made above are gone",
+   "observed": "37 trips"
+  }
+ ],
+ "checks": [
+  "The Host serves the App-owned page with one tile per city",
+  "The access token is removed from the address bar after sign-in",
+  "The heading counts the stays MCP search finds for these dates and guests",
+  "Results are in the order MCP returns them",
+  "The map has one pin for each listing on the page, and no other",
+  "Each card carries the total for the dates",
+  "Filters and sort give the MCP results for the same arguments",
+  "Price: low to high orders by the total for the dates",
+  "The map follows the filters: its pins are again exactly the listings on the page",
+  "A result has a minimum stay of two nights or more for Feb 10",
+  "Clicking its map pin highlights the matching card",
+  "The listing page shows the listing MCP returns",
+  "The price breakdown is the MCP quote, line by line, to the cent",
+  "The calendar marks the same open and taken nights as MCP",
+  "The cancellation policy shows its version",
+  "A stay shorter than the minimum is refused with the minimum for that check-in date",
+  "Reserve is not offered for a stay that breaks a rule",
+  "A party larger than the place is refused with its capacity",
+  "Reserve makes one preview in Core and charges nothing",
+  "The payment page shows the preview's total",
+  "Payment methods are listed without card numbers",
+  "A declined card is refused with the reason and nothing is booked",
+  "Infra raises the nightly price of the listing",
+  "Paying the old total is refused with the new one",
+  "The refused payment left no booking, charge or notice",
+  "The new review is a new preview with the raised total",
+  "A lost confirm reply is retried with the same request id and makes exactly one booking and one notice",
+  "MCP reads the trip the page booked: the listing, nights, party and the reviewed total",
+  "The booking keeps the policy version and one charge of the total",
+  "The confirmation notice is built for Mail",
+  "The trip page shows the booking, its dates and every price line",
+  "Booked is shown in Pacific time in a browser set to Tokyo",
+  "Reload shows the same committed trip",
+  "A separate MCP booking commits",
+  "Trips lists the browser booking and the MCP booking, in the order MCP returns them",
+  "Infra advances the clock to check-in time in Paris",
+  "At check-in time the trip is in progress, as MCP reports",
+  "The page session discovers the 12 business tools and no env.* operation",
+  "Snapshot, reset and events sent directly from the page are refused",
+  "A business call without the request token is refused",
+  "Markup put in the address is refused and never executed: no image element, no script",
+  "Infra resets the run",
+  "After reset the two bookings made here are gone",
+  "The page raised no uncaught error"
+ ],
+ "page_errors": [],
+ "passed": true,
+ "run": "openstay-browser",
+ "profile": "sandbox",
+ "seed": "fixtures/minimal.json",
+ "account": "openstay-chen-rivera, owned by person-maya (Maya Chen); household of four, fixtures/binding.json",
+ "browser": "Chromium 158.0.8127.108",
+ "booking_id": "OS-2701-00038"
+}

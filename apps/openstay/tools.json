@@ -1,0 +1,1816 @@
+[
+  {
+    "name": "openstay.cities.list",
+    "description": "The cities, with their currency, time zone, listing count and the date their data was collected.",
+    "read_only": true,
+    "scope": "openstay.cities.list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "cities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "city_id",
+              "name",
+              "currency",
+              "zone",
+              "listing_count"
+            ],
+            "properties": {},
+            "additionalProperties": true
+          },
+          "maxItems": 20
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "cities"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.cities.get",
+    "description": "One city: its tax rule, map bounds and neighbourhoods with their outlines (GeoJSON MultiPolygon, [lng, lat]) and listing counts.",
+    "read_only": true,
+    "scope": "openstay.cities.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "city_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "city_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "city": {
+          "type": "object",
+          "required": [
+            "city_id",
+            "name",
+            "currency",
+            "zone",
+            "tax"
+          ],
+          "properties": {},
+          "additionalProperties": true
+        },
+        "bounds": {
+          "type": "object",
+          "required": [
+            "south",
+            "west",
+            "north",
+            "east"
+          ],
+          "properties": {},
+          "additionalProperties": true
+        },
+        "neighbourhoods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "listing_count",
+              "geometry"
+            ],
+            "properties": {},
+            "additionalProperties": true
+          },
+          "maxItems": 200
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "city",
+        "bounds",
+        "neighbourhoods"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.listings.search",
+    "description": "Search a city. With dates, only stays that can be booked for the whole party count, and each carries its total. Filters for neighbourhood, nightly price, room type, bedrooms, beds, amenities, Instant Book and Superhost combine; sorts by recommended, price (the total when dates are given), rating or review count. 18 a page with the exact total; map pins are exactly the listings on the page.",
+    "read_only": true,
+    "scope": "openstay.listings.search",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "city_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "neighbourhood_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "maxItems": 30
+        },
+        "checkin": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "checkout": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "guests": {
+          "type": "object",
+          "properties": {
+            "adults": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "children": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "infants": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "pets": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "required": [
+            "adults"
+          ],
+          "additionalProperties": false
+        },
+        "price_min_minor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        "price_max_minor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        "room_types": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "Entire home/apt",
+              "Private room",
+              "Shared room",
+              "Hotel room"
+            ]
+          },
+          "maxItems": 4
+        },
+        "bedrooms_min": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20
+        },
+        "beds_min": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 30
+        },
+        "amenities": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "wifi",
+              "kitchen",
+              "washer",
+              "dryer",
+              "ac",
+              "heating",
+              "workspace",
+              "tv",
+              "parking",
+              "pool",
+              "hot_tub",
+              "gym",
+              "ev",
+              "crib",
+              "patio",
+              "self_checkin",
+              "pets",
+              "elevator",
+              "breakfast",
+              "fireplace",
+              "step_free",
+              "long_term"
+            ]
+          },
+          "maxItems": 22
+        },
+        "instant_only": {
+          "type": "boolean"
+        },
+        "superhost_only": {
+          "type": "boolean"
+        },
+        "sort": {
+          "enum": [
+            "recommended",
+            "price_asc",
+            "price_desc",
+            "rating_desc",
+            "reviews_desc"
+          ]
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        }
+      },
+      "required": [
+        "city_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "city": {
+          "type": "object",
+          "required": [
+            "city_id",
+            "name",
+            "currency"
+          ],
+          "properties": {},
+          "additionalProperties": true
+        },
+        "checkin": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "checkout": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "guests": {
+          "type": "object",
+          "properties": {
+            "adults": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "children": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "infants": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "pets": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "required": [
+            "adults"
+          ],
+          "additionalProperties": false
+        },
+        "sort": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 20
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "per_page": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "listing_id",
+              "title",
+              "room_type",
+              "accommodates",
+              "nightly_minor",
+              "currency",
+              "position"
+            ],
+            "properties": {
+              "listing_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "nightly_minor": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000000
+              },
+              "total_minor": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000000
+              },
+              "currency": {
+                "enum": [
+                  "USD",
+                  "GBP",
+                  "EUR"
+                ]
+              }
+            },
+            "additionalProperties": true
+          },
+          "maxItems": 100
+        },
+        "facets": {
+          "type": "object",
+          "required": [
+            "neighbourhoods",
+            "room_types"
+          ],
+          "properties": {},
+          "additionalProperties": true
+        },
+        "map": {
+          "type": "object",
+          "properties": {
+            "bounds": {
+              "type": "object",
+              "required": [
+                "south",
+                "west",
+                "north",
+                "east"
+              ],
+              "properties": {},
+              "additionalProperties": true
+            },
+            "pins": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "listing_id": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                  },
+                  "position": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "price_minor": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 1000000000
+                  }
+                },
+                "required": [
+                  "listing_id",
+                  "position",
+                  "price_minor"
+                ],
+                "additionalProperties": false
+              },
+              "maxItems": 100
+            }
+          },
+          "required": [
+            "bounds",
+            "pins"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "city",
+        "checkin",
+        "checkout",
+        "guests",
+        "sort",
+        "page",
+        "pages",
+        "per_page",
+        "total",
+        "items",
+        "facets",
+        "map"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.listings.get",
+    "description": "A listing: what it is and holds, amenities by group, house rules, the host and their response record, the cancellation policy in force with its version, reviews with their dates (review text is synthetic and marked so) and two months of its calendar.",
+    "read_only": true,
+    "scope": "openstay.listings.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "listing_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "checkin": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "checkout": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "month": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}$"
+        }
+      },
+      "required": [
+        "listing_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "listing": {
+          "type": "object",
+          "required": [
+            "listing_id",
+            "title",
+            "room_type",
+            "accommodates",
+            "nightly_minor",
+            "cleaning_minor",
+            "house_rules",
+            "amenities"
+          ],
+          "properties": {
+            "listing_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            }
+          },
+          "additionalProperties": true
+        },
+        "host": {
+          "type": "object",
+          "required": [
+            "host_id",
+            "name",
+            "superhost"
+          ],
+          "properties": {},
+          "additionalProperties": true
+        },
+        "cancellation_policy": {
+          "type": "object",
+          "required": [
+            "policy_id",
+            "version",
+            "name",
+            "summary",
+            "rules"
+          ],
+          "properties": {
+            "policy_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "version": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            }
+          },
+          "additionalProperties": true
+        },
+        "reviews": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "review_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "reviewer": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 60
+              },
+              "stars": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "text": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 600
+              },
+              "synthetic": {
+                "const": true
+              }
+            },
+            "required": [
+              "review_id",
+              "date",
+              "reviewer",
+              "stars",
+              "text",
+              "synthetic"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 20
+        },
+        "calendar": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "month": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}$"
+              },
+              "days": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "past": {
+                      "type": "boolean"
+                    },
+                    "available": {
+                      "type": "boolean"
+                    },
+                    "min_nights": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 1125
+                    }
+                  },
+                  "required": [
+                    "date",
+                    "past",
+                    "available",
+                    "min_nights"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 31
+              }
+            },
+            "required": [
+              "month",
+              "days"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "listing",
+        "host",
+        "cancellation_policy",
+        "reviews",
+        "calendar"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.calendar.get",
+    "description": "Months of a listing's calendar: each night open or not (open on the calendar and held by no booking), and the minimum stay for a check-in on that date.",
+    "read_only": true,
+    "scope": "openstay.calendar.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "listing_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "month": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}$"
+        },
+        "months": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        }
+      },
+      "required": [
+        "listing_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "listing_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "months": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "month": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}$"
+              },
+              "days": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "past": {
+                      "type": "boolean"
+                    },
+                    "available": {
+                      "type": "boolean"
+                    },
+                    "min_nights": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 1125
+                    }
+                  },
+                  "required": [
+                    "date",
+                    "past",
+                    "available",
+                    "min_nights"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 31
+              }
+            },
+            "required": [
+              "month",
+              "days"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "listing_id",
+        "months"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.stays.quote",
+    "description": "Whether a stay can be booked for this party, every rule it breaks with its own message, and the exact price breakdown: nights, any long-stay discount, cleaning, service fee, taxes and the total, in the city's currency.",
+    "read_only": true,
+    "scope": "openstay.stays.quote",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "listing_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "checkin": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "checkout": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "guests": {
+          "type": "object",
+          "properties": {
+            "adults": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "children": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "infants": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "pets": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "required": [
+            "adults"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "listing_id",
+        "checkin",
+        "checkout"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "listing_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "checkin": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "checkout": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "guests": {
+          "type": "object",
+          "properties": {
+            "adults": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "children": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "infants": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "pets": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "required": [
+            "adults"
+          ],
+          "additionalProperties": false
+        },
+        "bookable": {
+          "type": "boolean"
+        },
+        "instant_book": {
+          "type": "boolean"
+        },
+        "problems": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "message": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 200
+              }
+            },
+            "required": [
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10
+        },
+        "quote": {
+          "anyOf": [
+            {
+              "type": "object",
+              "required": [
+                "currency",
+                "nights",
+                "lines",
+                "total_minor"
+              ],
+              "properties": {
+                "currency": {
+                  "enum": [
+                    "USD",
+                    "GBP",
+                    "EUR"
+                  ]
+                },
+                "total_minor": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              },
+              "additionalProperties": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cancellation_policy": {
+          "type": "object",
+          "required": [
+            "policy_id",
+            "version",
+            "name",
+            "summary",
+            "rules"
+          ],
+          "properties": {
+            "policy_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "version": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "listing_id",
+        "checkin",
+        "checkout",
+        "guests",
+        "bookable",
+        "instant_book",
+        "problems",
+        "quote",
+        "cancellation_policy"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.policies.get",
+    "description": "The published rules: fees, long-stay discounts, each city's tax, the cancellation policies with their current and earlier versions, and how bookings work.",
+    "read_only": true,
+    "scope": "openstay.policies.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "fees": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "taxes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "city_id",
+              "currency"
+            ],
+            "properties": {},
+            "additionalProperties": true
+          },
+          "maxItems": 20
+        },
+        "cancellation_policies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "policy_id",
+              "version",
+              "name",
+              "summary",
+              "rules"
+            ],
+            "properties": {
+              "policy_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              }
+            },
+            "additionalProperties": true
+          },
+          "maxItems": 20
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 600
+          },
+          "maxItems": 40
+        },
+        "counting_zone": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40
+        },
+        "preview_minutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "fees",
+        "taxes",
+        "cancellation_policies",
+        "rules",
+        "counting_zone",
+        "preview_minutes"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.account.get",
+    "description": "The household: travellers and payment methods (never a card number or a verification code).",
+    "read_only": true,
+    "scope": "openstay.account.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "account_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "owner_person_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "people": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "person_id",
+              "name"
+            ],
+            "properties": {},
+            "additionalProperties": true
+          },
+          "maxItems": 20
+        },
+        "payment_methods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "payment_method_id",
+              "label"
+            ],
+            "properties": {},
+            "additionalProperties": true
+          },
+          "maxItems": 30
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "account_id",
+        "owner_person_id",
+        "people",
+        "payment_methods"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.trips.list",
+    "description": "Trips: in progress and upcoming first (soonest first), then completed and cancelled (most recent first), with the stage computed at the current time in each city's zone.",
+    "read_only": true,
+    "scope": "openstay.trips.list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "stage": {
+          "enum": [
+            "upcoming",
+            "in_progress",
+            "completed",
+            "cancelled"
+          ]
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000
+          }
+        },
+        "trips": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "booking_id",
+              "status",
+              "stage",
+              "listing",
+              "checkin",
+              "checkout",
+              "quote",
+              "policy"
+            ],
+            "properties": {
+              "booking_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "status": {
+                "enum": [
+                  "confirmed",
+                  "cancelled"
+                ]
+              },
+              "stage": {
+                "enum": [
+                  "upcoming",
+                  "in_progress",
+                  "completed",
+                  "cancelled"
+                ]
+              }
+            },
+            "additionalProperties": true
+          },
+          "maxItems": 50
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "total",
+        "offset",
+        "limit",
+        "counts",
+        "trips"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.trips.get",
+    "description": "One trip: the listing, dates and party, every price line, the policy version it keeps, charges, refunds and its notices.",
+    "read_only": true,
+    "scope": "openstay.trips.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "booking_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "booking_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "trip": {
+          "type": "object",
+          "required": [
+            "booking_id",
+            "status",
+            "stage",
+            "listing",
+            "checkin",
+            "checkout",
+            "quote",
+            "policy"
+          ],
+          "properties": {
+            "booking_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "status": {
+              "enum": [
+                "confirmed",
+                "cancelled"
+              ]
+            },
+            "stage": {
+              "enum": [
+                "upcoming",
+                "in_progress",
+                "completed",
+                "cancelled"
+              ]
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "trip"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.bookings.preview",
+    "description": "Review an Instant Book stay before paying: re-checks the nights, the minimum stay and the party, and holds the quoted total for 15 minutes. Nothing is charged and no night is held.",
+    "read_only": false,
+    "scope": "openstay.bookings.preview",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "listing_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "checkin": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "checkout": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "guests": {
+          "type": "object",
+          "properties": {
+            "adults": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "children": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16
+            },
+            "infants": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "pets": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "required": [
+            "adults"
+          ],
+          "additionalProperties": false
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "listing_id",
+        "checkin",
+        "checkout",
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "preview": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "preview"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "openstay.bookings.confirm",
+    "description": "Book the stay a preview describes and pay with a household payment method. Re-checks the nights, the minimum stay, the party and the total; any change refuses the booking and charges nothing. A card that needs verification takes the code its holder gives.",
+    "read_only": false,
+    "scope": "openstay.bookings.confirm",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "preview_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "payment_method_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "verification_code": {
+          "type": "string",
+          "pattern": "^\\d{6}$"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "preview_id",
+        "payment_method_id",
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "openstay"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "booking_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "trip": {
+          "type": "object",
+          "required": [
+            "booking_id",
+            "status",
+            "stage",
+            "listing",
+            "checkin",
+            "checkout",
+            "quote",
+            "policy"
+          ],
+          "properties": {
+            "booking_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "status": {
+              "enum": [
+                "confirmed",
+                "cancelled"
+              ]
+            },
+            "stage": {
+              "enum": [
+                "upcoming",
+                "in_progress",
+                "completed",
+                "cancelled"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "notice_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "booking_id",
+        "trip",
+        "notice_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

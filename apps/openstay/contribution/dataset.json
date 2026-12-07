@@ -1,0 +1,64 @@
+{
+  "schema_version": "pale.dataset.v1",
+  "dataset_id": "openstay-listings-and-household",
+  "version": "0.1.0",
+  "description": "A 300-listing sample of Inside Airbnb data for San Francisco, London and Paris (room types, capacities, amenities, nightly prices, minimum stays, calendars, ratings and review dates) with generated titles, fees, policies, a household and its 24 months of trips.",
+  "record_source_ids": [
+    "inside-airbnb-listings",
+    "openstay-generated"
+  ],
+  "sources": [
+    {
+      "source_id": "inside-airbnb-listings",
+      "kind": "reused",
+      "description": "Listings, calendars, minimum-stay rules, neighbourhood outlines and review dates from Inside Airbnb, as built into the external OpenStay site's database; 100 listings from each of 3 cities, drawn by tools/sample_listings.py with a fixed seed. Carried: room and property type, capacity, bedrooms, beds, baths, amenities, nightly price, minimum and maximum nights, rating and its categories, review counts and dates, approximate position, simplified neighbourhood outlines, the per-night calendar. Not carried: listing names, descriptions, review text, host and reviewer names, photographs. Per-listing source ids: contribution/provenance.json.",
+      "uri": "https://insideairbnb.com/get-the-data/",
+      "license": "CC-BY-4.0",
+      "usage": "permitted",
+      "collection": {
+        "method": "fixed-seed sample (tools/sample_listings.py) of the Inside Airbnb release as built into the external OpenStay site's database; city data dates 2026-09-14 (San Francisco), 2026-09-17 (London), 2026-09-16 (Paris)",
+        "collected_at": "2026-12-07T12:50:00-08:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "openstay-generated",
+      "kind": "synthetic",
+      "description": "Titles and descriptions written from each listing's facts, host and reviewer names, review text (derived when read, src/reviews.cjs), host response records, cleaning fees, Instant Book, cancellation policies with versions, house rules, the fee and tax tables, the household and its trips, cancellations, refunds, reviews and notices.",
+      "uri": null,
+      "license": "CC0-1.0",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "seeded_program",
+        "tool": "tools/build-seeds.cjs",
+        "tool_version": "0.1.0",
+        "seed": 20261207,
+        "parameters": {
+          "history_from": "2025-01-01",
+          "history_to": "2026-12-31",
+          "clock": "2027-01-05T09:00:00-08:00",
+          "per_city": 100
+        }
+      }
+    }
+  ],
+  "transformations": [
+    "Neighbourhood outlines simplified (Douglas-Peucker) and rounded to 5 decimals; prices to integer minor units; minimum stays by date kept as ranges.",
+    "Seeds rebuilt and compared byte for byte by tools/build-seeds.cjs --check."
+  ],
+  "expected_counts": {
+    "records": 300,
+    "assets": 0
+  },
+  "quality_policy": {
+    "duplicate_records": "reject",
+    "duplicate_assets": "reject",
+    "missing_assets": "allow_declared"
+  },
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "notes": "Automated checks do not replace human review of realism, variation and reuse permissions."
+  }
+}

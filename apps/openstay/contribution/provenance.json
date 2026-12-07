@@ -1,0 +1,2413 @@
+{
+ "schema": "openstay.provenance.v1",
+ "source": {
+  "name": "Inside Airbnb",
+  "url": "https://insideairbnb.com/get-the-data/",
+  "licence": "CC BY 4.0",
+  "attribution": "Data from Inside Airbnb (insideairbnb.com), CC BY 4.0. Names are regenerated pseudonyms."
+ },
+ "carried": "room and property type, capacity, bedrooms, beds, bathrooms, amenities, nightly price, minimum and maximum nights, rating and categories, review counts and dates, approximate position, neighbourhood geometry (simplified), currency, data date, the per-night calendar",
+ "generated": "titles, descriptions, host and reviewer names, review text, fees beyond the nightly price, house rules, cancellation policies, the household and its history",
+ "listings": [
+  {
+   "listing_id": "os-sf-001",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 841631160929179971
+  },
+  {
+   "listing_id": "os-sf-002",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1245838
+  },
+  {
+   "listing_id": "os-sf-003",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 11610521
+  },
+  {
+   "listing_id": "os-sf-004",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1742529326499819044
+  },
+  {
+   "listing_id": "os-sf-005",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 884390038934087158
+  },
+  {
+   "listing_id": "os-sf-006",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 710858113747559363
+  },
+  {
+   "listing_id": "os-sf-007",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 884419385483424561
+  },
+  {
+   "listing_id": "os-sf-008",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 965421478685477333
+  },
+  {
+   "listing_id": "os-sf-009",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 9684127
+  },
+  {
+   "listing_id": "os-sf-010",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1438661589143331284
+  },
+  {
+   "listing_id": "os-sf-011",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 31778644
+  },
+  {
+   "listing_id": "os-sf-012",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1535946
+  },
+  {
+   "listing_id": "os-sf-013",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1213828093151939496
+  },
+  {
+   "listing_id": "os-sf-014",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 805030435056833413
+  },
+  {
+   "listing_id": "os-sf-015",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 44553770
+  },
+  {
+   "listing_id": "os-sf-016",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 8904047
+  },
+  {
+   "listing_id": "os-sf-017",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1461613365556838134
+  },
+  {
+   "listing_id": "os-sf-018",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1650471925042846354
+  },
+  {
+   "listing_id": "os-sf-019",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 7146663
+  },
+  {
+   "listing_id": "os-sf-020",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 5114942
+  },
+  {
+   "listing_id": "os-sf-021",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 17419327
+  },
+  {
+   "listing_id": "os-sf-022",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 748773532976477292
+  },
+  {
+   "listing_id": "os-sf-023",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 784011309092883074
+  },
+  {
+   "listing_id": "os-sf-024",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1518406816331116492
+  },
+  {
+   "listing_id": "os-sf-025",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 895507060098369063
+  },
+  {
+   "listing_id": "os-sf-026",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 808622402293119774
+  },
+  {
+   "listing_id": "os-sf-027",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 21583195
+  },
+  {
+   "listing_id": "os-sf-028",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 669776926501094655
+  },
+  {
+   "listing_id": "os-sf-029",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 32572501
+  },
+  {
+   "listing_id": "os-sf-030",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 842150395554996807
+  },
+  {
+   "listing_id": "os-sf-031",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1123402670568038006
+  },
+  {
+   "listing_id": "os-sf-032",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 49081984
+  },
+  {
+   "listing_id": "os-sf-033",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 24065926
+  },
+  {
+   "listing_id": "os-sf-034",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 808623668228024320
+  },
+  {
+   "listing_id": "os-sf-035",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1305153738551036475
+  },
+  {
+   "listing_id": "os-sf-036",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1502200882453690355
+  },
+  {
+   "listing_id": "os-sf-037",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 6836411
+  },
+  {
+   "listing_id": "os-sf-038",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 808637795215077790
+  },
+  {
+   "listing_id": "os-sf-039",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1242761305153379447
+  },
+  {
+   "listing_id": "os-sf-040",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1253201074858558842
+  },
+  {
+   "listing_id": "os-sf-041",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1506702
+  },
+  {
+   "listing_id": "os-sf-042",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 644166268519481880
+  },
+  {
+   "listing_id": "os-sf-043",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 594748725812628473
+  },
+  {
+   "listing_id": "os-sf-044",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 49634202
+  },
+  {
+   "listing_id": "os-sf-045",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 29421648
+  },
+  {
+   "listing_id": "os-sf-046",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 594833612711329476
+  },
+  {
+   "listing_id": "os-sf-047",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 32293596
+  },
+  {
+   "listing_id": "os-sf-048",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 51754361
+  },
+  {
+   "listing_id": "os-sf-049",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 51106622
+  },
+  {
+   "listing_id": "os-sf-050",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 684234806697030831
+  },
+  {
+   "listing_id": "os-sf-051",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1230529278572782571
+  },
+  {
+   "listing_id": "os-sf-052",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1354488919869297358
+  },
+  {
+   "listing_id": "os-sf-053",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1970257
+  },
+  {
+   "listing_id": "os-sf-054",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 576058168975574747
+  },
+  {
+   "listing_id": "os-sf-055",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 48233813
+  },
+  {
+   "listing_id": "os-sf-056",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 47748204
+  },
+  {
+   "listing_id": "os-sf-057",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1673353293194107714
+  },
+  {
+   "listing_id": "os-sf-058",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 7220035
+  },
+  {
+   "listing_id": "os-sf-059",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1020533046114817657
+  },
+  {
+   "listing_id": "os-sf-060",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 49081860
+  },
+  {
+   "listing_id": "os-sf-061",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1663722762894942878
+  },
+  {
+   "listing_id": "os-sf-062",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1124869534527301139
+  },
+  {
+   "listing_id": "os-sf-063",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1444503049425643836
+  },
+  {
+   "listing_id": "os-sf-064",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 640696495676441706
+  },
+  {
+   "listing_id": "os-sf-065",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 22430481
+  },
+  {
+   "listing_id": "os-sf-066",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 30515115
+  },
+  {
+   "listing_id": "os-sf-067",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 19478755
+  },
+  {
+   "listing_id": "os-sf-068",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 442397
+  },
+  {
+   "listing_id": "os-sf-069",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 22718099
+  },
+  {
+   "listing_id": "os-sf-070",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1116773805926151337
+  },
+  {
+   "listing_id": "os-sf-071",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1643556026281329505
+  },
+  {
+   "listing_id": "os-sf-072",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 14705126
+  },
+  {
+   "listing_id": "os-sf-073",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 18810325
+  },
+  {
+   "listing_id": "os-sf-074",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 44323323
+  },
+  {
+   "listing_id": "os-sf-075",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1467408945789735731
+  },
+  {
+   "listing_id": "os-sf-076",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 2592518
+  },
+  {
+   "listing_id": "os-sf-077",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 23650448
+  },
+  {
+   "listing_id": "os-sf-078",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 628475675507957305
+  },
+  {
+   "listing_id": "os-sf-079",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 25254687
+  },
+  {
+   "listing_id": "os-sf-080",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 30043513
+  },
+  {
+   "listing_id": "os-sf-081",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 39727845
+  },
+  {
+   "listing_id": "os-sf-082",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 900333397824658862
+  },
+  {
+   "listing_id": "os-sf-083",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 583510908866176824
+  },
+  {
+   "listing_id": "os-sf-084",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1511341642875319841
+  },
+  {
+   "listing_id": "os-sf-085",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1614753400305943039
+  },
+  {
+   "listing_id": "os-sf-086",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 961900
+  },
+  {
+   "listing_id": "os-sf-087",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1309796576924806504
+  },
+  {
+   "listing_id": "os-sf-088",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1121825337931690168
+  },
+  {
+   "listing_id": "os-sf-089",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1345774991090819009
+  },
+  {
+   "listing_id": "os-sf-090",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 36421114
+  },
+  {
+   "listing_id": "os-sf-091",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1530835875806337206
+  },
+  {
+   "listing_id": "os-sf-092",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1583105411804619563
+  },
+  {
+   "listing_id": "os-sf-093",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1373300527942510491
+  },
+  {
+   "listing_id": "os-sf-094",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 593253
+  },
+  {
+   "listing_id": "os-sf-095",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1547477
+  },
+  {
+   "listing_id": "os-sf-096",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1368246317037732847
+  },
+  {
+   "listing_id": "os-sf-097",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 34470646
+  },
+  {
+   "listing_id": "os-sf-098",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1686487394771043669
+  },
+  {
+   "listing_id": "os-sf-099",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 45975078
+  },
+  {
+   "listing_id": "os-sf-100",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "San Francisco",
+   "data_date": "2026-09-14",
+   "source_listing_id": 1608148624026899849
+  },
+  {
+   "listing_id": "os-ldn-001",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 28838351
+  },
+  {
+   "listing_id": "os-ldn-002",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 41405613
+  },
+  {
+   "listing_id": "os-ldn-003",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 736765691077350308
+  },
+  {
+   "listing_id": "os-ldn-004",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1290305776347636459
+  },
+  {
+   "listing_id": "os-ldn-005",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1201347638786190587
+  },
+  {
+   "listing_id": "os-ldn-006",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1693522923430093063
+  },
+  {
+   "listing_id": "os-ldn-007",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 53805474
+  },
+  {
+   "listing_id": "os-ldn-008",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1672590854425049990
+  },
+  {
+   "listing_id": "os-ldn-009",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1294287309527492666
+  },
+  {
+   "listing_id": "os-ldn-010",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 50329894
+  },
+  {
+   "listing_id": "os-ldn-011",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 619113898812144198
+  },
+  {
+   "listing_id": "os-ldn-012",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1264392118745070060
+  },
+  {
+   "listing_id": "os-ldn-013",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 957331405774418960
+  },
+  {
+   "listing_id": "os-ldn-014",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 19655253
+  },
+  {
+   "listing_id": "os-ldn-015",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 46443844
+  },
+  {
+   "listing_id": "os-ldn-016",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 26038269
+  },
+  {
+   "listing_id": "os-ldn-017",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1680494030048534763
+  },
+  {
+   "listing_id": "os-ldn-018",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 997677536246406261
+  },
+  {
+   "listing_id": "os-ldn-019",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1303570600287709141
+  },
+  {
+   "listing_id": "os-ldn-020",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 984200579465538077
+  },
+  {
+   "listing_id": "os-ldn-021",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1190776537909451404
+  },
+  {
+   "listing_id": "os-ldn-022",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 5772843
+  },
+  {
+   "listing_id": "os-ldn-023",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1919337
+  },
+  {
+   "listing_id": "os-ldn-024",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1696413224923233269
+  },
+  {
+   "listing_id": "os-ldn-025",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1176859090474975926
+  },
+  {
+   "listing_id": "os-ldn-026",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1382748695335635000
+  },
+  {
+   "listing_id": "os-ldn-027",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1240547896325803914
+  },
+  {
+   "listing_id": "os-ldn-028",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1280303546782734882
+  },
+  {
+   "listing_id": "os-ldn-029",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1452054519878533633
+  },
+  {
+   "listing_id": "os-ldn-030",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1262320537305254331
+  },
+  {
+   "listing_id": "os-ldn-031",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 694541759853401212
+  },
+  {
+   "listing_id": "os-ldn-032",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1551554485718877071
+  },
+  {
+   "listing_id": "os-ldn-033",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 51631708
+  },
+  {
+   "listing_id": "os-ldn-034",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1706210633318682998
+  },
+  {
+   "listing_id": "os-ldn-035",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1693762163388600687
+  },
+  {
+   "listing_id": "os-ldn-036",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1233122065155865891
+  },
+  {
+   "listing_id": "os-ldn-037",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1714579827316647810
+  },
+  {
+   "listing_id": "os-ldn-038",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 53275573
+  },
+  {
+   "listing_id": "os-ldn-039",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1276933399688982332
+  },
+  {
+   "listing_id": "os-ldn-040",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 696866239311161175
+  },
+  {
+   "listing_id": "os-ldn-041",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 825186593090605626
+  },
+  {
+   "listing_id": "os-ldn-042",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1628220376003692326
+  },
+  {
+   "listing_id": "os-ldn-043",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 715731391589474356
+  },
+  {
+   "listing_id": "os-ldn-044",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1014285760716448999
+  },
+  {
+   "listing_id": "os-ldn-045",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 45695378
+  },
+  {
+   "listing_id": "os-ldn-046",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 635227517710182574
+  },
+  {
+   "listing_id": "os-ldn-047",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1455810104764199225
+  },
+  {
+   "listing_id": "os-ldn-048",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1283513771015477516
+  },
+  {
+   "listing_id": "os-ldn-049",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1574538700048342024
+  },
+  {
+   "listing_id": "os-ldn-050",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 968692310272876480
+  },
+  {
+   "listing_id": "os-ldn-051",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 28535711
+  },
+  {
+   "listing_id": "os-ldn-052",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1197885517843283982
+  },
+  {
+   "listing_id": "os-ldn-053",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 704039687234466419
+  },
+  {
+   "listing_id": "os-ldn-054",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1104939900228000479
+  },
+  {
+   "listing_id": "os-ldn-055",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1549168638011432002
+  },
+  {
+   "listing_id": "os-ldn-056",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 7626786
+  },
+  {
+   "listing_id": "os-ldn-057",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 867988086324500806
+  },
+  {
+   "listing_id": "os-ldn-058",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1241993302094424708
+  },
+  {
+   "listing_id": "os-ldn-059",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1299045361733505702
+  },
+  {
+   "listing_id": "os-ldn-060",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 812965221393381345
+  },
+  {
+   "listing_id": "os-ldn-061",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 12340837
+  },
+  {
+   "listing_id": "os-ldn-062",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 50473444
+  },
+  {
+   "listing_id": "os-ldn-063",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1174737363475529937
+  },
+  {
+   "listing_id": "os-ldn-064",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 758790765361977138
+  },
+  {
+   "listing_id": "os-ldn-065",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 973323941642692458
+  },
+  {
+   "listing_id": "os-ldn-066",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 998511712507549318
+  },
+  {
+   "listing_id": "os-ldn-067",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 4924263
+  },
+  {
+   "listing_id": "os-ldn-068",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 44929682
+  },
+  {
+   "listing_id": "os-ldn-069",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1290724248709882654
+  },
+  {
+   "listing_id": "os-ldn-070",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1381339261972164983
+  },
+  {
+   "listing_id": "os-ldn-071",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 12551776
+  },
+  {
+   "listing_id": "os-ldn-072",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1652303773406196930
+  },
+  {
+   "listing_id": "os-ldn-073",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 9649866
+  },
+  {
+   "listing_id": "os-ldn-074",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 34898150
+  },
+  {
+   "listing_id": "os-ldn-075",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1370323786015523896
+  },
+  {
+   "listing_id": "os-ldn-076",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1115840679904830320
+  },
+  {
+   "listing_id": "os-ldn-077",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 52420401
+  },
+  {
+   "listing_id": "os-ldn-078",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1486885685555148426
+  },
+  {
+   "listing_id": "os-ldn-079",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 985207885337751374
+  },
+  {
+   "listing_id": "os-ldn-080",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 907931334651023056
+  },
+  {
+   "listing_id": "os-ldn-081",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1707824310047947918
+  },
+  {
+   "listing_id": "os-ldn-082",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1464450907301257435
+  },
+  {
+   "listing_id": "os-ldn-083",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1689329024748665590
+  },
+  {
+   "listing_id": "os-ldn-084",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1348522184267060238
+  },
+  {
+   "listing_id": "os-ldn-085",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 49956549
+  },
+  {
+   "listing_id": "os-ldn-086",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 16930484
+  },
+  {
+   "listing_id": "os-ldn-087",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 43448624
+  },
+  {
+   "listing_id": "os-ldn-088",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1739908934552478625
+  },
+  {
+   "listing_id": "os-ldn-089",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1107833957152965812
+  },
+  {
+   "listing_id": "os-ldn-090",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 883238424971326444
+  },
+  {
+   "listing_id": "os-ldn-091",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1497821573433426557
+  },
+  {
+   "listing_id": "os-ldn-092",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1577465658430344434
+  },
+  {
+   "listing_id": "os-ldn-093",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1311837
+  },
+  {
+   "listing_id": "os-ldn-094",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1232557741906558606
+  },
+  {
+   "listing_id": "os-ldn-095",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 4316890
+  },
+  {
+   "listing_id": "os-ldn-096",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 54365009
+  },
+  {
+   "listing_id": "os-ldn-097",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1339884922704804047
+  },
+  {
+   "listing_id": "os-ldn-098",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1445651148602938211
+  },
+  {
+   "listing_id": "os-ldn-099",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 1684660226507254236
+  },
+  {
+   "listing_id": "os-ldn-100",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "London",
+   "data_date": "2026-09-17",
+   "source_listing_id": 52018774
+  },
+  {
+   "listing_id": "os-par-001",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1578107591780810686
+  },
+  {
+   "listing_id": "os-par-002",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1458021380862815718
+  },
+  {
+   "listing_id": "os-par-003",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1697734917453029886
+  },
+  {
+   "listing_id": "os-par-004",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 45720830
+  },
+  {
+   "listing_id": "os-par-005",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 648559403917991534
+  },
+  {
+   "listing_id": "os-par-006",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1400735246817212703
+  },
+  {
+   "listing_id": "os-par-007",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1546278203645449364
+  },
+  {
+   "listing_id": "os-par-008",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1649368224958199297
+  },
+  {
+   "listing_id": "os-par-009",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 975092271615401581
+  },
+  {
+   "listing_id": "os-par-010",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1642683262811195555
+  },
+  {
+   "listing_id": "os-par-011",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 795223
+  },
+  {
+   "listing_id": "os-par-012",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 6273747
+  },
+  {
+   "listing_id": "os-par-013",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 844117250886625930
+  },
+  {
+   "listing_id": "os-par-014",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1368163444925761964
+  },
+  {
+   "listing_id": "os-par-015",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 3788506
+  },
+  {
+   "listing_id": "os-par-016",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1308472514773484629
+  },
+  {
+   "listing_id": "os-par-017",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 37434636
+  },
+  {
+   "listing_id": "os-par-018",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 861509223984153682
+  },
+  {
+   "listing_id": "os-par-019",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 41142959
+  },
+  {
+   "listing_id": "os-par-020",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1536232417190673299
+  },
+  {
+   "listing_id": "os-par-021",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 48697144
+  },
+  {
+   "listing_id": "os-par-022",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 8680617
+  },
+  {
+   "listing_id": "os-par-023",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1168788311399647682
+  },
+  {
+   "listing_id": "os-par-024",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 631121172928002535
+  },
+  {
+   "listing_id": "os-par-025",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 20059653
+  },
+  {
+   "listing_id": "os-par-026",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1579121891414652971
+  },
+  {
+   "listing_id": "os-par-027",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1701997401899575877
+  },
+  {
+   "listing_id": "os-par-028",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 41709459
+  },
+  {
+   "listing_id": "os-par-029",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1472537229957208247
+  },
+  {
+   "listing_id": "os-par-030",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1086332651371030886
+  },
+  {
+   "listing_id": "os-par-031",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1243467016663347057
+  },
+  {
+   "listing_id": "os-par-032",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1581968188602721745
+  },
+  {
+   "listing_id": "os-par-033",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1614660042267227805
+  },
+  {
+   "listing_id": "os-par-034",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 21848432
+  },
+  {
+   "listing_id": "os-par-035",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 656377719509097685
+  },
+  {
+   "listing_id": "os-par-036",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 898411066315146670
+  },
+  {
+   "listing_id": "os-par-037",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1157175956419964877
+  },
+  {
+   "listing_id": "os-par-038",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 909323985180461339
+  },
+  {
+   "listing_id": "os-par-039",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 36889763
+  },
+  {
+   "listing_id": "os-par-040",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1466701027940866641
+  },
+  {
+   "listing_id": "os-par-041",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1165881146252464164
+  },
+  {
+   "listing_id": "os-par-042",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1088358381292670362
+  },
+  {
+   "listing_id": "os-par-043",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 2909384
+  },
+  {
+   "listing_id": "os-par-044",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1494996895265597198
+  },
+  {
+   "listing_id": "os-par-045",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1460054630252690908
+  },
+  {
+   "listing_id": "os-par-046",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1100691238196201349
+  },
+  {
+   "listing_id": "os-par-047",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1181752221563108591
+  },
+  {
+   "listing_id": "os-par-048",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 769545258074988192
+  },
+  {
+   "listing_id": "os-par-049",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1334004977462513614
+  },
+  {
+   "listing_id": "os-par-050",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1160916152485357798
+  },
+  {
+   "listing_id": "os-par-051",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 633822424194660613
+  },
+  {
+   "listing_id": "os-par-052",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 50894070
+  },
+  {
+   "listing_id": "os-par-053",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1631747524021858342
+  },
+  {
+   "listing_id": "os-par-054",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1189025654540752309
+  },
+  {
+   "listing_id": "os-par-055",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 35364693
+  },
+  {
+   "listing_id": "os-par-056",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 4536088
+  },
+  {
+   "listing_id": "os-par-057",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1410817457026411472
+  },
+  {
+   "listing_id": "os-par-058",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1340521914420166360
+  },
+  {
+   "listing_id": "os-par-059",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1305059738554087129
+  },
+  {
+   "listing_id": "os-par-060",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1282577632323772504
+  },
+  {
+   "listing_id": "os-par-061",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1622493576311441504
+  },
+  {
+   "listing_id": "os-par-062",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1380227359960418599
+  },
+  {
+   "listing_id": "os-par-063",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 18438155
+  },
+  {
+   "listing_id": "os-par-064",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1370988454189063294
+  },
+  {
+   "listing_id": "os-par-065",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1057752511091053021
+  },
+  {
+   "listing_id": "os-par-066",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 43579720
+  },
+  {
+   "listing_id": "os-par-067",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 882780779193386777
+  },
+  {
+   "listing_id": "os-par-068",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 46743134
+  },
+  {
+   "listing_id": "os-par-069",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1657108249130473271
+  },
+  {
+   "listing_id": "os-par-070",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 688157924004499787
+  },
+  {
+   "listing_id": "os-par-071",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 9938310
+  },
+  {
+   "listing_id": "os-par-072",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1045454934417997020
+  },
+  {
+   "listing_id": "os-par-073",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1010086475700002592
+  },
+  {
+   "listing_id": "os-par-074",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1386254737178724810
+  },
+  {
+   "listing_id": "os-par-075",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 724648513403103649
+  },
+  {
+   "listing_id": "os-par-076",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1060763656090442125
+  },
+  {
+   "listing_id": "os-par-077",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 29866756
+  },
+  {
+   "listing_id": "os-par-078",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1650129775850140937
+  },
+  {
+   "listing_id": "os-par-079",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 21546773
+  },
+  {
+   "listing_id": "os-par-080",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1047626018049653365
+  },
+  {
+   "listing_id": "os-par-081",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1120176667010776901
+  },
+  {
+   "listing_id": "os-par-082",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 937707228280480896
+  },
+  {
+   "listing_id": "os-par-083",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 828929817675795923
+  },
+  {
+   "listing_id": "os-par-084",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1737254227646080266
+  },
+  {
+   "listing_id": "os-par-085",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 829522392835028935
+  },
+  {
+   "listing_id": "os-par-086",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 5536093
+  },
+  {
+   "listing_id": "os-par-087",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1210118961143906611
+  },
+  {
+   "listing_id": "os-par-088",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 915031640334208866
+  },
+  {
+   "listing_id": "os-par-089",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1039736928517926180
+  },
+  {
+   "listing_id": "os-par-090",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1666694885055288307
+  },
+  {
+   "listing_id": "os-par-091",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 19880988
+  },
+  {
+   "listing_id": "os-par-092",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1431944184823200762
+  },
+  {
+   "listing_id": "os-par-093",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1425209636093599074
+  },
+  {
+   "listing_id": "os-par-094",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1377406000856349205
+  },
+  {
+   "listing_id": "os-par-095",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 752889737276282147
+  },
+  {
+   "listing_id": "os-par-096",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1481133041468203608
+  },
+  {
+   "listing_id": "os-par-097",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 8989879
+  },
+  {
+   "listing_id": "os-par-098",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1164271849169788317
+  },
+  {
+   "listing_id": "os-par-099",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 1600169363904408669
+  },
+  {
+   "listing_id": "os-par-100",
+   "source": "Inside Airbnb",
+   "licence": "CC BY 4.0",
+   "city": "Paris",
+   "data_date": "2026-09-16",
+   "source_listing_id": 983205899574428928
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+[
+ {
+  "seed": "fixtures/minimal.json",
+  "bytes": 857623,
+  "sha256": "1e5aebb1e34d70e85a52bcf7c9de0385ec441fd1494ec6fc8d89cb94b1bed84b",
+  "counting_zone": "America/Los_Angeles",
+  "window": [
+   "2025-01-01",
+   "2026-12-31"
+  ],
+  "seed_clock": "2027-01-05T09:00:00-08:00",
+  "cities": 3,
+  "neighbourhoods": 25,
+  "listings": 300,
+  "hosts": 292,
+  "people": 4,
+  "bookings": 37,
+  "outcomes": {
+   "cancelled_by_guest": 3,
+   "stayed": 30,
+   "cancelled_by_host": 2,
+   "upcoming": 2
+  },
+  "months": [
+   {
+    "month": "2025-01",
+    "booked": 1,
+    "stays": 0,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 0,
+    "notices": 1,
+    "distinct_dates": 1
+   },
+   {
+    "month": "2025-02",
+    "booked": 2,
+    "stays": 3,
+    "cancellations": 1,
+    "refunds": 1,
+    "reviews": 0,
+    "notices": 7,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-03",
+    "booked": 1,
+    "stays": 1,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 2,
+    "notices": 2,
+    "distinct_dates": 4
+   },
+   {
+    "month": "2025-04",
+    "booked": 2,
+    "stays": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 5,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2025-05",
+    "booked": 1,
+    "stays": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 3,
+    "distinct_dates": 7
+   },
+   {
+    "month": "2025-06",
+    "booked": 2,
+    "stays": 0,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 3,
+    "distinct_dates": 4
+   },
+   {
+    "month": "2025-07",
+    "booked": 2,
+    "stays": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 5,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2025-08",
+    "booked": 2,
+    "stays": 4,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 0,
+    "notices": 5,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-09",
+    "booked": 2,
+    "stays": 4,
+    "cancellations": 1,
+    "refunds": 1,
+    "reviews": 4,
+    "notices": 9,
+    "distinct_dates": 13
+   },
+   {
+    "month": "2025-10",
+    "booked": 1,
+    "stays": 1,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 0,
+    "notices": 2,
+    "distinct_dates": 3
+   },
+   {
+    "month": "2025-11",
+    "booked": 2,
+    "stays": 2,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 2,
+    "notices": 5,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-12",
+    "booked": 2,
+    "stays": 2,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 0,
+    "notices": 4,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2026-01",
+    "booked": 1,
+    "stays": 8,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 8,
+    "distinct_dates": 17
+   },
+   {
+    "month": "2026-02",
+    "booked": 1,
+    "stays": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 4,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2026-03",
+    "booked": 1,
+    "stays": 1,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 2,
+    "distinct_dates": 4
+   },
+   {
+    "month": "2026-04",
+    "booked": 1,
+    "stays": 0,
+    "cancellations": 1,
+    "refunds": 1,
+    "reviews": 0,
+    "notices": 3,
+    "distinct_dates": 3
+   },
+   {
+    "month": "2026-05",
+    "booked": 2,
+    "stays": 0,
+    "cancellations": 1,
+    "refunds": 1,
+    "reviews": 0,
+    "notices": 4,
+    "distinct_dates": 4
+   },
+   {
+    "month": "2026-06",
+    "booked": 2,
+    "stays": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 0,
+    "notices": 5,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2026-07",
+    "booked": 2,
+    "stays": 4,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 7,
+    "distinct_dates": 12
+   },
+   {
+    "month": "2026-08",
+    "booked": 2,
+    "stays": 1,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 3,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2026-09",
+    "booked": 2,
+    "stays": 2,
+    "cancellations": 1,
+    "refunds": 1,
+    "reviews": 1,
+    "notices": 6,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2026-10",
+    "booked": 1,
+    "stays": 3,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 1,
+    "notices": 5,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2026-11",
+    "booked": 1,
+    "stays": 6,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 3,
+    "notices": 6,
+    "distinct_dates": 13
+   },
+   {
+    "month": "2026-12",
+    "booked": 1,
+    "stays": 0,
+    "cancellations": 0,
+    "refunds": 0,
+    "reviews": 0,
+    "notices": 1,
+    "distinct_dates": 1
+   }
+  ],
+  "months_without_records": [],
+  "distinct_dates_total": 172,
+  "first": "2025-01-24",
+  "last": "2026-12-18",
+  "outside_window": [
+   {
+    "date": "2027-01-29",
+    "source": "stays",
+    "id": "OS-2612-00037",
+    "scheduled": true
+   },
+   {
+    "date": "2027-02-01",
+    "source": "stays",
+    "id": "OS-2612-00037",
+    "scheduled": true
+   },
+   {
+    "date": "2027-03-26",
+    "source": "stays",
+    "id": "OS-2611-00036",
+    "scheduled": true
+   },
+   {
+    "date": "2027-03-31",
+    "source": "stays",
+    "id": "OS-2611-00036",
+    "scheduled": true
+   }
+  ],
+  "real_fields": "room and property type, capacity, bedrooms, beds, baths, amenities, nightly price, minimum and maximum nights, rating and categories, review counts and dates, position, neighbourhood outlines, the per-night calendar (Inside Airbnb, CC BY 4.0)",
+  "synthetic_fields": "titles, descriptions, host and reviewer names, review text (derived when read), host response records, cleaning fees, Instant Book, cancellation policies, house rules, fee and tax tables, the household, its trips, cancellations, refunds, reviews and notices"
+ },
+ {
+  "seed": "fixtures/seeds/first-time.json",
+  "bytes": 799577,
+  "sha256": "727587066d26a2d0a29bc9c50c201c071410cf5dbdec72160bdd87da64583bb7",
+  "counting_zone": "America/Los_Angeles",
+  "window": [
+   "2025-01-01",
+   "2026-12-31"
+  ],
+  "seed_clock": "2027-01-05T09:00:00-08:00",
+  "cities": 3,
+  "neighbourhoods": 25,
+  "listings": 300,
+  "hosts": 292,
+  "people": 1,
+  "bookings": 0,
+  "outcomes": {},
+  "months": [],
+  "months_without_records": [
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11",
+   "2026-12"
+  ],
+  "distinct_dates_total": 0,
+  "first": null,
+  "last": null,
+  "outside_window": [],
+  "real_fields": "room and property type, capacity, bedrooms, beds, baths, amenities, nightly price, minimum and maximum nights, rating and categories, review counts and dates, position, neighbourhood outlines, the per-night calendar (Inside Airbnb, CC BY 4.0)",
+  "synthetic_fields": "titles, descriptions, host and reviewer names, review text (derived when read), host response records, cleaning fees, Instant Book, cancellation policies, house rules, fee and tax tables, the household, its trips, cancellations, refunds, reviews and notices"
+ }
+]

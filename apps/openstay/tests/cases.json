@@ -1,0 +1,19 @@
+{
+  "read": {
+    "name": "openstay.listings.search",
+    "args": {
+      "city_id": "paris"
+    }
+  },
+  "write": {
+    "name": "openstay.bookings.preview",
+    "args": {
+      "listing_id": "os-par-022",
+      "checkin": "2027-02-10",
+      "checkout": "2027-02-13",
+      "guests": {
+        "adults": 2
+      }
+    }
+  }
+}
