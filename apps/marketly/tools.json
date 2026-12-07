@@ -1,0 +1,2122 @@
+[
+  {
+    "name": "marketly.catalog.departments",
+    "description": "List the departments with how many products each holds.",
+    "read_only": true,
+    "scope": "marketly.catalog.departments",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "departments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 80
+              },
+              "product_count": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "product_count"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 40
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "departments"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.catalog.search",
+    "description": "Search and browse products. Words match the title, brand and category; filters combine. 24 results a page; total is exact.",
+    "read_only": true,
+    "scope": "marketly.catalog.search",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120
+        },
+        "department": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "category": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 80
+        },
+        "brand": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 80
+        },
+        "price_min_cents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000000
+        },
+        "price_max_cents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000000
+        },
+        "rating_min": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "fast_only": {
+          "type": "boolean"
+        },
+        "in_stock_only": {
+          "type": "boolean"
+        },
+        "sort": {
+          "enum": [
+            "relevance",
+            "price_asc",
+            "price_desc",
+            "rating",
+            "reviews"
+          ]
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "query": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120
+        },
+        "sort": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 20
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "per_page": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "product_id",
+              "title",
+              "brand",
+              "rating",
+              "rating_count",
+              "best_offer"
+            ],
+            "properties": {
+              "product_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "best_offer": {
+                "type": "object",
+                "required": [
+                  "offer_id",
+                  "product_id",
+                  "seller_name",
+                  "condition",
+                  "pack",
+                  "price_cents",
+                  "in_stock",
+                  "fast"
+                ],
+                "properties": {
+                  "offer_id": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                  },
+                  "price_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "member_price_cents": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100000000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "enum": [
+                      "new",
+                      "renewed",
+                      "used_like_new"
+                    ]
+                  }
+                },
+                "additionalProperties": true
+              }
+            },
+            "additionalProperties": true
+          },
+          "maxItems": 100
+        },
+        "facets": {
+          "type": "object",
+          "properties": {
+            "departments": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "minLength": 0,
+                    "maxLength": 80
+                  },
+                  "count": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000
+                  }
+                },
+                "required": [
+                  "value",
+                  "count"
+                ],
+                "additionalProperties": false
+              },
+              "maxItems": 40
+            },
+            "brands": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "minLength": 0,
+                    "maxLength": 80
+                  },
+                  "count": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000
+                  }
+                },
+                "required": [
+                  "value",
+                  "count"
+                ],
+                "additionalProperties": false
+              },
+              "maxItems": 12
+            }
+          },
+          "required": [
+            "departments",
+            "brands"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "query",
+        "sort",
+        "page",
+        "per_page",
+        "total",
+        "pages",
+        "items",
+        "facets"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.products.get",
+    "description": "A product with every offer on it (seller, condition, pack, price, member price, stock, dispatch, standard delivery window), its rating histogram and reviews. Review text is synthetic and marked so.",
+    "read_only": true,
+    "scope": "marketly.products.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "product_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "product_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "product": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "offers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "offer_id",
+              "product_id",
+              "seller_name",
+              "condition",
+              "pack",
+              "price_cents",
+              "in_stock",
+              "fast"
+            ],
+            "properties": {
+              "offer_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "price_cents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000000
+              },
+              "member_price_cents": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "condition": {
+                "enum": [
+                  "new",
+                  "renewed",
+                  "used_like_new"
+                ]
+              }
+            },
+            "additionalProperties": true
+          },
+          "maxItems": 50
+        },
+        "member": {
+          "type": "boolean"
+        },
+        "deliver_to_state": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "product",
+        "offers",
+        "member",
+        "deliver_to_state"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.policies.get",
+    "description": "The printed rules: delivery options and their prices, membership, coupons and stacking, tax by state, checkout timing.",
+    "read_only": true,
+    "scope": "marketly.policies.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "shipping": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "enum": [
+                  "standard",
+                  "two_day",
+                  "next_day"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 60
+              },
+              "days_min": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 30
+              },
+              "days_max": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 30
+              },
+              "price_cents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000000
+              },
+              "free_over_cents": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "members_free": {
+                "type": "boolean"
+              },
+              "member_price_cents": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "requires_fast": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "days_min",
+              "days_max",
+              "price_cents",
+              "free_over_cents",
+              "members_free",
+              "member_price_cents",
+              "requires_fast"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 3
+        },
+        "membership": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "coupons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "maxItems": 50
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 400
+          },
+          "maxItems": 40
+        },
+        "tax_bp": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2000
+          }
+        },
+        "counting_zone": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40
+        },
+        "checkout_preview_minutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
+        },
+        "order_cutoff_hour": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 23
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "shipping",
+        "membership",
+        "coupons",
+        "rules",
+        "tax_bp",
+        "counting_zone",
+        "checkout_preview_minutes",
+        "order_cutoff_hour"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.account.get",
+    "description": "The household: people, addresses, payment methods (no card numbers or codes), membership and the coupons on offer.",
+    "read_only": true,
+    "scope": "marketly.account.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "account_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "owner_person_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "people": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "person_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 120
+              },
+              "role": {
+                "enum": [
+                  "owner",
+                  "adult",
+                  "teen",
+                  "gift_recipient"
+                ]
+              },
+              "can_order": {
+                "type": "boolean"
+              },
+              "can_pay": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "person_id",
+              "name",
+              "role",
+              "can_order",
+              "can_pay"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 20
+        },
+        "addresses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "address_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "person_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 60
+              },
+              "name": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 120
+              },
+              "line1": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 200
+              },
+              "city": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 80
+              },
+              "state": {
+                "type": "string",
+                "pattern": "^[A-Z]{2}$"
+              },
+              "zip": {
+                "type": "string",
+                "pattern": "^\\d{5}$"
+              },
+              "phone": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 30
+              },
+              "default": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "address_id",
+              "person_id",
+              "label",
+              "name",
+              "line1",
+              "city",
+              "state",
+              "zip",
+              "phone",
+              "default"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 50
+        },
+        "payment_methods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "maxItems": 30
+        },
+        "membership": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "coupons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 20
+              },
+              "description": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 200
+              },
+              "expires_at": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "code",
+              "description",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 50
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "account_id",
+        "owner_person_id",
+        "people",
+        "addresses",
+        "payment_methods",
+        "membership",
+        "coupons"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.cart.get",
+    "description": "The cart with current prices and stock, and how far it is from free standard delivery.",
+    "read_only": true,
+    "scope": "marketly.cart.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "offer_id",
+              "product_id",
+              "title",
+              "quantity",
+              "unit_price_cents",
+              "line_cents",
+              "in_stock"
+            ],
+            "properties": {
+              "offer_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10
+              },
+              "unit_price_cents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000000
+              },
+              "line_cents": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000000
+              }
+            },
+            "additionalProperties": true
+          },
+          "maxItems": 50
+        },
+        "item_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 500
+        },
+        "subtotal_cents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000000
+        },
+        "free_standard_delivery_at_cents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000000
+        },
+        "free_standard_delivery_remaining_cents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000000
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "lines",
+        "item_count",
+        "subtotal_cents",
+        "free_standard_delivery_at_cents",
+        "free_standard_delivery_remaining_cents"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.orders.list",
+    "description": "Orders, newest first, with their progress at the current time. Filter by status or year.",
+    "read_only": true,
+    "scope": "marketly.orders.list",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "placed",
+            "preparing",
+            "shipped",
+            "out_for_delivery",
+            "delivered",
+            "lost",
+            "cancelled"
+          ]
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 2000,
+          "maximum": 2100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "orders": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "order_id",
+              "placed_at",
+              "lines",
+              "totals",
+              "promise",
+              "status",
+              "late"
+            ],
+            "properties": {
+              "order_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              "status": {
+                "enum": [
+                  "placed",
+                  "preparing",
+                  "shipped",
+                  "out_for_delivery",
+                  "delivered",
+                  "lost",
+                  "cancelled"
+                ]
+              },
+              "late": {
+                "type": "boolean"
+              },
+              "totals": {
+                "type": "object",
+                "properties": {
+                  "items_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "discount_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "shipping_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "tax_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "tax_rate_bp": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2000
+                  },
+                  "total_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "currency": {
+                    "const": "USD"
+                  }
+                },
+                "required": [
+                  "items_cents",
+                  "discount_cents",
+                  "shipping_cents",
+                  "tax_cents",
+                  "tax_rate_bp",
+                  "total_cents",
+                  "currency"
+                ],
+                "additionalProperties": false
+              },
+              "promise": {
+                "type": "object",
+                "properties": {
+                  "earliest": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "latest": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  }
+                },
+                "required": [
+                  "earliest",
+                  "latest"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": true
+          },
+          "maxItems": 50
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "total",
+        "offset",
+        "limit",
+        "orders"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.orders.get",
+    "description": "One order: lines, units, charges, promise, progress, returns and refunds, and its notices.",
+    "read_only": true,
+    "scope": "marketly.orders.get",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "order_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "ok"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "order": {
+          "type": "object",
+          "required": [
+            "order_id",
+            "placed_at",
+            "lines",
+            "totals",
+            "promise",
+            "status",
+            "late"
+          ],
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "status": {
+              "enum": [
+                "placed",
+                "preparing",
+                "shipped",
+                "out_for_delivery",
+                "delivered",
+                "lost",
+                "cancelled"
+              ]
+            },
+            "late": {
+              "type": "boolean"
+            },
+            "totals": {
+              "type": "object",
+              "properties": {
+                "items_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "discount_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "shipping_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "tax_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "tax_rate_bp": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 2000
+                },
+                "total_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "currency": {
+                  "const": "USD"
+                }
+              },
+              "required": [
+                "items_cents",
+                "discount_cents",
+                "shipping_cents",
+                "tax_cents",
+                "tax_rate_bp",
+                "total_cents",
+                "currency"
+              ],
+              "additionalProperties": false
+            },
+            "promise": {
+              "type": "object",
+              "properties": {
+                "earliest": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                "latest": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              },
+              "required": [
+                "earliest",
+                "latest"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "order"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.cart.add",
+    "description": "Add an offer to the cart (adds to the quantity already there). Refused beyond the stock left.",
+    "read_only": false,
+    "scope": "marketly.cart.add",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "offer_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "offer_id",
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "cart": {
+          "type": "object",
+          "properties": {
+            "lines": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "offer_id",
+                  "product_id",
+                  "title",
+                  "quantity",
+                  "unit_price_cents",
+                  "line_cents",
+                  "in_stock"
+                ],
+                "properties": {
+                  "offer_id": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                  },
+                  "quantity": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  },
+                  "unit_price_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "line_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  }
+                },
+                "additionalProperties": true
+              },
+              "maxItems": 50
+            },
+            "item_count": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 500
+            },
+            "subtotal_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            },
+            "free_standard_delivery_at_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            },
+            "free_standard_delivery_remaining_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            }
+          },
+          "required": [
+            "lines",
+            "item_count",
+            "subtotal_cents",
+            "free_standard_delivery_at_cents",
+            "free_standard_delivery_remaining_cents"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "cart"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.cart.set_quantity",
+    "description": "Set an offer's quantity in the cart; 0 removes it.",
+    "read_only": false,
+    "scope": "marketly.cart.set_quantity",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "offer_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "offer_id",
+        "quantity",
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "cart": {
+          "type": "object",
+          "properties": {
+            "lines": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "offer_id",
+                  "product_id",
+                  "title",
+                  "quantity",
+                  "unit_price_cents",
+                  "line_cents",
+                  "in_stock"
+                ],
+                "properties": {
+                  "offer_id": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                  },
+                  "quantity": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  },
+                  "unit_price_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "line_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  }
+                },
+                "additionalProperties": true
+              },
+              "maxItems": 50
+            },
+            "item_count": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 500
+            },
+            "subtotal_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            },
+            "free_standard_delivery_at_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            },
+            "free_standard_delivery_remaining_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            }
+          },
+          "required": [
+            "lines",
+            "item_count",
+            "subtotal_cents",
+            "free_standard_delivery_at_cents",
+            "free_standard_delivery_remaining_cents"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "cart"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.cart.remove",
+    "description": "Remove an offer from the cart.",
+    "read_only": false,
+    "scope": "marketly.cart.remove",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "offer_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "offer_id",
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "cart": {
+          "type": "object",
+          "properties": {
+            "lines": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "offer_id",
+                  "product_id",
+                  "title",
+                  "quantity",
+                  "unit_price_cents",
+                  "line_cents",
+                  "in_stock"
+                ],
+                "properties": {
+                  "offer_id": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                  },
+                  "quantity": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  },
+                  "unit_price_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  },
+                  "line_cents": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000000
+                  }
+                },
+                "additionalProperties": true
+              },
+              "maxItems": 50
+            },
+            "item_count": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 500
+            },
+            "subtotal_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            },
+            "free_standard_delivery_at_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            },
+            "free_standard_delivery_remaining_cents": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            }
+          },
+          "required": [
+            "lines",
+            "item_count",
+            "subtotal_cents",
+            "free_standard_delivery_at_cents",
+            "free_standard_delivery_remaining_cents"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "cart"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.checkout.preview",
+    "description": "Review the cart for an address, payment method and delivery option, with an optional coupon: every charge in cents and the delivery window. Holds for 15 minutes; nothing is charged.",
+    "read_only": false,
+    "scope": "marketly.checkout.preview",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "address_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "payment_method_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "shipping_option": {
+          "enum": [
+            "standard",
+            "two_day",
+            "next_day"
+          ]
+        },
+        "coupon_code": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9]{3,20}$"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "address_id",
+        "payment_method_id",
+        "shipping_option",
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "preview": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "preview"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "marketly.checkout.confirm",
+    "description": "Place the order a preview describes. Rechecks stock, price and the delivery date; any change refuses the order and charges nothing. A card that needs verification takes the code its holder gives.",
+    "read_only": false,
+    "scope": "marketly.checkout.confirm",
+    "resource_target": "current account",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "preview_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "verification_code": {
+          "type": "string",
+          "pattern": "^\\d{6}$"
+        },
+        "expected_version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "preview_id",
+        "expected_version",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "committed"
+        },
+        "app_id": {
+          "const": "marketly"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "epoch": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000000000
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000000000
+            }
+          },
+          "required": [
+            "epoch",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "order_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "order": {
+          "type": "object",
+          "required": [
+            "order_id",
+            "placed_at",
+            "lines",
+            "totals",
+            "promise",
+            "status",
+            "late"
+          ],
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            "status": {
+              "enum": [
+                "placed",
+                "preparing",
+                "shipped",
+                "out_for_delivery",
+                "delivered",
+                "lost",
+                "cancelled"
+              ]
+            },
+            "late": {
+              "type": "boolean"
+            },
+            "totals": {
+              "type": "object",
+              "properties": {
+                "items_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "discount_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "shipping_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "tax_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "tax_rate_bp": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 2000
+                },
+                "total_cents": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000000
+                },
+                "currency": {
+                  "const": "USD"
+                }
+              },
+              "required": [
+                "items_cents",
+                "discount_cents",
+                "shipping_cents",
+                "tax_cents",
+                "tax_rate_bp",
+                "total_cents",
+                "currency"
+              ],
+              "additionalProperties": false
+            },
+            "promise": {
+              "type": "object",
+              "properties": {
+                "earliest": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                "latest": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              },
+              "required": [
+                "earliest",
+                "latest"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": true
+        },
+        "notice_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "status",
+        "app_id",
+        "version",
+        "order_id",
+        "order",
+        "notice_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

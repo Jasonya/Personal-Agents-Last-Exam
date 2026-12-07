@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "app_id": "marketly",
+  "version": "0.1.0",
+  "core_api_version": "1.2.0",
+  "maintainer": {
+    "contact": "Repository issue / PR tagged app:marketly (@Jasonya)"
+  },
+  "license": "MIT",
+  "entrypoint": "plugin.cjs",
+  "service": "service.cjs",
+  "tools": "tools.json",
+  "schemas": {
+    "seed": "schemas/seed.schema.json",
+    "state": "schemas/state.schema.json",
+    "events": "schemas/events.schema.json"
+  },
+  "fixtures": {
+    "seed": "fixtures/minimal.json",
+    "binding": "fixtures/binding.json",
+    "policies": "fixtures/policies.json"
+  },
+  "dependencies": [],
+  "event_types": [
+    "marketly.offer.adjust"
+  ],
+  "capabilities": {
+    "modes": [
+      "synthetic"
+    ],
+    "resources": true,
+    "ui": "reviewer bridge",
+    "real_delivery": false
+  },
+  "limitations": [
+    "Synthetic marketplace: no real purchase, payment, carrier or seller is contacted.",
+    "First version: search, offers, cart, checkout preview and confirmation, orders and the order-confirmation Mail notice; shipments events, returns, membership changes, repeat orders and household permissions follow (see README).",
+    "Review text is synthetic; ratings, rating counts, titles, brands, categories and prices come from Amazon Reviews 2023 item metadata."
+  ],
+  "resources": {
+    "catalog": "contribution/assets.catalog.json",
+    "directory": "assets"
+  },
+  "dataset": "contribution/dataset.json",
+  "contribution": "contribution/contribution.json"
+}

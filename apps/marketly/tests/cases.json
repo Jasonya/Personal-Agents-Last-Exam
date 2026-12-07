@@ -1,0 +1,15 @@
+{
+  "read": {
+    "name": "marketly.catalog.search",
+    "args": {
+      "query": "cable"
+    }
+  },
+  "write": {
+    "name": "marketly.cart.add",
+    "args": {
+      "offer_id": "mk-o-00001-1",
+      "quantity": 1
+    }
+  }
+}

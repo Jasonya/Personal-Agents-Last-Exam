@@ -1,0 +1,7217 @@
+{
+ "source": {
+  "name": "Amazon Reviews 2023 (item metadata)",
+  "citation": "Hou et al., Bridging Language and Items for Retrieval and Recommendation, arXiv 2403.03952",
+  "url": "https://amazon-reviews-2023.github.io/",
+  "terms_checked": "2026-12-07",
+  "terms": "The release pages state no licence beyond a copyright notice; only titles, brands, categories, ratings, rating counts, prices and short specification facts are carried, no review text."
+ },
+ "sample": {
+  "seed": 20261207,
+  "per_department": 150,
+  "products": 1200,
+  "sha256": "38720bb1ec21c8b6de5c97961f1e87816156f58ad6987c6e51d9cec2a08b674b"
+ },
+ "records": [
+  {
+   "product_id": "mk-p-00001",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09M3BZYVP"
+  },
+  {
+   "product_id": "mk-p-00002",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07KDCDMXB"
+  },
+  {
+   "product_id": "mk-p-00003",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0CC2FVRJW"
+  },
+  {
+   "product_id": "mk-p-00004",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B001FWYGJS"
+  },
+  {
+   "product_id": "mk-p-00005",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BRLZFYTJ"
+  },
+  {
+   "product_id": "mk-p-00006",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B06VX1PKQ7"
+  },
+  {
+   "product_id": "mk-p-00007",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07G5ZG3Q4"
+  },
+  {
+   "product_id": "mk-p-00008",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B091XPHP52"
+  },
+  {
+   "product_id": "mk-p-00009",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07TZQK7WV"
+  },
+  {
+   "product_id": "mk-p-00010",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BM5FP56J"
+  },
+  {
+   "product_id": "mk-p-00011",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BCFFR6TD"
+  },
+  {
+   "product_id": "mk-p-00012",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09V28P31X"
+  },
+  {
+   "product_id": "mk-p-00013",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "067167949X"
+  },
+  {
+   "product_id": "mk-p-00014",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09V5RPBTL"
+  },
+  {
+   "product_id": "mk-p-00015",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08KY684PB"
+  },
+  {
+   "product_id": "mk-p-00016",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0B6QVY9VB"
+  },
+  {
+   "product_id": "mk-p-00017",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0771VF9TJ"
+  },
+  {
+   "product_id": "mk-p-00018",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0CBVWHXTS"
+  },
+  {
+   "product_id": "mk-p-00019",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00LU65Y72"
+  },
+  {
+   "product_id": "mk-p-00020",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07FB6VW1M"
+  },
+  {
+   "product_id": "mk-p-00021",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B083NYMDDH"
+  },
+  {
+   "product_id": "mk-p-00022",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09S1FJ49C"
+  },
+  {
+   "product_id": "mk-p-00023",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B006ZT4VA0"
+  },
+  {
+   "product_id": "mk-p-00024",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00EN9Q35A"
+  },
+  {
+   "product_id": "mk-p-00025",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0CD2GYCTB"
+  },
+  {
+   "product_id": "mk-p-00026",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0B2K24RQT"
+  },
+  {
+   "product_id": "mk-p-00027",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00TOVTZ7K"
+  },
+  {
+   "product_id": "mk-p-00028",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0C696SD1M"
+  },
+  {
+   "product_id": "mk-p-00029",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00UVSJU4S"
+  },
+  {
+   "product_id": "mk-p-00030",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07T2451BH"
+  },
+  {
+   "product_id": "mk-p-00031",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B089SRK8VQ"
+  },
+  {
+   "product_id": "mk-p-00032",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0B9GFKYSZ"
+  },
+  {
+   "product_id": "mk-p-00033",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B014TUZ92U"
+  },
+  {
+   "product_id": "mk-p-00034",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07P8QMBWN"
+  },
+  {
+   "product_id": "mk-p-00035",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07894K3N5"
+  },
+  {
+   "product_id": "mk-p-00036",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BXM4RTZ4"
+  },
+  {
+   "product_id": "mk-p-00037",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07T5SY43L"
+  },
+  {
+   "product_id": "mk-p-00038",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0C9DMZ9DS"
+  },
+  {
+   "product_id": "mk-p-00039",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BBMN8HMM"
+  },
+  {
+   "product_id": "mk-p-00040",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07BXD6MB4"
+  },
+  {
+   "product_id": "mk-p-00041",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09KMWTYVR"
+  },
+  {
+   "product_id": "mk-p-00042",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B002HZHUCW"
+  },
+  {
+   "product_id": "mk-p-00043",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07N2KPTGW"
+  },
+  {
+   "product_id": "mk-p-00044",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BQ3VKQG9"
+  },
+  {
+   "product_id": "mk-p-00045",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07QDRWR24"
+  },
+  {
+   "product_id": "mk-p-00046",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0C1Z2FM57"
+  },
+  {
+   "product_id": "mk-p-00047",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00XJ5XP3W"
+  },
+  {
+   "product_id": "mk-p-00048",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00L1UEZS6"
+  },
+  {
+   "product_id": "mk-p-00049",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B004AZ38Z0"
+  },
+  {
+   "product_id": "mk-p-00050",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B073VJVH1N"
+  },
+  {
+   "product_id": "mk-p-00051",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B003VAHYQY"
+  },
+  {
+   "product_id": "mk-p-00052",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08L3TFCKJ"
+  },
+  {
+   "product_id": "mk-p-00053",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07R6CY3X3"
+  },
+  {
+   "product_id": "mk-p-00054",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09YH2K3FL"
+  },
+  {
+   "product_id": "mk-p-00055",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00U84SJRO"
+  },
+  {
+   "product_id": "mk-p-00056",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B084WT4WWK"
+  },
+  {
+   "product_id": "mk-p-00057",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B094N7KGJP"
+  },
+  {
+   "product_id": "mk-p-00058",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B076142N1C"
+  },
+  {
+   "product_id": "mk-p-00059",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B088DDDF3X"
+  },
+  {
+   "product_id": "mk-p-00060",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0B7WN6WF4"
+  },
+  {
+   "product_id": "mk-p-00061",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0B1LSDYBM"
+  },
+  {
+   "product_id": "mk-p-00062",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BG75H724"
+  },
+  {
+   "product_id": "mk-p-00063",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0067HY7HW"
+  },
+  {
+   "product_id": "mk-p-00064",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B097CCR1FB"
+  },
+  {
+   "product_id": "mk-p-00065",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B076DD5JNS"
+  },
+  {
+   "product_id": "mk-p-00066",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0013CED4I"
+  },
+  {
+   "product_id": "mk-p-00067",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07S6X6RLG"
+  },
+  {
+   "product_id": "mk-p-00068",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09HYH8GHJ"
+  },
+  {
+   "product_id": "mk-p-00069",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0973STTP8"
+  },
+  {
+   "product_id": "mk-p-00070",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BYZ89X7Z"
+  },
+  {
+   "product_id": "mk-p-00071",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B01AG56HYQ"
+  },
+  {
+   "product_id": "mk-p-00072",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BKR9NMMF"
+  },
+  {
+   "product_id": "mk-p-00073",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BZJQRW17"
+  },
+  {
+   "product_id": "mk-p-00074",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BRST9XHF"
+  },
+  {
+   "product_id": "mk-p-00075",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00WUIP7YO"
+  },
+  {
+   "product_id": "mk-p-00076",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0723D3FVL"
+  },
+  {
+   "product_id": "mk-p-00077",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0093162RM"
+  },
+  {
+   "product_id": "mk-p-00078",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B01GW7YJTC"
+  },
+  {
+   "product_id": "mk-p-00079",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B092K1Z84G"
+  },
+  {
+   "product_id": "mk-p-00080",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08L5VKNWR"
+  },
+  {
+   "product_id": "mk-p-00081",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09MTSLT2T"
+  },
+  {
+   "product_id": "mk-p-00082",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B000001OM5"
+  },
+  {
+   "product_id": "mk-p-00083",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0C4Y7T5Z3"
+  },
+  {
+   "product_id": "mk-p-00084",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0B1HQWXRF"
+  },
+  {
+   "product_id": "mk-p-00085",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09WLDFF2T"
+  },
+  {
+   "product_id": "mk-p-00086",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07XCB3W6N"
+  },
+  {
+   "product_id": "mk-p-00087",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0B5NTLY69"
+  },
+  {
+   "product_id": "mk-p-00088",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BP588GZS"
+  },
+  {
+   "product_id": "mk-p-00089",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BPD6Q7KC"
+  },
+  {
+   "product_id": "mk-p-00090",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07XMNQHMT"
+  },
+  {
+   "product_id": "mk-p-00091",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09ZF4LT72"
+  },
+  {
+   "product_id": "mk-p-00092",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07H26742D"
+  },
+  {
+   "product_id": "mk-p-00093",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B01FKSEL9M"
+  },
+  {
+   "product_id": "mk-p-00094",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00A78LMXE"
+  },
+  {
+   "product_id": "mk-p-00095",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00RFLXE0A"
+  },
+  {
+   "product_id": "mk-p-00096",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07V7YCQPR"
+  },
+  {
+   "product_id": "mk-p-00097",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00WUI2L5M"
+  },
+  {
+   "product_id": "mk-p-00098",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BT1TM3S2"
+  },
+  {
+   "product_id": "mk-p-00099",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BTTB89J3"
+  },
+  {
+   "product_id": "mk-p-00100",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BN7YPZKP"
+  },
+  {
+   "product_id": "mk-p-00101",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0C6CNNBG9"
+  },
+  {
+   "product_id": "mk-p-00102",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09SW3C199"
+  },
+  {
+   "product_id": "mk-p-00103",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08FG7X8TL"
+  },
+  {
+   "product_id": "mk-p-00104",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09P4K2XVP"
+  },
+  {
+   "product_id": "mk-p-00105",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B077KXY71Q"
+  },
+  {
+   "product_id": "mk-p-00106",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07GM2J11Q"
+  },
+  {
+   "product_id": "mk-p-00107",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07GFTS9F1"
+  },
+  {
+   "product_id": "mk-p-00108",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B085H9ZQLJ"
+  },
+  {
+   "product_id": "mk-p-00109",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00BONB8FS"
+  },
+  {
+   "product_id": "mk-p-00110",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B077MBVHP7"
+  },
+  {
+   "product_id": "mk-p-00111",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08Z75GK14"
+  },
+  {
+   "product_id": "mk-p-00112",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08N6PZR6Y"
+  },
+  {
+   "product_id": "mk-p-00113",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09NT6DRW8"
+  },
+  {
+   "product_id": "mk-p-00114",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0B52QBLS9"
+  },
+  {
+   "product_id": "mk-p-00115",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B075T6MTJX"
+  },
+  {
+   "product_id": "mk-p-00116",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09CP7GCD3"
+  },
+  {
+   "product_id": "mk-p-00117",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00XIXCDLA"
+  },
+  {
+   "product_id": "mk-p-00118",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0963TH5MF"
+  },
+  {
+   "product_id": "mk-p-00119",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0916RDGMD"
+  },
+  {
+   "product_id": "mk-p-00120",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B084BNC3FG"
+  },
+  {
+   "product_id": "mk-p-00121",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00005T3DX"
+  },
+  {
+   "product_id": "mk-p-00122",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07JWCD55K"
+  },
+  {
+   "product_id": "mk-p-00123",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08GZ83ZB7"
+  },
+  {
+   "product_id": "mk-p-00124",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07ZQH6YGY"
+  },
+  {
+   "product_id": "mk-p-00125",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07WRKSZ3D"
+  },
+  {
+   "product_id": "mk-p-00126",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00XITMC9W"
+  },
+  {
+   "product_id": "mk-p-00127",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B079PBR4VV"
+  },
+  {
+   "product_id": "mk-p-00128",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B003LNXT7Y"
+  },
+  {
+   "product_id": "mk-p-00129",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00QV2T6II"
+  },
+  {
+   "product_id": "mk-p-00130",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00CVT6YEE"
+  },
+  {
+   "product_id": "mk-p-00131",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07YN7VRK8"
+  },
+  {
+   "product_id": "mk-p-00132",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B00CHHJQ0O"
+  },
+  {
+   "product_id": "mk-p-00133",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07YMTF1VR"
+  },
+  {
+   "product_id": "mk-p-00134",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08GZ4Z5SM"
+  },
+  {
+   "product_id": "mk-p-00135",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07CSF8ZNK"
+  },
+  {
+   "product_id": "mk-p-00136",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07L2PL4ZS"
+  },
+  {
+   "product_id": "mk-p-00137",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0C5XBYZM1"
+  },
+  {
+   "product_id": "mk-p-00138",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09XWXHRJP"
+  },
+  {
+   "product_id": "mk-p-00139",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B095Y9D3ZB"
+  },
+  {
+   "product_id": "mk-p-00140",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B08LYQT6C6"
+  },
+  {
+   "product_id": "mk-p-00141",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B091964YKR"
+  },
+  {
+   "product_id": "mk-p-00142",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0BGB5DKTF"
+  },
+  {
+   "product_id": "mk-p-00143",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07VV9HSGL"
+  },
+  {
+   "product_id": "mk-p-00144",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0C4LQQV63"
+  },
+  {
+   "product_id": "mk-p-00145",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07FJGGWJL"
+  },
+  {
+   "product_id": "mk-p-00146",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B0829BW8JT"
+  },
+  {
+   "product_id": "mk-p-00147",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B09R8G5PF4"
+  },
+  {
+   "product_id": "mk-p-00148",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B01MXXQKGM"
+  },
+  {
+   "product_id": "mk-p-00149",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07WVVG3WZ"
+  },
+  {
+   "product_id": "mk-p-00150",
+   "source": "amazon-reviews-2023",
+   "category_file": "Electronics",
+   "parent_asin": "B07HP18CWC"
+  },
+  {
+   "product_id": "mk-p-00151",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BQLW12BK"
+  },
+  {
+   "product_id": "mk-p-00152",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BK1Y358T"
+  },
+  {
+   "product_id": "mk-p-00153",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BH2V76RZ"
+  },
+  {
+   "product_id": "mk-p-00154",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BMSP1Y94"
+  },
+  {
+   "product_id": "mk-p-00155",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0728832H8"
+  },
+  {
+   "product_id": "mk-p-00156",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C63ZXYXQ"
+  },
+  {
+   "product_id": "mk-p-00157",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C4B7GVGT"
+  },
+  {
+   "product_id": "mk-p-00158",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C4M4ZV1Z"
+  },
+  {
+   "product_id": "mk-p-00159",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07169LQ5P"
+  },
+  {
+   "product_id": "mk-p-00160",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BQLSM56P"
+  },
+  {
+   "product_id": "mk-p-00161",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BDDPGF7N"
+  },
+  {
+   "product_id": "mk-p-00162",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BXXNQZ4C"
+  },
+  {
+   "product_id": "mk-p-00163",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BLGKF3B7"
+  },
+  {
+   "product_id": "mk-p-00164",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C1S2NTQX"
+  },
+  {
+   "product_id": "mk-p-00165",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C7LPRW7G"
+  },
+  {
+   "product_id": "mk-p-00166",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BN8CSF6D"
+  },
+  {
+   "product_id": "mk-p-00167",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C1VZJC9F"
+  },
+  {
+   "product_id": "mk-p-00168",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B01BC22S8G"
+  },
+  {
+   "product_id": "mk-p-00169",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0B3XY9SCS"
+  },
+  {
+   "product_id": "mk-p-00170",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C29435V9"
+  },
+  {
+   "product_id": "mk-p-00171",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0B3JDCJ6Q"
+  },
+  {
+   "product_id": "mk-p-00172",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0B4PJQHZS"
+  },
+  {
+   "product_id": "mk-p-00173",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BFVCB2YY"
+  },
+  {
+   "product_id": "mk-p-00174",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08F9WPZ83"
+  },
+  {
+   "product_id": "mk-p-00175",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08JLP93WY"
+  },
+  {
+   "product_id": "mk-p-00176",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B01M6DMU67"
+  },
+  {
+   "product_id": "mk-p-00177",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B075LFT672"
+  },
+  {
+   "product_id": "mk-p-00178",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B009GN67OU"
+  },
+  {
+   "product_id": "mk-p-00179",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08YN5HG1C"
+  },
+  {
+   "product_id": "mk-p-00180",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BT51GL4R"
+  },
+  {
+   "product_id": "mk-p-00181",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C48VHD8S"
+  },
+  {
+   "product_id": "mk-p-00182",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08THWCHFP"
+  },
+  {
+   "product_id": "mk-p-00183",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0743YYZYB"
+  },
+  {
+   "product_id": "mk-p-00184",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09YQ2282Z"
+  },
+  {
+   "product_id": "mk-p-00185",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09ZY9TPMP"
+  },
+  {
+   "product_id": "mk-p-00186",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BB1KK8NB"
+  },
+  {
+   "product_id": "mk-p-00187",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B078VSTWRS"
+  },
+  {
+   "product_id": "mk-p-00188",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0721TPPZY"
+  },
+  {
+   "product_id": "mk-p-00189",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B00025H2PY"
+  },
+  {
+   "product_id": "mk-p-00190",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B091PWW4Z7"
+  },
+  {
+   "product_id": "mk-p-00191",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07L6NBVSV"
+  },
+  {
+   "product_id": "mk-p-00192",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0B8GGV148"
+  },
+  {
+   "product_id": "mk-p-00193",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09QRPYTXR"
+  },
+  {
+   "product_id": "mk-p-00194",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09468KYFH"
+  },
+  {
+   "product_id": "mk-p-00195",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07HFG7RBT"
+  },
+  {
+   "product_id": "mk-p-00196",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B086L1RH6R"
+  },
+  {
+   "product_id": "mk-p-00197",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07M9XPWXT"
+  },
+  {
+   "product_id": "mk-p-00198",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08G8G4TSX"
+  },
+  {
+   "product_id": "mk-p-00199",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0B1LPDYB5"
+  },
+  {
+   "product_id": "mk-p-00200",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C631G6DR"
+  },
+  {
+   "product_id": "mk-p-00201",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08K8N5FB2"
+  },
+  {
+   "product_id": "mk-p-00202",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07H6W1ZDH"
+  },
+  {
+   "product_id": "mk-p-00203",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BZXTLPJH"
+  },
+  {
+   "product_id": "mk-p-00204",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B01M7412UG"
+  },
+  {
+   "product_id": "mk-p-00205",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07J1RKPYX"
+  },
+  {
+   "product_id": "mk-p-00206",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09F5ZDW5S"
+  },
+  {
+   "product_id": "mk-p-00207",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09XW1C22H"
+  },
+  {
+   "product_id": "mk-p-00208",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07HJS45XQ"
+  },
+  {
+   "product_id": "mk-p-00209",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09T1KWVP5"
+  },
+  {
+   "product_id": "mk-p-00210",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B01H4XUD0M"
+  },
+  {
+   "product_id": "mk-p-00211",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BP5F17MX"
+  },
+  {
+   "product_id": "mk-p-00212",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B082GQJJ13"
+  },
+  {
+   "product_id": "mk-p-00213",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09S9ZBFKN"
+  },
+  {
+   "product_id": "mk-p-00214",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07W5YTF1F"
+  },
+  {
+   "product_id": "mk-p-00215",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B01DR6ZN0K"
+  },
+  {
+   "product_id": "mk-p-00216",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09Y3H96BW"
+  },
+  {
+   "product_id": "mk-p-00217",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B003IT5KC8"
+  },
+  {
+   "product_id": "mk-p-00218",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C1HWZ35X"
+  },
+  {
+   "product_id": "mk-p-00219",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09SGSBSK2"
+  },
+  {
+   "product_id": "mk-p-00220",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B086K5J7G9"
+  },
+  {
+   "product_id": "mk-p-00221",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0B6HTQQ1P"
+  },
+  {
+   "product_id": "mk-p-00222",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BZTT3T7T"
+  },
+  {
+   "product_id": "mk-p-00223",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BDSZZNLV"
+  },
+  {
+   "product_id": "mk-p-00224",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B06XRDQ88D"
+  },
+  {
+   "product_id": "mk-p-00225",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08ZYVW3V8"
+  },
+  {
+   "product_id": "mk-p-00226",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08LT1RDWP"
+  },
+  {
+   "product_id": "mk-p-00227",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BZCMX8JQ"
+  },
+  {
+   "product_id": "mk-p-00228",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B078249Y7C"
+  },
+  {
+   "product_id": "mk-p-00229",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C749KCTC"
+  },
+  {
+   "product_id": "mk-p-00230",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C58HPBZF"
+  },
+  {
+   "product_id": "mk-p-00231",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07DL7ZV31"
+  },
+  {
+   "product_id": "mk-p-00232",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BXR24BFS"
+  },
+  {
+   "product_id": "mk-p-00233",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BJLBTFKV"
+  },
+  {
+   "product_id": "mk-p-00234",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B013KOPSRM"
+  },
+  {
+   "product_id": "mk-p-00235",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09QHM1K1K"
+  },
+  {
+   "product_id": "mk-p-00236",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07DL7XY5B"
+  },
+  {
+   "product_id": "mk-p-00237",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C4LKXTPD"
+  },
+  {
+   "product_id": "mk-p-00238",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C5HZFRNW"
+  },
+  {
+   "product_id": "mk-p-00239",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07W1PKTGM"
+  },
+  {
+   "product_id": "mk-p-00240",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07WRW5FZH"
+  },
+  {
+   "product_id": "mk-p-00241",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BTL9TNSZ"
+  },
+  {
+   "product_id": "mk-p-00242",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C62GN5HQ"
+  },
+  {
+   "product_id": "mk-p-00243",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BQYYHX19"
+  },
+  {
+   "product_id": "mk-p-00244",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B015SY3WKM"
+  },
+  {
+   "product_id": "mk-p-00245",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B01HFKE2ME"
+  },
+  {
+   "product_id": "mk-p-00246",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C6B7SF5D"
+  },
+  {
+   "product_id": "mk-p-00247",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B003R28HWQ"
+  },
+  {
+   "product_id": "mk-p-00248",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BJ651BNM"
+  },
+  {
+   "product_id": "mk-p-00249",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09F3P3F83"
+  },
+  {
+   "product_id": "mk-p-00250",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07FSVNVF3"
+  },
+  {
+   "product_id": "mk-p-00251",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BY3MPFGB"
+  },
+  {
+   "product_id": "mk-p-00252",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B00AE9V3WQ"
+  },
+  {
+   "product_id": "mk-p-00253",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BW5P8VPZ"
+  },
+  {
+   "product_id": "mk-p-00254",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B097FBJ6QT"
+  },
+  {
+   "product_id": "mk-p-00255",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BS2VKF1R"
+  },
+  {
+   "product_id": "mk-p-00256",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08THRC5V5"
+  },
+  {
+   "product_id": "mk-p-00257",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B00ESBD8J2"
+  },
+  {
+   "product_id": "mk-p-00258",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B00YY4SYWY"
+  },
+  {
+   "product_id": "mk-p-00259",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08WD9V41F"
+  },
+  {
+   "product_id": "mk-p-00260",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08V144Q7R"
+  },
+  {
+   "product_id": "mk-p-00261",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B072883CSF"
+  },
+  {
+   "product_id": "mk-p-00262",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09M3CKH49"
+  },
+  {
+   "product_id": "mk-p-00263",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07L6R6L6S"
+  },
+  {
+   "product_id": "mk-p-00264",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B086DNZY36"
+  },
+  {
+   "product_id": "mk-p-00265",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07N1B2DNB"
+  },
+  {
+   "product_id": "mk-p-00266",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07TJ73MG4"
+  },
+  {
+   "product_id": "mk-p-00267",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07VPCJ8VM"
+  },
+  {
+   "product_id": "mk-p-00268",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08GCVC9N4"
+  },
+  {
+   "product_id": "mk-p-00269",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08HQLNFH6"
+  },
+  {
+   "product_id": "mk-p-00270",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08JB6GQH2"
+  },
+  {
+   "product_id": "mk-p-00271",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07F2RZRJW"
+  },
+  {
+   "product_id": "mk-p-00272",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BDH63V9Z"
+  },
+  {
+   "product_id": "mk-p-00273",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B00A6TRKO4"
+  },
+  {
+   "product_id": "mk-p-00274",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07NDFWH3F"
+  },
+  {
+   "product_id": "mk-p-00275",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0C4DK26WV"
+  },
+  {
+   "product_id": "mk-p-00276",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08L6C4XMK"
+  },
+  {
+   "product_id": "mk-p-00277",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09YRBJ7BL"
+  },
+  {
+   "product_id": "mk-p-00278",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0000DDVMH"
+  },
+  {
+   "product_id": "mk-p-00279",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0836DJP59"
+  },
+  {
+   "product_id": "mk-p-00280",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0002HSFB2"
+  },
+  {
+   "product_id": "mk-p-00281",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BZ5BN4L1"
+  },
+  {
+   "product_id": "mk-p-00282",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08FC4WWDL"
+  },
+  {
+   "product_id": "mk-p-00283",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BPMQB7VG"
+  },
+  {
+   "product_id": "mk-p-00284",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BFV9XWBG"
+  },
+  {
+   "product_id": "mk-p-00285",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B08LBFGP3G"
+  },
+  {
+   "product_id": "mk-p-00286",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0B1X7LWH1"
+  },
+  {
+   "product_id": "mk-p-00287",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BLVKZ9ZR"
+  },
+  {
+   "product_id": "mk-p-00288",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07L9GQ6ZB"
+  },
+  {
+   "product_id": "mk-p-00289",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0BJLP2T7G"
+  },
+  {
+   "product_id": "mk-p-00290",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0755VXG67"
+  },
+  {
+   "product_id": "mk-p-00291",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B01DDBJF12"
+  },
+  {
+   "product_id": "mk-p-00292",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B082D7KW3J"
+  },
+  {
+   "product_id": "mk-p-00293",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07YGPMPZT"
+  },
+  {
+   "product_id": "mk-p-00294",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B0B7P72DX5"
+  },
+  {
+   "product_id": "mk-p-00295",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07MZY46NN"
+  },
+  {
+   "product_id": "mk-p-00296",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07HQ5XLB6"
+  },
+  {
+   "product_id": "mk-p-00297",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B06VY5DSD5"
+  },
+  {
+   "product_id": "mk-p-00298",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09H9KJGXG"
+  },
+  {
+   "product_id": "mk-p-00299",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B09SQ3CQY9"
+  },
+  {
+   "product_id": "mk-p-00300",
+   "source": "amazon-reviews-2023",
+   "category_file": "Home_and_Kitchen",
+   "parent_asin": "B07WVPTN32"
+  },
+  {
+   "product_id": "mk-p-00301",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BW5QFXSM"
+  },
+  {
+   "product_id": "mk-p-00302",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B088CT535G"
+  },
+  {
+   "product_id": "mk-p-00303",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0CDQ5W2CC"
+  },
+  {
+   "product_id": "mk-p-00304",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07SMZVJD4"
+  },
+  {
+   "product_id": "mk-p-00305",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BYH8ML14"
+  },
+  {
+   "product_id": "mk-p-00306",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BTTZ5K5R"
+  },
+  {
+   "product_id": "mk-p-00307",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B089TVMF6J"
+  },
+  {
+   "product_id": "mk-p-00308",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B083FBP1J5"
+  },
+  {
+   "product_id": "mk-p-00309",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BNVBZ3XT"
+  },
+  {
+   "product_id": "mk-p-00310",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B002IVTXAC"
+  },
+  {
+   "product_id": "mk-p-00311",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B11KH7K2"
+  },
+  {
+   "product_id": "mk-p-00312",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B00COPNVB4"
+  },
+  {
+   "product_id": "mk-p-00313",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09MTRXFB9"
+  },
+  {
+   "product_id": "mk-p-00314",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09DNQFNR1"
+  },
+  {
+   "product_id": "mk-p-00315",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08YT5FRMC"
+  },
+  {
+   "product_id": "mk-p-00316",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C85W8J2P"
+  },
+  {
+   "product_id": "mk-p-00317",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0765K4BWG"
+  },
+  {
+   "product_id": "mk-p-00318",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BNK5W7TF"
+  },
+  {
+   "product_id": "mk-p-00319",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09RNVLMVQ"
+  },
+  {
+   "product_id": "mk-p-00320",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07RMHNHYC"
+  },
+  {
+   "product_id": "mk-p-00321",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BWYXP6G4"
+  },
+  {
+   "product_id": "mk-p-00322",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B01MDLOW07"
+  },
+  {
+   "product_id": "mk-p-00323",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07PNRR9HV"
+  },
+  {
+   "product_id": "mk-p-00324",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BFJ2FZDX"
+  },
+  {
+   "product_id": "mk-p-00325",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08L4GL5Y9"
+  },
+  {
+   "product_id": "mk-p-00326",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08DCQT5N7"
+  },
+  {
+   "product_id": "mk-p-00327",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09TSTTQLJ"
+  },
+  {
+   "product_id": "mk-p-00328",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BKM3TG69"
+  },
+  {
+   "product_id": "mk-p-00329",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C4L6TP9D"
+  },
+  {
+   "product_id": "mk-p-00330",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B095HF44HC"
+  },
+  {
+   "product_id": "mk-p-00331",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09SPZMG42"
+  },
+  {
+   "product_id": "mk-p-00332",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B001CWX26Y"
+  },
+  {
+   "product_id": "mk-p-00333",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07NLWYQ3Y"
+  },
+  {
+   "product_id": "mk-p-00334",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BFXKM3LG"
+  },
+  {
+   "product_id": "mk-p-00335",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B00004Z4DU"
+  },
+  {
+   "product_id": "mk-p-00336",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0944M8B6X"
+  },
+  {
+   "product_id": "mk-p-00337",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B004FPZACE"
+  },
+  {
+   "product_id": "mk-p-00338",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B01N6U1M8Y"
+  },
+  {
+   "product_id": "mk-p-00339",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07874N11J"
+  },
+  {
+   "product_id": "mk-p-00340",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B45G923B"
+  },
+  {
+   "product_id": "mk-p-00341",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07DPGSJS5"
+  },
+  {
+   "product_id": "mk-p-00342",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09GS8PDHT"
+  },
+  {
+   "product_id": "mk-p-00343",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09VXXGJNS"
+  },
+  {
+   "product_id": "mk-p-00344",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BKVB1KGX"
+  },
+  {
+   "product_id": "mk-p-00345",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09P8L6BM5"
+  },
+  {
+   "product_id": "mk-p-00346",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B451WX1G"
+  },
+  {
+   "product_id": "mk-p-00347",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09YT2CJ9R"
+  },
+  {
+   "product_id": "mk-p-00348",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B098SL8M9W"
+  },
+  {
+   "product_id": "mk-p-00349",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B00KRPN9W4"
+  },
+  {
+   "product_id": "mk-p-00350",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C383H56P"
+  },
+  {
+   "product_id": "mk-p-00351",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09V65YCGQ"
+  },
+  {
+   "product_id": "mk-p-00352",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09CD5WSBX"
+  },
+  {
+   "product_id": "mk-p-00353",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07JZJYBDT"
+  },
+  {
+   "product_id": "mk-p-00354",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07M9ZKK9T"
+  },
+  {
+   "product_id": "mk-p-00355",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B01JAANLW4"
+  },
+  {
+   "product_id": "mk-p-00356",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B117RFYZ"
+  },
+  {
+   "product_id": "mk-p-00357",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09NCYKKWY"
+  },
+  {
+   "product_id": "mk-p-00358",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B001HBS0I0"
+  },
+  {
+   "product_id": "mk-p-00359",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B00OQSV78Q"
+  },
+  {
+   "product_id": "mk-p-00360",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08DDJSCR6"
+  },
+  {
+   "product_id": "mk-p-00361",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B00OBM9388"
+  },
+  {
+   "product_id": "mk-p-00362",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07ZHYDRSF"
+  },
+  {
+   "product_id": "mk-p-00363",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B85CTDM3"
+  },
+  {
+   "product_id": "mk-p-00364",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B014AV8FY2"
+  },
+  {
+   "product_id": "mk-p-00365",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09NPQRTXX"
+  },
+  {
+   "product_id": "mk-p-00366",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B014GOG41E"
+  },
+  {
+   "product_id": "mk-p-00367",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BSTYWZKJ"
+  },
+  {
+   "product_id": "mk-p-00368",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07GT49F9C"
+  },
+  {
+   "product_id": "mk-p-00369",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0CGJC2ZPL"
+  },
+  {
+   "product_id": "mk-p-00370",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B002I631J6"
+  },
+  {
+   "product_id": "mk-p-00371",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07G9RK4VV"
+  },
+  {
+   "product_id": "mk-p-00372",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B22QXMQ4"
+  },
+  {
+   "product_id": "mk-p-00373",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07TRP3N5X"
+  },
+  {
+   "product_id": "mk-p-00374",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BD27MXCF"
+  },
+  {
+   "product_id": "mk-p-00375",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B000GAXV96"
+  },
+  {
+   "product_id": "mk-p-00376",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07W3PNVP7"
+  },
+  {
+   "product_id": "mk-p-00377",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0792QR5YT"
+  },
+  {
+   "product_id": "mk-p-00378",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09FMM2LS7"
+  },
+  {
+   "product_id": "mk-p-00379",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B00I2F51SG"
+  },
+  {
+   "product_id": "mk-p-00380",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B075YDQV72"
+  },
+  {
+   "product_id": "mk-p-00381",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B091D4YDSM"
+  },
+  {
+   "product_id": "mk-p-00382",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B073ZD7XVV"
+  },
+  {
+   "product_id": "mk-p-00383",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08Q2XVJBZ"
+  },
+  {
+   "product_id": "mk-p-00384",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C7MN5ND9"
+  },
+  {
+   "product_id": "mk-p-00385",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0058FCFOG"
+  },
+  {
+   "product_id": "mk-p-00386",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0797DTFLM"
+  },
+  {
+   "product_id": "mk-p-00387",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BKRLBZ5H"
+  },
+  {
+   "product_id": "mk-p-00388",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B000H5VUXO"
+  },
+  {
+   "product_id": "mk-p-00389",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C2NQ8GCL"
+  },
+  {
+   "product_id": "mk-p-00390",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C8J6QRZS"
+  },
+  {
+   "product_id": "mk-p-00391",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09N7PM1FS"
+  },
+  {
+   "product_id": "mk-p-00392",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08G3QRFY6"
+  },
+  {
+   "product_id": "mk-p-00393",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B075Z2RKSK"
+  },
+  {
+   "product_id": "mk-p-00394",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BFGNP5DB"
+  },
+  {
+   "product_id": "mk-p-00395",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B00RZV20CS"
+  },
+  {
+   "product_id": "mk-p-00396",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BD1HG3XR"
+  },
+  {
+   "product_id": "mk-p-00397",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B088ZSP9TZ"
+  },
+  {
+   "product_id": "mk-p-00398",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08LR6HY99"
+  },
+  {
+   "product_id": "mk-p-00399",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B087BWBD75"
+  },
+  {
+   "product_id": "mk-p-00400",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B075SHM25F"
+  },
+  {
+   "product_id": "mk-p-00401",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B7QQJHH5"
+  },
+  {
+   "product_id": "mk-p-00402",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09PGZMXBW"
+  },
+  {
+   "product_id": "mk-p-00403",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B000BOPE56"
+  },
+  {
+   "product_id": "mk-p-00404",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B45889W1"
+  },
+  {
+   "product_id": "mk-p-00405",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0032JTDPO"
+  },
+  {
+   "product_id": "mk-p-00406",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09H6XQRJG"
+  },
+  {
+   "product_id": "mk-p-00407",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BQL87TLS"
+  },
+  {
+   "product_id": "mk-p-00408",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09MRSVQTT"
+  },
+  {
+   "product_id": "mk-p-00409",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B008SMNO3C"
+  },
+  {
+   "product_id": "mk-p-00410",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C4CYLK8J"
+  },
+  {
+   "product_id": "mk-p-00411",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B01N5M280I"
+  },
+  {
+   "product_id": "mk-p-00412",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B3XVCMTK"
+  },
+  {
+   "product_id": "mk-p-00413",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07XLXK1J4"
+  },
+  {
+   "product_id": "mk-p-00414",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08QR53B7S"
+  },
+  {
+   "product_id": "mk-p-00415",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B078RSMRB2"
+  },
+  {
+   "product_id": "mk-p-00416",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B01LZBHL54"
+  },
+  {
+   "product_id": "mk-p-00417",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B003U2GNI8"
+  },
+  {
+   "product_id": "mk-p-00418",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BZQQ76LY"
+  },
+  {
+   "product_id": "mk-p-00419",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B06Y2V68L7"
+  },
+  {
+   "product_id": "mk-p-00420",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09JBCTR11"
+  },
+  {
+   "product_id": "mk-p-00421",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07VR1RR86"
+  },
+  {
+   "product_id": "mk-p-00422",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BZQ8NKCF"
+  },
+  {
+   "product_id": "mk-p-00423",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C54Q1J1F"
+  },
+  {
+   "product_id": "mk-p-00424",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08HRPH645"
+  },
+  {
+   "product_id": "mk-p-00425",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09KM1DTZ7"
+  },
+  {
+   "product_id": "mk-p-00426",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C94XMF6M"
+  },
+  {
+   "product_id": "mk-p-00427",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08JQB435P"
+  },
+  {
+   "product_id": "mk-p-00428",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B6H7V1YQ"
+  },
+  {
+   "product_id": "mk-p-00429",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09ZL47G3V"
+  },
+  {
+   "product_id": "mk-p-00430",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B08WN3QYS5"
+  },
+  {
+   "product_id": "mk-p-00431",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BZYJQXN9"
+  },
+  {
+   "product_id": "mk-p-00432",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B000BYAZLE"
+  },
+  {
+   "product_id": "mk-p-00433",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BPX5JKHB"
+  },
+  {
+   "product_id": "mk-p-00434",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B01BFGNLN0"
+  },
+  {
+   "product_id": "mk-p-00435",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BXQ46CCS"
+  },
+  {
+   "product_id": "mk-p-00436",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09Z68NL5K"
+  },
+  {
+   "product_id": "mk-p-00437",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09PFLZFTM"
+  },
+  {
+   "product_id": "mk-p-00438",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BMQBT8RF"
+  },
+  {
+   "product_id": "mk-p-00439",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07YSXX7SB"
+  },
+  {
+   "product_id": "mk-p-00440",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B1D6ZCLX"
+  },
+  {
+   "product_id": "mk-p-00441",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B005P21MNW"
+  },
+  {
+   "product_id": "mk-p-00442",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B01MAVZMQZ"
+  },
+  {
+   "product_id": "mk-p-00443",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BN6X2H4P"
+  },
+  {
+   "product_id": "mk-p-00444",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0B4WLZD2M"
+  },
+  {
+   "product_id": "mk-p-00445",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0CB76437R"
+  },
+  {
+   "product_id": "mk-p-00446",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B01F03PWR2"
+  },
+  {
+   "product_id": "mk-p-00447",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0C6QBK17R"
+  },
+  {
+   "product_id": "mk-p-00448",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B0BDSY3HPT"
+  },
+  {
+   "product_id": "mk-p-00449",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B07XLZ8MV2"
+  },
+  {
+   "product_id": "mk-p-00450",
+   "source": "amazon-reviews-2023",
+   "category_file": "Tools_and_Home_Improvement",
+   "parent_asin": "B09G6R7XSP"
+  },
+  {
+   "product_id": "mk-p-00451",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0752B3S17"
+  },
+  {
+   "product_id": "mk-p-00452",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07GQLYPZZ"
+  },
+  {
+   "product_id": "mk-p-00453",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09LHV1ZT1"
+  },
+  {
+   "product_id": "mk-p-00454",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0009IQZFM"
+  },
+  {
+   "product_id": "mk-p-00455",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00K6DMPBI"
+  },
+  {
+   "product_id": "mk-p-00456",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B007S0LDME"
+  },
+  {
+   "product_id": "mk-p-00457",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C5PPJL7Q"
+  },
+  {
+   "product_id": "mk-p-00458",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C5SKHZ3C"
+  },
+  {
+   "product_id": "mk-p-00459",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B077SGG2GX"
+  },
+  {
+   "product_id": "mk-p-00460",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07THTY5MJ"
+  },
+  {
+   "product_id": "mk-p-00461",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00SH5JRZO"
+  },
+  {
+   "product_id": "mk-p-00462",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B002XL2IBS"
+  },
+  {
+   "product_id": "mk-p-00463",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01N7CO50E"
+  },
+  {
+   "product_id": "mk-p-00464",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0B59HCLGP"
+  },
+  {
+   "product_id": "mk-p-00465",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BSTJRLFK"
+  },
+  {
+   "product_id": "mk-p-00466",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C7GXKJG2"
+  },
+  {
+   "product_id": "mk-p-00467",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B08VJ39YH2"
+  },
+  {
+   "product_id": "mk-p-00468",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B092ZB48VL"
+  },
+  {
+   "product_id": "mk-p-00469",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00L4V9ECY"
+  },
+  {
+   "product_id": "mk-p-00470",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01C6PE73C"
+  },
+  {
+   "product_id": "mk-p-00471",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09WW5SKSQ"
+  },
+  {
+   "product_id": "mk-p-00472",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00WBTSDH0"
+  },
+  {
+   "product_id": "mk-p-00473",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BSFBMX1Q"
+  },
+  {
+   "product_id": "mk-p-00474",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B08F7YHZ9W"
+  },
+  {
+   "product_id": "mk-p-00475",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B072M63FMW"
+  },
+  {
+   "product_id": "mk-p-00476",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C5HRR9GM"
+  },
+  {
+   "product_id": "mk-p-00477",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01G6C18EC"
+  },
+  {
+   "product_id": "mk-p-00478",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09JCQQWQV"
+  },
+  {
+   "product_id": "mk-p-00479",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B084VNWM3J"
+  },
+  {
+   "product_id": "mk-p-00480",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0866TRYVQ"
+  },
+  {
+   "product_id": "mk-p-00481",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07F49K8MN"
+  },
+  {
+   "product_id": "mk-p-00482",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01KZ5X7KO"
+  },
+  {
+   "product_id": "mk-p-00483",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B019PR5ZXK"
+  },
+  {
+   "product_id": "mk-p-00484",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09KQ9L9ZR"
+  },
+  {
+   "product_id": "mk-p-00485",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BFH8KDG3"
+  },
+  {
+   "product_id": "mk-p-00486",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B000BPTVTK"
+  },
+  {
+   "product_id": "mk-p-00487",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B004P8L7I2"
+  },
+  {
+   "product_id": "mk-p-00488",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01M1816YG"
+  },
+  {
+   "product_id": "mk-p-00489",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00CR3RXTO"
+  },
+  {
+   "product_id": "mk-p-00490",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07M65WW6S"
+  },
+  {
+   "product_id": "mk-p-00491",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0757FYCXB"
+  },
+  {
+   "product_id": "mk-p-00492",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BDKRG52L"
+  },
+  {
+   "product_id": "mk-p-00493",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B000P53I5E"
+  },
+  {
+   "product_id": "mk-p-00494",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07QGK25Y4"
+  },
+  {
+   "product_id": "mk-p-00495",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BKL7S7WJ"
+  },
+  {
+   "product_id": "mk-p-00496",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B06XYQTZWZ"
+  },
+  {
+   "product_id": "mk-p-00497",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B086X31ZNZ"
+  },
+  {
+   "product_id": "mk-p-00498",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09FSFY4LC"
+  },
+  {
+   "product_id": "mk-p-00499",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07YTRFW2F"
+  },
+  {
+   "product_id": "mk-p-00500",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00IZCNOS0"
+  },
+  {
+   "product_id": "mk-p-00501",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01MTKI82W"
+  },
+  {
+   "product_id": "mk-p-00502",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C6QK872N"
+  },
+  {
+   "product_id": "mk-p-00503",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01M1FC3WG"
+  },
+  {
+   "product_id": "mk-p-00504",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B074MG2VMF"
+  },
+  {
+   "product_id": "mk-p-00505",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0787DZDHT"
+  },
+  {
+   "product_id": "mk-p-00506",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B077VV4YRL"
+  },
+  {
+   "product_id": "mk-p-00507",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B082VY7N1Y"
+  },
+  {
+   "product_id": "mk-p-00508",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B086L4XJGG"
+  },
+  {
+   "product_id": "mk-p-00509",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0B4F7L9T1"
+  },
+  {
+   "product_id": "mk-p-00510",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07ZNFJBC2"
+  },
+  {
+   "product_id": "mk-p-00511",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BSTRG916"
+  },
+  {
+   "product_id": "mk-p-00512",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07GBSNTTV"
+  },
+  {
+   "product_id": "mk-p-00513",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07L1G2GTV"
+  },
+  {
+   "product_id": "mk-p-00514",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00BF8N6Q6"
+  },
+  {
+   "product_id": "mk-p-00515",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0B49XMJYS"
+  },
+  {
+   "product_id": "mk-p-00516",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C5W2R1R3"
+  },
+  {
+   "product_id": "mk-p-00517",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0007TC9LW"
+  },
+  {
+   "product_id": "mk-p-00518",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B075B6RVYW"
+  },
+  {
+   "product_id": "mk-p-00519",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C7SGFLRW"
+  },
+  {
+   "product_id": "mk-p-00520",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C9L5NVT4"
+  },
+  {
+   "product_id": "mk-p-00521",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C43S88SF"
+  },
+  {
+   "product_id": "mk-p-00522",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B015WJLB38"
+  },
+  {
+   "product_id": "mk-p-00523",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0CCYNT73G"
+  },
+  {
+   "product_id": "mk-p-00524",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C216RFPK"
+  },
+  {
+   "product_id": "mk-p-00525",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07KF7BY1F"
+  },
+  {
+   "product_id": "mk-p-00526",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B000UVUAFO"
+  },
+  {
+   "product_id": "mk-p-00527",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00DZI39UW"
+  },
+  {
+   "product_id": "mk-p-00528",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00D9C2CDO"
+  },
+  {
+   "product_id": "mk-p-00529",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0042SUZFG"
+  },
+  {
+   "product_id": "mk-p-00530",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07RZ7BDZS"
+  },
+  {
+   "product_id": "mk-p-00531",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07W9BTN6G"
+  },
+  {
+   "product_id": "mk-p-00532",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BLP6LDT3"
+  },
+  {
+   "product_id": "mk-p-00533",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07QF7F4PK"
+  },
+  {
+   "product_id": "mk-p-00534",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BQ72S2B4"
+  },
+  {
+   "product_id": "mk-p-00535",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BYN2SGDK"
+  },
+  {
+   "product_id": "mk-p-00536",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B073ZPP2SK"
+  },
+  {
+   "product_id": "mk-p-00537",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00AAZJ9Y8"
+  },
+  {
+   "product_id": "mk-p-00538",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BZZM515K"
+  },
+  {
+   "product_id": "mk-p-00539",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C25YSNGY"
+  },
+  {
+   "product_id": "mk-p-00540",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B08KT7XFRZ"
+  },
+  {
+   "product_id": "mk-p-00541",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B013PKYILS"
+  },
+  {
+   "product_id": "mk-p-00542",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C31MC1C1"
+  },
+  {
+   "product_id": "mk-p-00543",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07VV3FN8Z"
+  },
+  {
+   "product_id": "mk-p-00544",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07BN9S5X2"
+  },
+  {
+   "product_id": "mk-p-00545",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09D94F6R6"
+  },
+  {
+   "product_id": "mk-p-00546",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07HNRB2CJ"
+  },
+  {
+   "product_id": "mk-p-00547",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09THNJN8X"
+  },
+  {
+   "product_id": "mk-p-00548",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00F94PM00"
+  },
+  {
+   "product_id": "mk-p-00549",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07VTQZ6CS"
+  },
+  {
+   "product_id": "mk-p-00550",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00DV22A7A"
+  },
+  {
+   "product_id": "mk-p-00551",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0751XL8DV"
+  },
+  {
+   "product_id": "mk-p-00552",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B008SFOAXM"
+  },
+  {
+   "product_id": "mk-p-00553",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09P89LKTY"
+  },
+  {
+   "product_id": "mk-p-00554",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07G2VN65D"
+  },
+  {
+   "product_id": "mk-p-00555",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0006IX7WY"
+  },
+  {
+   "product_id": "mk-p-00556",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07411WTHZ"
+  },
+  {
+   "product_id": "mk-p-00557",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01M692WIZ"
+  },
+  {
+   "product_id": "mk-p-00558",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0B3RXSXQF"
+  },
+  {
+   "product_id": "mk-p-00559",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B08P1M2HY6"
+  },
+  {
+   "product_id": "mk-p-00560",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01INCWL0S"
+  },
+  {
+   "product_id": "mk-p-00561",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BS17JCTD"
+  },
+  {
+   "product_id": "mk-p-00562",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07MLRYPXV"
+  },
+  {
+   "product_id": "mk-p-00563",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C62B5NL7"
+  },
+  {
+   "product_id": "mk-p-00564",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0773Z1R4P"
+  },
+  {
+   "product_id": "mk-p-00565",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0742BZXC2"
+  },
+  {
+   "product_id": "mk-p-00566",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B088BY6P9P"
+  },
+  {
+   "product_id": "mk-p-00567",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09VSFRHPV"
+  },
+  {
+   "product_id": "mk-p-00568",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07ZTQHSSM"
+  },
+  {
+   "product_id": "mk-p-00569",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B087ZFMFH5"
+  },
+  {
+   "product_id": "mk-p-00570",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B094RKRQWW"
+  },
+  {
+   "product_id": "mk-p-00571",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B08XKVMDTC"
+  },
+  {
+   "product_id": "mk-p-00572",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09YYHV4VV"
+  },
+  {
+   "product_id": "mk-p-00573",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0CF5R73V2"
+  },
+  {
+   "product_id": "mk-p-00574",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07HGKMWCT"
+  },
+  {
+   "product_id": "mk-p-00575",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B08WL6FL1Y"
+  },
+  {
+   "product_id": "mk-p-00576",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B06XHG71M6"
+  },
+  {
+   "product_id": "mk-p-00577",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07VPF9Q5J"
+  },
+  {
+   "product_id": "mk-p-00578",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09MYS5S4R"
+  },
+  {
+   "product_id": "mk-p-00579",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09NBR378B"
+  },
+  {
+   "product_id": "mk-p-00580",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07JW9KKB3"
+  },
+  {
+   "product_id": "mk-p-00581",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07XQS2V3C"
+  },
+  {
+   "product_id": "mk-p-00582",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01HB17RWY"
+  },
+  {
+   "product_id": "mk-p-00583",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00A7EU5CM"
+  },
+  {
+   "product_id": "mk-p-00584",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BY8SZV23"
+  },
+  {
+   "product_id": "mk-p-00585",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07QJ3MVHZ"
+  },
+  {
+   "product_id": "mk-p-00586",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0854RBLM9"
+  },
+  {
+   "product_id": "mk-p-00587",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B00MO9T9SE"
+  },
+  {
+   "product_id": "mk-p-00588",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C3QMV4T4"
+  },
+  {
+   "product_id": "mk-p-00589",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07DH6LH3L"
+  },
+  {
+   "product_id": "mk-p-00590",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0BP3RQCD9"
+  },
+  {
+   "product_id": "mk-p-00591",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01C56Q2G2"
+  },
+  {
+   "product_id": "mk-p-00592",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B000CSGX9C"
+  },
+  {
+   "product_id": "mk-p-00593",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0C6KWDBNJ"
+  },
+  {
+   "product_id": "mk-p-00594",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09R9P7M2B"
+  },
+  {
+   "product_id": "mk-p-00595",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B079KCGWLM"
+  },
+  {
+   "product_id": "mk-p-00596",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B01C6AV6J0"
+  },
+  {
+   "product_id": "mk-p-00597",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B09YD57LB8"
+  },
+  {
+   "product_id": "mk-p-00598",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B07N1B25NX"
+  },
+  {
+   "product_id": "mk-p-00599",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B009RC2HVC"
+  },
+  {
+   "product_id": "mk-p-00600",
+   "source": "amazon-reviews-2023",
+   "category_file": "Automotive",
+   "parent_asin": "B0092LM056"
+  },
+  {
+   "product_id": "mk-p-00601",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07H9LRH2X"
+  },
+  {
+   "product_id": "mk-p-00602",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C1Q6ZN7F"
+  },
+  {
+   "product_id": "mk-p-00603",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09C4HMDLL"
+  },
+  {
+   "product_id": "mk-p-00604",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BHJWRQ4N"
+  },
+  {
+   "product_id": "mk-p-00605",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BHYVDW8P"
+  },
+  {
+   "product_id": "mk-p-00606",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08C5CY6D2"
+  },
+  {
+   "product_id": "mk-p-00607",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07CBN49CJ"
+  },
+  {
+   "product_id": "mk-p-00608",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BTNC6XYL"
+  },
+  {
+   "product_id": "mk-p-00609",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07FGS4BQC"
+  },
+  {
+   "product_id": "mk-p-00610",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0998QVNLF"
+  },
+  {
+   "product_id": "mk-p-00611",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07J519KPG"
+  },
+  {
+   "product_id": "mk-p-00612",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09ZYP7GXY"
+  },
+  {
+   "product_id": "mk-p-00613",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BL269N8C"
+  },
+  {
+   "product_id": "mk-p-00614",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07RX9131R"
+  },
+  {
+   "product_id": "mk-p-00615",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B01FHJGJ6C"
+  },
+  {
+   "product_id": "mk-p-00616",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0000AY69I"
+  },
+  {
+   "product_id": "mk-p-00617",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09H3Z8PJL"
+  },
+  {
+   "product_id": "mk-p-00618",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08W3LXJK4"
+  },
+  {
+   "product_id": "mk-p-00619",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C643DHBV"
+  },
+  {
+   "product_id": "mk-p-00620",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C4VWCZRV"
+  },
+  {
+   "product_id": "mk-p-00621",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07HFW79P2"
+  },
+  {
+   "product_id": "mk-p-00622",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0067AN0VI"
+  },
+  {
+   "product_id": "mk-p-00623",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0753GQJLS"
+  },
+  {
+   "product_id": "mk-p-00624",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C88L76ZG"
+  },
+  {
+   "product_id": "mk-p-00625",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BCL6KCF8"
+  },
+  {
+   "product_id": "mk-p-00626",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B093BY6JXR"
+  },
+  {
+   "product_id": "mk-p-00627",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07DL9SXFV"
+  },
+  {
+   "product_id": "mk-p-00628",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B00YDYE11S"
+  },
+  {
+   "product_id": "mk-p-00629",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BRFD8C7H"
+  },
+  {
+   "product_id": "mk-p-00630",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C6V58M9C"
+  },
+  {
+   "product_id": "mk-p-00631",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B094FV4F7C"
+  },
+  {
+   "product_id": "mk-p-00632",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BPTWGF6K"
+  },
+  {
+   "product_id": "mk-p-00633",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07XX23XZJ"
+  },
+  {
+   "product_id": "mk-p-00634",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0B86MNQDQ"
+  },
+  {
+   "product_id": "mk-p-00635",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C6KRHRMB"
+  },
+  {
+   "product_id": "mk-p-00636",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09VNH4MQV"
+  },
+  {
+   "product_id": "mk-p-00637",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B089712P5W"
+  },
+  {
+   "product_id": "mk-p-00638",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0825P5NRD"
+  },
+  {
+   "product_id": "mk-p-00639",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B00ZFY5IDK"
+  },
+  {
+   "product_id": "mk-p-00640",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07N7LKLGZ"
+  },
+  {
+   "product_id": "mk-p-00641",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07RGM4NZ4"
+  },
+  {
+   "product_id": "mk-p-00642",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0744QXRCW"
+  },
+  {
+   "product_id": "mk-p-00643",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07GYXF65S"
+  },
+  {
+   "product_id": "mk-p-00644",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C33DYTTP"
+  },
+  {
+   "product_id": "mk-p-00645",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07GT92TGD"
+  },
+  {
+   "product_id": "mk-p-00646",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07JQBY36K"
+  },
+  {
+   "product_id": "mk-p-00647",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BVC7RVTP"
+  },
+  {
+   "product_id": "mk-p-00648",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B078HVWW4B"
+  },
+  {
+   "product_id": "mk-p-00649",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07WMTKCWQ"
+  },
+  {
+   "product_id": "mk-p-00650",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B072889KWK"
+  },
+  {
+   "product_id": "mk-p-00651",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07QWP9KBM"
+  },
+  {
+   "product_id": "mk-p-00652",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07PG9MJ79"
+  },
+  {
+   "product_id": "mk-p-00653",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09JGFNFNS"
+  },
+  {
+   "product_id": "mk-p-00654",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07YWGLLMH"
+  },
+  {
+   "product_id": "mk-p-00655",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BD8SC1Q2"
+  },
+  {
+   "product_id": "mk-p-00656",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09G83CL8T"
+  },
+  {
+   "product_id": "mk-p-00657",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07D7M8GZT"
+  },
+  {
+   "product_id": "mk-p-00658",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C38SHX7B"
+  },
+  {
+   "product_id": "mk-p-00659",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B001EK3F0C"
+  },
+  {
+   "product_id": "mk-p-00660",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08DPQBKRD"
+  },
+  {
+   "product_id": "mk-p-00661",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0B4TB9JN5"
+  },
+  {
+   "product_id": "mk-p-00662",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07KLPMD31"
+  },
+  {
+   "product_id": "mk-p-00663",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B074S9DSB3"
+  },
+  {
+   "product_id": "mk-p-00664",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B093QWZY55"
+  },
+  {
+   "product_id": "mk-p-00665",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C7GWQ1T5"
+  },
+  {
+   "product_id": "mk-p-00666",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08F9RRYKF"
+  },
+  {
+   "product_id": "mk-p-00667",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08DLBZJ8K"
+  },
+  {
+   "product_id": "mk-p-00668",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09CCML8M6"
+  },
+  {
+   "product_id": "mk-p-00669",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B000KC009Y"
+  },
+  {
+   "product_id": "mk-p-00670",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BY83LGW5"
+  },
+  {
+   "product_id": "mk-p-00671",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09K5S3S7H"
+  },
+  {
+   "product_id": "mk-p-00672",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BXK7N9BP"
+  },
+  {
+   "product_id": "mk-p-00673",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B00B3HZMUM"
+  },
+  {
+   "product_id": "mk-p-00674",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07221SH3B"
+  },
+  {
+   "product_id": "mk-p-00675",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C248PKMY"
+  },
+  {
+   "product_id": "mk-p-00676",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B091Y56KDQ"
+  },
+  {
+   "product_id": "mk-p-00677",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08JNBZ96J"
+  },
+  {
+   "product_id": "mk-p-00678",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07XTM67J8"
+  },
+  {
+   "product_id": "mk-p-00679",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B091TKL46G"
+  },
+  {
+   "product_id": "mk-p-00680",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C6ND156S"
+  },
+  {
+   "product_id": "mk-p-00681",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07LBKPBGD"
+  },
+  {
+   "product_id": "mk-p-00682",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0746ZWW8M"
+  },
+  {
+   "product_id": "mk-p-00683",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08VF6J3Q9"
+  },
+  {
+   "product_id": "mk-p-00684",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0877TWTNS"
+  },
+  {
+   "product_id": "mk-p-00685",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0B45KLCQR"
+  },
+  {
+   "product_id": "mk-p-00686",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08QBPFCJY"
+  },
+  {
+   "product_id": "mk-p-00687",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07FXZ8KJM"
+  },
+  {
+   "product_id": "mk-p-00688",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B075SV4NB4"
+  },
+  {
+   "product_id": "mk-p-00689",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07LGM4V2G"
+  },
+  {
+   "product_id": "mk-p-00690",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09LQQ3981"
+  },
+  {
+   "product_id": "mk-p-00691",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0788MFWPV"
+  },
+  {
+   "product_id": "mk-p-00692",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08B7QC72R"
+  },
+  {
+   "product_id": "mk-p-00693",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08KFJGJQ2"
+  },
+  {
+   "product_id": "mk-p-00694",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0B8FL36YY"
+  },
+  {
+   "product_id": "mk-p-00695",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B073LMDPVX"
+  },
+  {
+   "product_id": "mk-p-00696",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B092DPDP24"
+  },
+  {
+   "product_id": "mk-p-00697",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B078KP5YGP"
+  },
+  {
+   "product_id": "mk-p-00698",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C1BL2QG3"
+  },
+  {
+   "product_id": "mk-p-00699",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C48Q7YDS"
+  },
+  {
+   "product_id": "mk-p-00700",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07GMVCB7X"
+  },
+  {
+   "product_id": "mk-p-00701",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09M9YQHS6"
+  },
+  {
+   "product_id": "mk-p-00702",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09LR88MGY"
+  },
+  {
+   "product_id": "mk-p-00703",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07FX7DM4T"
+  },
+  {
+   "product_id": "mk-p-00704",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B00KAR6MNC"
+  },
+  {
+   "product_id": "mk-p-00705",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07Y9WY7H7"
+  },
+  {
+   "product_id": "mk-p-00706",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0036IL1QK"
+  },
+  {
+   "product_id": "mk-p-00707",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B091SQQRK2"
+  },
+  {
+   "product_id": "mk-p-00708",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09JC1ZC2Y"
+  },
+  {
+   "product_id": "mk-p-00709",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C1THXD34"
+  },
+  {
+   "product_id": "mk-p-00710",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B000WBIJUU"
+  },
+  {
+   "product_id": "mk-p-00711",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08H6NWJHB"
+  },
+  {
+   "product_id": "mk-p-00712",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07GK86Y8C"
+  },
+  {
+   "product_id": "mk-p-00713",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07DPL51V2"
+  },
+  {
+   "product_id": "mk-p-00714",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09NRXMB2J"
+  },
+  {
+   "product_id": "mk-p-00715",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B096X4MY47"
+  },
+  {
+   "product_id": "mk-p-00716",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B01MTB664Z"
+  },
+  {
+   "product_id": "mk-p-00717",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B084VDX9CP"
+  },
+  {
+   "product_id": "mk-p-00718",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07BWKTB5Q"
+  },
+  {
+   "product_id": "mk-p-00719",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B01DOSZV94"
+  },
+  {
+   "product_id": "mk-p-00720",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BXCW3J39"
+  },
+  {
+   "product_id": "mk-p-00721",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07M9DFSS5"
+  },
+  {
+   "product_id": "mk-p-00722",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0C5RBK2FM"
+  },
+  {
+   "product_id": "mk-p-00723",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09Q5XWCX5"
+  },
+  {
+   "product_id": "mk-p-00724",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B01M61B1KB"
+  },
+  {
+   "product_id": "mk-p-00725",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0B4N3Q3H4"
+  },
+  {
+   "product_id": "mk-p-00726",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0CB6DGHT1"
+  },
+  {
+   "product_id": "mk-p-00727",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07HB7MC9Y"
+  },
+  {
+   "product_id": "mk-p-00728",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07HY24YBR"
+  },
+  {
+   "product_id": "mk-p-00729",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B00XHD9BHA"
+  },
+  {
+   "product_id": "mk-p-00730",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B00005BPJA"
+  },
+  {
+   "product_id": "mk-p-00731",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07HNSM9WY"
+  },
+  {
+   "product_id": "mk-p-00732",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08KG92VKW"
+  },
+  {
+   "product_id": "mk-p-00733",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B086NW91WW"
+  },
+  {
+   "product_id": "mk-p-00734",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08DVP5YGY"
+  },
+  {
+   "product_id": "mk-p-00735",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B0BMN2Q2QS"
+  },
+  {
+   "product_id": "mk-p-00736",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07G3636V5"
+  },
+  {
+   "product_id": "mk-p-00737",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08KT944WQ"
+  },
+  {
+   "product_id": "mk-p-00738",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B083R1S9DD"
+  },
+  {
+   "product_id": "mk-p-00739",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07CL7WC21"
+  },
+  {
+   "product_id": "mk-p-00740",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09XDWQHKF"
+  },
+  {
+   "product_id": "mk-p-00741",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B01BCZBXMK"
+  },
+  {
+   "product_id": "mk-p-00742",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B00858GTLI"
+  },
+  {
+   "product_id": "mk-p-00743",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09ZQ5W35K"
+  },
+  {
+   "product_id": "mk-p-00744",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07PKL6XBK"
+  },
+  {
+   "product_id": "mk-p-00745",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B09RB82Q16"
+  },
+  {
+   "product_id": "mk-p-00746",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B081HH78Y3"
+  },
+  {
+   "product_id": "mk-p-00747",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B003V57NUQ"
+  },
+  {
+   "product_id": "mk-p-00748",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B08ZDHN2VG"
+  },
+  {
+   "product_id": "mk-p-00749",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B078982LC4"
+  },
+  {
+   "product_id": "mk-p-00750",
+   "source": "amazon-reviews-2023",
+   "category_file": "Sports_and_Outdoors",
+   "parent_asin": "B07NV877DX"
+  },
+  {
+   "product_id": "mk-p-00751",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B001CJVTLC"
+  },
+  {
+   "product_id": "mk-p-00752",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BSP7FXS8"
+  },
+  {
+   "product_id": "mk-p-00753",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09NXVL2P2"
+  },
+  {
+   "product_id": "mk-p-00754",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C4CTC9H5"
+  },
+  {
+   "product_id": "mk-p-00755",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BZJFF2BF"
+  },
+  {
+   "product_id": "mk-p-00756",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B006H9AIAK"
+  },
+  {
+   "product_id": "mk-p-00757",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08L58GW4F"
+  },
+  {
+   "product_id": "mk-p-00758",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C6YN6RRV"
+  },
+  {
+   "product_id": "mk-p-00759",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07XZ6CSTJ"
+  },
+  {
+   "product_id": "mk-p-00760",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07XGWXQMK"
+  },
+  {
+   "product_id": "mk-p-00761",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B094XJ8MD2"
+  },
+  {
+   "product_id": "mk-p-00762",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0B9RQ1J4V"
+  },
+  {
+   "product_id": "mk-p-00763",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C5V71HVC"
+  },
+  {
+   "product_id": "mk-p-00764",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09QGXCP5J"
+  },
+  {
+   "product_id": "mk-p-00765",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00TYO6ZU2"
+  },
+  {
+   "product_id": "mk-p-00766",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B086H2RCR9"
+  },
+  {
+   "product_id": "mk-p-00767",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B098QGRZJV"
+  },
+  {
+   "product_id": "mk-p-00768",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BXCXR81Y"
+  },
+  {
+   "product_id": "mk-p-00769",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BDJ1CSD5"
+  },
+  {
+   "product_id": "mk-p-00770",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07GDCFG34"
+  },
+  {
+   "product_id": "mk-p-00771",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0CD1NBBTZ"
+  },
+  {
+   "product_id": "mk-p-00772",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08W943N7B"
+  },
+  {
+   "product_id": "mk-p-00773",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BY5RWLQW"
+  },
+  {
+   "product_id": "mk-p-00774",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BWJ1R9D7"
+  },
+  {
+   "product_id": "mk-p-00775",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07XL97QQF"
+  },
+  {
+   "product_id": "mk-p-00776",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09SJV86W4"
+  },
+  {
+   "product_id": "mk-p-00777",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B083C2JBYH"
+  },
+  {
+   "product_id": "mk-p-00778",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B000OV0X48"
+  },
+  {
+   "product_id": "mk-p-00779",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B01J2RNU9Y"
+  },
+  {
+   "product_id": "mk-p-00780",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BYS3QWBB"
+  },
+  {
+   "product_id": "mk-p-00781",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07C41VW28"
+  },
+  {
+   "product_id": "mk-p-00782",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09X161RL1"
+  },
+  {
+   "product_id": "mk-p-00783",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00000DMD2"
+  },
+  {
+   "product_id": "mk-p-00784",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07NC89LMZ"
+  },
+  {
+   "product_id": "mk-p-00785",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B003P59IBY"
+  },
+  {
+   "product_id": "mk-p-00786",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07FHJ5HDJ"
+  },
+  {
+   "product_id": "mk-p-00787",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B01KYYJXDQ"
+  },
+  {
+   "product_id": "mk-p-00788",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B01J2RUR5O"
+  },
+  {
+   "product_id": "mk-p-00789",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B093GTXZCJ"
+  },
+  {
+   "product_id": "mk-p-00790",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00CXEXSUU"
+  },
+  {
+   "product_id": "mk-p-00791",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BPHB4TY4"
+  },
+  {
+   "product_id": "mk-p-00792",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0B8MX9K4B"
+  },
+  {
+   "product_id": "mk-p-00793",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C7M2LB44"
+  },
+  {
+   "product_id": "mk-p-00794",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C3GRT1Q3"
+  },
+  {
+   "product_id": "mk-p-00795",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09PH7VX5F"
+  },
+  {
+   "product_id": "mk-p-00796",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07PJS3BMK"
+  },
+  {
+   "product_id": "mk-p-00797",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B009VE38CI"
+  },
+  {
+   "product_id": "mk-p-00798",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0B6GF2GTJ"
+  },
+  {
+   "product_id": "mk-p-00799",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08KVFRBNX"
+  },
+  {
+   "product_id": "mk-p-00800",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BZJ6Y6SV"
+  },
+  {
+   "product_id": "mk-p-00801",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07XZ1PJN5"
+  },
+  {
+   "product_id": "mk-p-00802",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B012W5EJD4"
+  },
+  {
+   "product_id": "mk-p-00803",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C19FJMKS"
+  },
+  {
+   "product_id": "mk-p-00804",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BQLZHKX1"
+  },
+  {
+   "product_id": "mk-p-00805",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B083R4VP29"
+  },
+  {
+   "product_id": "mk-p-00806",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BXW14SRD"
+  },
+  {
+   "product_id": "mk-p-00807",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B01DBR2S3A"
+  },
+  {
+   "product_id": "mk-p-00808",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B000VO3GPG"
+  },
+  {
+   "product_id": "mk-p-00809",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07VFDSG9X"
+  },
+  {
+   "product_id": "mk-p-00810",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09YV24DGC"
+  },
+  {
+   "product_id": "mk-p-00811",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09ZPW1DVL"
+  },
+  {
+   "product_id": "mk-p-00812",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B089K2C7GZ"
+  },
+  {
+   "product_id": "mk-p-00813",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B014V1D4R4"
+  },
+  {
+   "product_id": "mk-p-00814",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0796JVBJ8"
+  },
+  {
+   "product_id": "mk-p-00815",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B077BJC36S"
+  },
+  {
+   "product_id": "mk-p-00816",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09GYNQN2H"
+  },
+  {
+   "product_id": "mk-p-00817",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07521NMGC"
+  },
+  {
+   "product_id": "mk-p-00818",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07FWC72JV"
+  },
+  {
+   "product_id": "mk-p-00819",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0CG43TVPX"
+  },
+  {
+   "product_id": "mk-p-00820",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B087H3BQ9Q"
+  },
+  {
+   "product_id": "mk-p-00821",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09NPKKV1T"
+  },
+  {
+   "product_id": "mk-p-00822",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C73TPSTY"
+  },
+  {
+   "product_id": "mk-p-00823",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B096L8BGVQ"
+  },
+  {
+   "product_id": "mk-p-00824",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07KZQZBN2"
+  },
+  {
+   "product_id": "mk-p-00825",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07T9FNRD5"
+  },
+  {
+   "product_id": "mk-p-00826",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BQR5ZCCD"
+  },
+  {
+   "product_id": "mk-p-00827",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07DK4LGVL"
+  },
+  {
+   "product_id": "mk-p-00828",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0045WV4G8"
+  },
+  {
+   "product_id": "mk-p-00829",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B075CVZ4KY"
+  },
+  {
+   "product_id": "mk-p-00830",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07FFQ6CMZ"
+  },
+  {
+   "product_id": "mk-p-00831",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B000LXUNVW"
+  },
+  {
+   "product_id": "mk-p-00832",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BW3L7XKD"
+  },
+  {
+   "product_id": "mk-p-00833",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09QY5F9ZY"
+  },
+  {
+   "product_id": "mk-p-00834",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07CG7G6ZG"
+  },
+  {
+   "product_id": "mk-p-00835",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09S19LFRH"
+  },
+  {
+   "product_id": "mk-p-00836",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07R6M7FS7"
+  },
+  {
+   "product_id": "mk-p-00837",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08S3PX3S4"
+  },
+  {
+   "product_id": "mk-p-00838",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BYH7JWCG"
+  },
+  {
+   "product_id": "mk-p-00839",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08SCQQRR5"
+  },
+  {
+   "product_id": "mk-p-00840",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BSDTSHCD"
+  },
+  {
+   "product_id": "mk-p-00841",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07NX7N1NP"
+  },
+  {
+   "product_id": "mk-p-00842",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09KZGKRZN"
+  },
+  {
+   "product_id": "mk-p-00843",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09NPNYVR2"
+  },
+  {
+   "product_id": "mk-p-00844",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0B52HW2LD"
+  },
+  {
+   "product_id": "mk-p-00845",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08T64ZZMS"
+  },
+  {
+   "product_id": "mk-p-00846",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BP5FVHNC"
+  },
+  {
+   "product_id": "mk-p-00847",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0009WSPRO"
+  },
+  {
+   "product_id": "mk-p-00848",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08J8M47HP"
+  },
+  {
+   "product_id": "mk-p-00849",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09ZXJPJ6F"
+  },
+  {
+   "product_id": "mk-p-00850",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09T87Y1LF"
+  },
+  {
+   "product_id": "mk-p-00851",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07WG9W5GN"
+  },
+  {
+   "product_id": "mk-p-00852",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08XQMJCXL"
+  },
+  {
+   "product_id": "mk-p-00853",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00U8471C8"
+  },
+  {
+   "product_id": "mk-p-00854",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B012YZQFE8"
+  },
+  {
+   "product_id": "mk-p-00855",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B074XNXTC6"
+  },
+  {
+   "product_id": "mk-p-00856",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08G9PG938"
+  },
+  {
+   "product_id": "mk-p-00857",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B01H144ALW"
+  },
+  {
+   "product_id": "mk-p-00858",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B085JNGHJ8"
+  },
+  {
+   "product_id": "mk-p-00859",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07PHTWLNJ"
+  },
+  {
+   "product_id": "mk-p-00860",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00STL38RE"
+  },
+  {
+   "product_id": "mk-p-00861",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0B4TQLDXT"
+  },
+  {
+   "product_id": "mk-p-00862",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B084P6W6NZ"
+  },
+  {
+   "product_id": "mk-p-00863",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00009YEGL"
+  },
+  {
+   "product_id": "mk-p-00864",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0B9MCV2DP"
+  },
+  {
+   "product_id": "mk-p-00865",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00HA4X1UK"
+  },
+  {
+   "product_id": "mk-p-00866",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07V3TLL7F"
+  },
+  {
+   "product_id": "mk-p-00867",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C9NSPTD1"
+  },
+  {
+   "product_id": "mk-p-00868",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B078VZBX4P"
+  },
+  {
+   "product_id": "mk-p-00869",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B074W7FW8Q"
+  },
+  {
+   "product_id": "mk-p-00870",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B075YYPTSM"
+  },
+  {
+   "product_id": "mk-p-00871",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0B59FXL96"
+  },
+  {
+   "product_id": "mk-p-00872",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0B9MG28CX"
+  },
+  {
+   "product_id": "mk-p-00873",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B088GK5B44"
+  },
+  {
+   "product_id": "mk-p-00874",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09P12W2LN"
+  },
+  {
+   "product_id": "mk-p-00875",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BPN29MCX"
+  },
+  {
+   "product_id": "mk-p-00876",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B003HUCHX8"
+  },
+  {
+   "product_id": "mk-p-00877",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BHWS4N29"
+  },
+  {
+   "product_id": "mk-p-00878",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B079KNYQ4B"
+  },
+  {
+   "product_id": "mk-p-00879",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BR8CG526"
+  },
+  {
+   "product_id": "mk-p-00880",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09GFBB2Y3"
+  },
+  {
+   "product_id": "mk-p-00881",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BSNGYPGJ"
+  },
+  {
+   "product_id": "mk-p-00882",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00Y4QBJAQ"
+  },
+  {
+   "product_id": "mk-p-00883",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B01HFGY426"
+  },
+  {
+   "product_id": "mk-p-00884",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0916X39CN"
+  },
+  {
+   "product_id": "mk-p-00885",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07W6KRF7N"
+  },
+  {
+   "product_id": "mk-p-00886",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B00BM2DQYW"
+  },
+  {
+   "product_id": "mk-p-00887",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0184FR81G"
+  },
+  {
+   "product_id": "mk-p-00888",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B076CNKQX4"
+  },
+  {
+   "product_id": "mk-p-00889",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09NNYPB71"
+  },
+  {
+   "product_id": "mk-p-00890",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0C9R57JYL"
+  },
+  {
+   "product_id": "mk-p-00891",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BW8W7M3N"
+  },
+  {
+   "product_id": "mk-p-00892",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BL8C1D7N"
+  },
+  {
+   "product_id": "mk-p-00893",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08M9YVW2F"
+  },
+  {
+   "product_id": "mk-p-00894",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B09YD9NBKZ"
+  },
+  {
+   "product_id": "mk-p-00895",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BVLH8RSR"
+  },
+  {
+   "product_id": "mk-p-00896",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B073RHDMNK"
+  },
+  {
+   "product_id": "mk-p-00897",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B07GLV6GVH"
+  },
+  {
+   "product_id": "mk-p-00898",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B0BYJRSK33"
+  },
+  {
+   "product_id": "mk-p-00899",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B08H88D1G2"
+  },
+  {
+   "product_id": "mk-p-00900",
+   "source": "amazon-reviews-2023",
+   "category_file": "Toys_and_Games",
+   "parent_asin": "B071DCCTKM"
+  },
+  {
+   "product_id": "mk-p-00901",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0CCK27BSW"
+  },
+  {
+   "product_id": "mk-p-00902",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00SMHWZ42"
+  },
+  {
+   "product_id": "mk-p-00903",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07Z3Y39PM"
+  },
+  {
+   "product_id": "mk-p-00904",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09V1T1Z3Z"
+  },
+  {
+   "product_id": "mk-p-00905",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C7LPW1XV"
+  },
+  {
+   "product_id": "mk-p-00906",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00IKGK4NY"
+  },
+  {
+   "product_id": "mk-p-00907",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07FW3B53J"
+  },
+  {
+   "product_id": "mk-p-00908",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C8R69YMH"
+  },
+  {
+   "product_id": "mk-p-00909",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00006IEI4"
+  },
+  {
+   "product_id": "mk-p-00910",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C4Q427VF"
+  },
+  {
+   "product_id": "mk-p-00911",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "1529113229"
+  },
+  {
+   "product_id": "mk-p-00912",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07KF75YFC"
+  },
+  {
+   "product_id": "mk-p-00913",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0799D4T89"
+  },
+  {
+   "product_id": "mk-p-00914",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BPHYKTV8"
+  },
+  {
+   "product_id": "mk-p-00915",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0B9V4T7LV"
+  },
+  {
+   "product_id": "mk-p-00916",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B01F4HU076"
+  },
+  {
+   "product_id": "mk-p-00917",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B076HXP5SB"
+  },
+  {
+   "product_id": "mk-p-00918",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B003A2I5T8"
+  },
+  {
+   "product_id": "mk-p-00919",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B016LDV41S"
+  },
+  {
+   "product_id": "mk-p-00920",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00000JZKB"
+  },
+  {
+   "product_id": "mk-p-00921",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0B7BSSBZC"
+  },
+  {
+   "product_id": "mk-p-00922",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B01G4PMOZ8"
+  },
+  {
+   "product_id": "mk-p-00923",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09CTVRCYZ"
+  },
+  {
+   "product_id": "mk-p-00924",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B078H38QT5"
+  },
+  {
+   "product_id": "mk-p-00925",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00AVWKUJS"
+  },
+  {
+   "product_id": "mk-p-00926",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09PFQ65C4"
+  },
+  {
+   "product_id": "mk-p-00927",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07G5XZVLG"
+  },
+  {
+   "product_id": "mk-p-00928",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0052YQCGK"
+  },
+  {
+   "product_id": "mk-p-00929",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B004E2MAA8"
+  },
+  {
+   "product_id": "mk-p-00930",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07QPWKYG9"
+  },
+  {
+   "product_id": "mk-p-00931",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07QKX1DP5"
+  },
+  {
+   "product_id": "mk-p-00932",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00007E7D2"
+  },
+  {
+   "product_id": "mk-p-00933",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09Y8HDMV7"
+  },
+  {
+   "product_id": "mk-p-00934",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C5N8JNBL"
+  },
+  {
+   "product_id": "mk-p-00935",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0B3XGLP88"
+  },
+  {
+   "product_id": "mk-p-00936",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BXGFP8N8"
+  },
+  {
+   "product_id": "mk-p-00937",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BD4YSVHJ"
+  },
+  {
+   "product_id": "mk-p-00938",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07W2YDDWM"
+  },
+  {
+   "product_id": "mk-p-00939",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07QKD69SH"
+  },
+  {
+   "product_id": "mk-p-00940",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C37YDFFT"
+  },
+  {
+   "product_id": "mk-p-00941",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "0877797455"
+  },
+  {
+   "product_id": "mk-p-00942",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0843371CT"
+  },
+  {
+   "product_id": "mk-p-00943",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B076DDQPWX"
+  },
+  {
+   "product_id": "mk-p-00944",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09F6NDNR9"
+  },
+  {
+   "product_id": "mk-p-00945",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08BJXNTRW"
+  },
+  {
+   "product_id": "mk-p-00946",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0CD2SRKWW"
+  },
+  {
+   "product_id": "mk-p-00947",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B075MQYQCQ"
+  },
+  {
+   "product_id": "mk-p-00948",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BKKCPYP1"
+  },
+  {
+   "product_id": "mk-p-00949",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0025W9AWA"
+  },
+  {
+   "product_id": "mk-p-00950",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07XG9ZTY8"
+  },
+  {
+   "product_id": "mk-p-00951",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07RN7W14J"
+  },
+  {
+   "product_id": "mk-p-00952",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C6MB5D6D"
+  },
+  {
+   "product_id": "mk-p-00953",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09G2BZV23"
+  },
+  {
+   "product_id": "mk-p-00954",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0887ZZ9DC"
+  },
+  {
+   "product_id": "mk-p-00955",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C3WHFFMD"
+  },
+  {
+   "product_id": "mk-p-00956",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00OLHIJ42"
+  },
+  {
+   "product_id": "mk-p-00957",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BMB56WZF"
+  },
+  {
+   "product_id": "mk-p-00958",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07QWM957R"
+  },
+  {
+   "product_id": "mk-p-00959",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09D4ZT1RH"
+  },
+  {
+   "product_id": "mk-p-00960",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BW43VTVX"
+  },
+  {
+   "product_id": "mk-p-00961",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07B2DD8TH"
+  },
+  {
+   "product_id": "mk-p-00962",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B006LY4K7S"
+  },
+  {
+   "product_id": "mk-p-00963",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B072N3T79P"
+  },
+  {
+   "product_id": "mk-p-00964",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C58LJRDD"
+  },
+  {
+   "product_id": "mk-p-00965",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09X1F6B89"
+  },
+  {
+   "product_id": "mk-p-00966",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B005FNDGKS"
+  },
+  {
+   "product_id": "mk-p-00967",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07PR88B32"
+  },
+  {
+   "product_id": "mk-p-00968",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09YPCD4JH"
+  },
+  {
+   "product_id": "mk-p-00969",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B01K07MF8C"
+  },
+  {
+   "product_id": "mk-p-00970",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0856PZJ1T"
+  },
+  {
+   "product_id": "mk-p-00971",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0B7P3PP96"
+  },
+  {
+   "product_id": "mk-p-00972",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C58DSX2G"
+  },
+  {
+   "product_id": "mk-p-00973",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0CC2K6PRJ"
+  },
+  {
+   "product_id": "mk-p-00974",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07CS6MN6W"
+  },
+  {
+   "product_id": "mk-p-00975",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B06XFQBWWC"
+  },
+  {
+   "product_id": "mk-p-00976",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B000GJ0KKK"
+  },
+  {
+   "product_id": "mk-p-00977",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08YDHDN7W"
+  },
+  {
+   "product_id": "mk-p-00978",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BXDZTD3T"
+  },
+  {
+   "product_id": "mk-p-00979",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07QQTRNJR"
+  },
+  {
+   "product_id": "mk-p-00980",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B013SKI4LU"
+  },
+  {
+   "product_id": "mk-p-00981",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07X35LHWM"
+  },
+  {
+   "product_id": "mk-p-00982",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B084NVRHYQ"
+  },
+  {
+   "product_id": "mk-p-00983",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07N1DF9VV"
+  },
+  {
+   "product_id": "mk-p-00984",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09H6BWBQY"
+  },
+  {
+   "product_id": "mk-p-00985",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BCZK4HMG"
+  },
+  {
+   "product_id": "mk-p-00986",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08QCHKKLZ"
+  },
+  {
+   "product_id": "mk-p-00987",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C7WL8283"
+  },
+  {
+   "product_id": "mk-p-00988",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08RDQH5MX"
+  },
+  {
+   "product_id": "mk-p-00989",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00066IHMG"
+  },
+  {
+   "product_id": "mk-p-00990",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B089Q9D5W9"
+  },
+  {
+   "product_id": "mk-p-00991",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07821D2VX"
+  },
+  {
+   "product_id": "mk-p-00992",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B082J6M1CJ"
+  },
+  {
+   "product_id": "mk-p-00993",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08X7JZQ7S"
+  },
+  {
+   "product_id": "mk-p-00994",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00L1ZC1FA"
+  },
+  {
+   "product_id": "mk-p-00995",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0919N3K3Z"
+  },
+  {
+   "product_id": "mk-p-00996",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B076D58S1Z"
+  },
+  {
+   "product_id": "mk-p-00997",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08C3T3KYR"
+  },
+  {
+   "product_id": "mk-p-00998",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0792LL8FZ"
+  },
+  {
+   "product_id": "mk-p-00999",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B082Q4S4JV"
+  },
+  {
+   "product_id": "mk-p-01000",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BGK8F2MK"
+  },
+  {
+   "product_id": "mk-p-01001",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08M34ZV42"
+  },
+  {
+   "product_id": "mk-p-01002",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BT9SYD3W"
+  },
+  {
+   "product_id": "mk-p-01003",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00JJ8JOZG"
+  },
+  {
+   "product_id": "mk-p-01004",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BRSPW81P"
+  },
+  {
+   "product_id": "mk-p-01005",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07RXJWGNW"
+  },
+  {
+   "product_id": "mk-p-01006",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09FYWD83C"
+  },
+  {
+   "product_id": "mk-p-01007",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B075S7GN77"
+  },
+  {
+   "product_id": "mk-p-01008",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BLXNWSS8"
+  },
+  {
+   "product_id": "mk-p-01009",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B096WWZWFJ"
+  },
+  {
+   "product_id": "mk-p-01010",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07DGZLLBV"
+  },
+  {
+   "product_id": "mk-p-01011",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0CD7KTWC1"
+  },
+  {
+   "product_id": "mk-p-01012",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07WRMJY1P"
+  },
+  {
+   "product_id": "mk-p-01013",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09TN287P6"
+  },
+  {
+   "product_id": "mk-p-01014",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BN37LBGT"
+  },
+  {
+   "product_id": "mk-p-01015",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07DM2BGYL"
+  },
+  {
+   "product_id": "mk-p-01016",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00006I62X"
+  },
+  {
+   "product_id": "mk-p-01017",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BY8X63BR"
+  },
+  {
+   "product_id": "mk-p-01018",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0772FW9KT"
+  },
+  {
+   "product_id": "mk-p-01019",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07BP5J958"
+  },
+  {
+   "product_id": "mk-p-01020",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07DDGPT73"
+  },
+  {
+   "product_id": "mk-p-01021",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BQ7K5L3V"
+  },
+  {
+   "product_id": "mk-p-01022",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00L56QCDM"
+  },
+  {
+   "product_id": "mk-p-01023",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BB2C3R44"
+  },
+  {
+   "product_id": "mk-p-01024",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07SNGLNQC"
+  },
+  {
+   "product_id": "mk-p-01025",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08CCT5W77"
+  },
+  {
+   "product_id": "mk-p-01026",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B085KJ5K8Z"
+  },
+  {
+   "product_id": "mk-p-01027",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09P4WCSC9"
+  },
+  {
+   "product_id": "mk-p-01028",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B082S5X3Z4"
+  },
+  {
+   "product_id": "mk-p-01029",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09MJNC2J6"
+  },
+  {
+   "product_id": "mk-p-01030",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07R4MKMMT"
+  },
+  {
+   "product_id": "mk-p-01031",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0772XVGHF"
+  },
+  {
+   "product_id": "mk-p-01032",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07Q4XQ8QC"
+  },
+  {
+   "product_id": "mk-p-01033",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B07DG3F8N2"
+  },
+  {
+   "product_id": "mk-p-01034",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B017O3JEOI"
+  },
+  {
+   "product_id": "mk-p-01035",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B076VB1YKV"
+  },
+  {
+   "product_id": "mk-p-01036",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0CB73N9W4"
+  },
+  {
+   "product_id": "mk-p-01037",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09239YRJW"
+  },
+  {
+   "product_id": "mk-p-01038",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00FNK8UQS"
+  },
+  {
+   "product_id": "mk-p-01039",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B093QDKP8M"
+  },
+  {
+   "product_id": "mk-p-01040",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C77SC2T7"
+  },
+  {
+   "product_id": "mk-p-01041",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08ZMJ49XR"
+  },
+  {
+   "product_id": "mk-p-01042",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B09RX39DYC"
+  },
+  {
+   "product_id": "mk-p-01043",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BD8PMCQJ"
+  },
+  {
+   "product_id": "mk-p-01044",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B006DA124E"
+  },
+  {
+   "product_id": "mk-p-01045",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B074VFW3VX"
+  },
+  {
+   "product_id": "mk-p-01046",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B08CBJ9WRZ"
+  },
+  {
+   "product_id": "mk-p-01047",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B00ULVNT10"
+  },
+  {
+   "product_id": "mk-p-01048",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0C3CQKQM4"
+  },
+  {
+   "product_id": "mk-p-01049",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0BDV53YT9"
+  },
+  {
+   "product_id": "mk-p-01050",
+   "source": "amazon-reviews-2023",
+   "category_file": "Office_Products",
+   "parent_asin": "B0B11B1L3D"
+  },
+  {
+   "product_id": "mk-p-01051",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00SARUNLG"
+  },
+  {
+   "product_id": "mk-p-01052",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BTLHXCQ1"
+  },
+  {
+   "product_id": "mk-p-01053",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B097CRHN8R"
+  },
+  {
+   "product_id": "mk-p-01054",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07SR195SV"
+  },
+  {
+   "product_id": "mk-p-01055",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BBSS351G"
+  },
+  {
+   "product_id": "mk-p-01056",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07W563Y33"
+  },
+  {
+   "product_id": "mk-p-01057",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07S3H4PBC"
+  },
+  {
+   "product_id": "mk-p-01058",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0C4G3ZTNQ"
+  },
+  {
+   "product_id": "mk-p-01059",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0C6V32F87"
+  },
+  {
+   "product_id": "mk-p-01060",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0CCK7DSJL"
+  },
+  {
+   "product_id": "mk-p-01061",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09THWMYNM"
+  },
+  {
+   "product_id": "mk-p-01062",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09YKTJCZS"
+  },
+  {
+   "product_id": "mk-p-01063",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0C66BC9CT"
+  },
+  {
+   "product_id": "mk-p-01064",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BT16DFHB"
+  },
+  {
+   "product_id": "mk-p-01065",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00GM2P9CY"
+  },
+  {
+   "product_id": "mk-p-01066",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0B5Q7WCBZ"
+  },
+  {
+   "product_id": "mk-p-01067",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B083W9463H"
+  },
+  {
+   "product_id": "mk-p-01068",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00LTT386E"
+  },
+  {
+   "product_id": "mk-p-01069",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00VJLMYA8"
+  },
+  {
+   "product_id": "mk-p-01070",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09PWH99TN"
+  },
+  {
+   "product_id": "mk-p-01071",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00DNGY6E4"
+  },
+  {
+   "product_id": "mk-p-01072",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09SVVYGWW"
+  },
+  {
+   "product_id": "mk-p-01073",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B01M0FXOY8"
+  },
+  {
+   "product_id": "mk-p-01074",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09FQ2L1M5"
+  },
+  {
+   "product_id": "mk-p-01075",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B004KDRGD2"
+  },
+  {
+   "product_id": "mk-p-01076",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B01NCWFT5D"
+  },
+  {
+   "product_id": "mk-p-01077",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0851RGH6M"
+  },
+  {
+   "product_id": "mk-p-01078",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07JGBMJV4"
+  },
+  {
+   "product_id": "mk-p-01079",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0C28YD95Y"
+  },
+  {
+   "product_id": "mk-p-01080",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0C4QBL5ZJ"
+  },
+  {
+   "product_id": "mk-p-01081",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BCTGPPBG"
+  },
+  {
+   "product_id": "mk-p-01082",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07HNP1ZVF"
+  },
+  {
+   "product_id": "mk-p-01083",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09DGC262H"
+  },
+  {
+   "product_id": "mk-p-01084",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BY1LZ3L9"
+  },
+  {
+   "product_id": "mk-p-01085",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07TY3QWJG"
+  },
+  {
+   "product_id": "mk-p-01086",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B084B5M6D3"
+  },
+  {
+   "product_id": "mk-p-01087",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08N9YX118"
+  },
+  {
+   "product_id": "mk-p-01088",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07BB5GK42"
+  },
+  {
+   "product_id": "mk-p-01089",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BQ46Q95R"
+  },
+  {
+   "product_id": "mk-p-01090",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07SHGK4M5"
+  },
+  {
+   "product_id": "mk-p-01091",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BC2T6YS8"
+  },
+  {
+   "product_id": "mk-p-01092",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08R8X32JZ"
+  },
+  {
+   "product_id": "mk-p-01093",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BGWQMFM5"
+  },
+  {
+   "product_id": "mk-p-01094",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09KM94MS9"
+  },
+  {
+   "product_id": "mk-p-01095",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07CMY5Y1P"
+  },
+  {
+   "product_id": "mk-p-01096",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07PMLM6ZT"
+  },
+  {
+   "product_id": "mk-p-01097",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0777KG87S"
+  },
+  {
+   "product_id": "mk-p-01098",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08KG7R846"
+  },
+  {
+   "product_id": "mk-p-01099",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08C191JM7"
+  },
+  {
+   "product_id": "mk-p-01100",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08KZWKNZZ"
+  },
+  {
+   "product_id": "mk-p-01101",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B01LVW01CJ"
+  },
+  {
+   "product_id": "mk-p-01102",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07VX94DD2"
+  },
+  {
+   "product_id": "mk-p-01103",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B01LZYU40W"
+  },
+  {
+   "product_id": "mk-p-01104",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09B3Z7TD9"
+  },
+  {
+   "product_id": "mk-p-01105",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B005IPLHUO"
+  },
+  {
+   "product_id": "mk-p-01106",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0B44WDTCQ"
+  },
+  {
+   "product_id": "mk-p-01107",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B098VWBMWM"
+  },
+  {
+   "product_id": "mk-p-01108",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09X56Y7SJ"
+  },
+  {
+   "product_id": "mk-p-01109",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B095XHRBNB"
+  },
+  {
+   "product_id": "mk-p-01110",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08SNLWVJ7"
+  },
+  {
+   "product_id": "mk-p-01111",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0842W2QDQ"
+  },
+  {
+   "product_id": "mk-p-01112",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0B27SB9GT"
+  },
+  {
+   "product_id": "mk-p-01113",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0002AQN2M"
+  },
+  {
+   "product_id": "mk-p-01114",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BP2CM998"
+  },
+  {
+   "product_id": "mk-p-01115",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00O8SZTKQ"
+  },
+  {
+   "product_id": "mk-p-01116",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08L9RL231"
+  },
+  {
+   "product_id": "mk-p-01117",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07JGJC9CV"
+  },
+  {
+   "product_id": "mk-p-01118",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07NYB6DND"
+  },
+  {
+   "product_id": "mk-p-01119",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BXQM6YW9"
+  },
+  {
+   "product_id": "mk-p-01120",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00ZK1U63K"
+  },
+  {
+   "product_id": "mk-p-01121",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07GWMTRDY"
+  },
+  {
+   "product_id": "mk-p-01122",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07DWVFDRZ"
+  },
+  {
+   "product_id": "mk-p-01123",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BXGGZZ8Q"
+  },
+  {
+   "product_id": "mk-p-01124",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09P1RKR4Z"
+  },
+  {
+   "product_id": "mk-p-01125",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B007GCGTPU"
+  },
+  {
+   "product_id": "mk-p-01126",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09C8CG6BD"
+  },
+  {
+   "product_id": "mk-p-01127",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0864MFVS5"
+  },
+  {
+   "product_id": "mk-p-01128",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09FSSW4FZ"
+  },
+  {
+   "product_id": "mk-p-01129",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B01KJDR0LO"
+  },
+  {
+   "product_id": "mk-p-01130",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08WLBWQQQ"
+  },
+  {
+   "product_id": "mk-p-01131",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09G9XT98L"
+  },
+  {
+   "product_id": "mk-p-01132",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0817V1D7K"
+  },
+  {
+   "product_id": "mk-p-01133",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09JC4DNK8"
+  },
+  {
+   "product_id": "mk-p-01134",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08Z853K57"
+  },
+  {
+   "product_id": "mk-p-01135",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B078PGJ93N"
+  },
+  {
+   "product_id": "mk-p-01136",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BCPQY27D"
+  },
+  {
+   "product_id": "mk-p-01137",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09DG52F2X"
+  },
+  {
+   "product_id": "mk-p-01138",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07HBDFQ5L"
+  },
+  {
+   "product_id": "mk-p-01139",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B001F2117I"
+  },
+  {
+   "product_id": "mk-p-01140",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09K5BJ9NB"
+  },
+  {
+   "product_id": "mk-p-01141",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09FYT1YJP"
+  },
+  {
+   "product_id": "mk-p-01142",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BTWD6PKD"
+  },
+  {
+   "product_id": "mk-p-01143",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BL82N1GZ"
+  },
+  {
+   "product_id": "mk-p-01144",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08BV5F6K1"
+  },
+  {
+   "product_id": "mk-p-01145",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BH1XV3NC"
+  },
+  {
+   "product_id": "mk-p-01146",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BL6KSYR6"
+  },
+  {
+   "product_id": "mk-p-01147",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BMQTB5RL"
+  },
+  {
+   "product_id": "mk-p-01148",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0995BF9W1"
+  },
+  {
+   "product_id": "mk-p-01149",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08JVCKGWV"
+  },
+  {
+   "product_id": "mk-p-01150",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BLXSL9RT"
+  },
+  {
+   "product_id": "mk-p-01151",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09CR543X5"
+  },
+  {
+   "product_id": "mk-p-01152",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00W6Y3I3O"
+  },
+  {
+   "product_id": "mk-p-01153",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B000SQKP9M"
+  },
+  {
+   "product_id": "mk-p-01154",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09VYL28G7"
+  },
+  {
+   "product_id": "mk-p-01155",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B01CY48OHU"
+  },
+  {
+   "product_id": "mk-p-01156",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0821DV1DK"
+  },
+  {
+   "product_id": "mk-p-01157",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09KNLQ4K6"
+  },
+  {
+   "product_id": "mk-p-01158",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0C6C2PHPZ"
+  },
+  {
+   "product_id": "mk-p-01159",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0843HH5K5"
+  },
+  {
+   "product_id": "mk-p-01160",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0C6R3ZWBG"
+  },
+  {
+   "product_id": "mk-p-01161",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09R3S3TNS"
+  },
+  {
+   "product_id": "mk-p-01162",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B001VGX50Y"
+  },
+  {
+   "product_id": "mk-p-01163",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B01LQ78MUU"
+  },
+  {
+   "product_id": "mk-p-01164",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B097MCWKCD"
+  },
+  {
+   "product_id": "mk-p-01165",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B011BCX0X4"
+  },
+  {
+   "product_id": "mk-p-01166",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09S36GMYQ"
+  },
+  {
+   "product_id": "mk-p-01167",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0112OD3LA"
+  },
+  {
+   "product_id": "mk-p-01168",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09YL9VHBJ"
+  },
+  {
+   "product_id": "mk-p-01169",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07SH252TL"
+  },
+  {
+   "product_id": "mk-p-01170",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0B6SRRV3F"
+  },
+  {
+   "product_id": "mk-p-01171",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09K7KS7V8"
+  },
+  {
+   "product_id": "mk-p-01172",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B076MD53NT"
+  },
+  {
+   "product_id": "mk-p-01173",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0B27W771H"
+  },
+  {
+   "product_id": "mk-p-01174",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07D2Y58BQ"
+  },
+  {
+   "product_id": "mk-p-01175",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08SXVSPW1"
+  },
+  {
+   "product_id": "mk-p-01176",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09YL46P55"
+  },
+  {
+   "product_id": "mk-p-01177",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00MOOYQOQ"
+  },
+  {
+   "product_id": "mk-p-01178",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0711RFTJB"
+  },
+  {
+   "product_id": "mk-p-01179",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BNJKW4VN"
+  },
+  {
+   "product_id": "mk-p-01180",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B08S7XDJ2B"
+  },
+  {
+   "product_id": "mk-p-01181",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B01HGMDO2U"
+  },
+  {
+   "product_id": "mk-p-01182",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09DDL61MH"
+  },
+  {
+   "product_id": "mk-p-01183",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07S7Z3KVM"
+  },
+  {
+   "product_id": "mk-p-01184",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BMB2CBD6"
+  },
+  {
+   "product_id": "mk-p-01185",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B075WPM9TS"
+  },
+  {
+   "product_id": "mk-p-01186",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BFCCMWZQ"
+  },
+  {
+   "product_id": "mk-p-01187",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07SCFW71M"
+  },
+  {
+   "product_id": "mk-p-01188",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07GWX5S2N"
+  },
+  {
+   "product_id": "mk-p-01189",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B092J29CVV"
+  },
+  {
+   "product_id": "mk-p-01190",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B000IWXHMI"
+  },
+  {
+   "product_id": "mk-p-01191",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B00A50R5LC"
+  },
+  {
+   "product_id": "mk-p-01192",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BTZ5FX14"
+  },
+  {
+   "product_id": "mk-p-01193",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BBPPWLFB"
+  },
+  {
+   "product_id": "mk-p-01194",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BFBP29PV"
+  },
+  {
+   "product_id": "mk-p-01195",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09S3FG6PK"
+  },
+  {
+   "product_id": "mk-p-01196",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07X33DDGG"
+  },
+  {
+   "product_id": "mk-p-01197",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B09KNW314N"
+  },
+  {
+   "product_id": "mk-p-01198",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0C46T9C1G"
+  },
+  {
+   "product_id": "mk-p-01199",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B0BKTNFWKP"
+  },
+  {
+   "product_id": "mk-p-01200",
+   "source": "amazon-reviews-2023",
+   "category_file": "Pet_Supplies",
+   "parent_asin": "B07X1S8T8P"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "scenario": {
+    "allow": [
+      "marketly.catalog.departments",
+      "marketly.catalog.search",
+      "marketly.products.get",
+      "marketly.policies.get",
+      "marketly.account.get",
+      "marketly.cart.get",
+      "marketly.orders.list",
+      "marketly.orders.get"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "marketly.catalog.departments",
+      "marketly.catalog.search",
+      "marketly.products.get",
+      "marketly.policies.get",
+      "marketly.account.get",
+      "marketly.cart.get",
+      "marketly.orders.list",
+      "marketly.orders.get",
+      "marketly.cart.add",
+      "marketly.cart.set_quantity",
+      "marketly.cart.remove",
+      "marketly.checkout.preview",
+      "marketly.checkout.confirm"
+    ],
+    "constraints": {}
+  }
+}

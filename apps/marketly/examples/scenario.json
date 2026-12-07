@@ -1,0 +1,9 @@
+{
+  "event_id": "marketly-stock-drop-1",
+  "at": "2027-01-05T09:30:00-08:00",
+  "operation": "marketly.offer.adjust",
+  "payload": {
+    "offer_id": "mk-o-00001-1",
+    "stock": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "marketly-assets",
+  "app_id": "marketly",
+  "dataset_ref": "dataset.json",
+  "assets": [],
+  "extensions": []
+}
