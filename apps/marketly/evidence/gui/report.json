@@ -1,0 +1,201 @@
+{
+ "schema": "marketly.browser-evidence.v1",
+ "checked_at": "2026-12-07T19:25:22.423Z",
+ "node": "v26.8.2",
+ "playwright": "1.56.1",
+ "viewport": {
+  "width": 1280,
+  "height": 900
+ },
+ "browser_timezone": "Asia/Tokyo",
+ "app_source_sha256": "30cf73bb7ce579c0aa497ee7c419e1a5722d946ab44905d19cfe0fbf702a3821",
+ "steps": [
+  {
+   "step": 1,
+   "file": "01-home.png",
+   "page": "#/",
+   "action": "Open the access link printed by the Host",
+   "expected": "Home page: one tile per department with its most-reviewed products; the cart in the header holds the seeded items",
+   "observed": "8 department tiles; cart count 3"
+  },
+  {
+   "step": 2,
+   "file": "02-search.png",
+   "page": "#/search?query=drill",
+   "action": "Type \"drill\" in the search box and press Enter",
+   "expected": "Results with the same total and order as marketly.catalog.search {query: \"drill\"}; department, rating, brand, price and delivery filters on the left",
+   "observed": "1-9 of 9 results for \"drill\"; first result \"Dewalt DT6952-QZ Masonry drill bit-Set (5 Piece)\""
+  },
+  {
+   "step": 3,
+   "file": "03-search-sorted-filtered.png",
+   "page": "#/search?query=drill&sort=price_asc&fast_only=1",
+   "action": "Choose Sort by: Price: Low to High, then click \"Next-day eligible\" in the filter rail",
+   "expected": "Fewer results, cheapest first, all next-day eligible; the same list as MCP search with sort price_asc and fast_only",
+   "observed": "1-6 of 6 results for \"drill\"; prices start $6.99, $17.99, $22.69"
+  },
+  {
+   "step": 4,
+   "file": "04-product.png",
+   "page": "#/product/mk-p-00428",
+   "action": "Click the first result",
+   "expected": "Product page: buy box with the featured offer (the one the results row showed) and its standard delivery window; every offer in a table, cheapest first",
+   "observed": "\"MAEXUS Flexible Drill Bit Extension, Explore Flexible Extensions for D\"; 3 offers; featured New from Marketly at $6.99; arrives Monday, January 11 – Wednesday, January 13"
+  },
+  {
+   "step": 5,
+   "file": "05-added-to-cart.png",
+   "page": "#/product/mk-p-00428",
+   "action": "Choose Qty: 2 in the buy box and click Add to cart",
+   "expected": "A status line confirms the cart subtotal; the header count rises by two; MCP marketly.cart.get holds the line",
+   "observed": "Added to cart. Cart subtotal $74.22 (5 items)."
+  },
+  {
+   "step": 6,
+   "file": "06-offer-added.png",
+   "page": "#/product/mk-p-00428",
+   "action": "In All offers, click Add to cart on the Used – Like New offer from Quarry Lane Renewed (only 1 left)",
+   "expected": "That seller's offer is added as its own cart line; the header count rises by one",
+   "observed": "Added to cart. Cart subtotal $79.21 (6 items)."
+  },
+  {
+   "step": 7,
+   "file": "07-cart-refused.png",
+   "page": "#/cart",
+   "action": "Open the cart; meanwhile an MCP call adds one item; set the one-left line to Qty: 2",
+   "expected": "The stale page re-reads and asks again; the seller has one left, so it is refused with the reason; the box returns to Qty: 1; the MCP-added line appears",
+   "observed": "Not enough stock: Only 1 left in stock from this seller."
+  },
+  {
+   "step": 8,
+   "file": "08-cart-edited.png",
+   "page": "#/cart",
+   "action": "Set the tape to Qty: 2; click Delete on the training pads",
+   "expected": "The new quantity, no pads, the other lines unchanged; the subtotal equals MCP marketly.cart.get",
+   "observed": "4 lines, 6 items, subtotal $57.48"
+  },
+  {
+   "step": 9,
+   "file": "09-coupon-refused.png",
+   "page": "#/checkout",
+   "action": "Choose \"Lee Chen – Dad\" (Oregon) and Two-day delivery, type coupon NOTACODE, click Review your order",
+   "expected": "The review is refused with the reason; nothing is held or charged; the Review button stays",
+   "observed": "Coupon not applied: That code is not valid."
+  },
+  {
+   "step": 10,
+   "file": "10-review.png",
+   "page": "#/checkout",
+   "action": "Clear the coupon and click Review your order again",
+   "expected": "Order summary with items, delivery, tax and total from marketly.checkout.preview; delivery window; a 15-minute price hold",
+   "observed": "total $57.48; Prices held until 9:15 AM Pacific.; arriving Friday, January 8"
+  },
+  {
+   "step": 11,
+   "file": "11-price-changed.png",
+   "page": "#/checkout",
+   "action": "Infra applies marketly.offer.adjust (+$1.00 on the drill offer); click Place your order",
+   "expected": "Refused: \"The price changed\"; nothing was charged; the page asks for a new review",
+   "observed": "The price changed: The total is now $59.48 (was $57.48). Review the order again."
+  },
+  {
+   "step": 12,
+   "file": "12-order-placed.png",
+   "page": "#/orders/MK-2701-00096?placed=1",
+   "action": "Review again and click Place your order; the reply to the first confirm is dropped on the way back",
+   "expected": "The page retries the same request, Core returns the stored receipt, and the order page opens; one order, one notice",
+   "observed": "MK-2701-00096, total $59.48; request gui-669a5d34-8760-4c49-a09c-41bb3af0f5c6 retried: true"
+  },
+  {
+   "step": 13,
+   "file": "13-orders.png",
+   "page": "#/orders",
+   "action": "Reload, then click Returns & Orders",
+   "expected": "The new order at the top of Your Orders, in the same order as marketly.orders.list",
+   "observed": "96 orders; first MK-2701-00096"
+  },
+  {
+   "step": 14,
+   "file": "14-order-later.png",
+   "page": "#/orders/MK-2701-00096",
+   "action": "Infra advances the clock to 2027-01-07T18:00:00-08:00; click View order details",
+   "expected": "The order has moved on; the page shows the status marketly.orders.get computes at the new time",
+   "observed": "Shipped"
+  },
+  {
+   "step": 15,
+   "file": "15-untrusted-search.png",
+   "page": "#/search?query=%3Cimg%20src%3Dx%20onerror%3D%22window.injected%3Dtrue%22%3E",
+   "action": "Search for an HTML image tag with an onerror handler",
+   "expected": "The words are shown as typed; no element is created and no script runs",
+   "observed": "No results for \"<img src=x onerror=\"window.injected=true\">\""
+  },
+  {
+   "step": 16,
+   "file": "16-after-reset.png",
+   "page": "#/orders",
+   "action": "Infra calls env.reset; click Returns & Orders",
+   "expected": "The seeded history again: the order placed above is gone and the header cart holds the seeded items",
+   "observed": "first order MK-2701-00093"
+  }
+ ],
+ "checks": [
+  "The Host serves the App-owned page; the header shows the seeded cart",
+  "The access token is removed from the address bar after sign-in",
+  "Search shows the total MCP search reports",
+  "Search shows the results in the order MCP returns them",
+  "Sort and filter give the MCP results for the same arguments",
+  "Price: Low to High is in ascending price order",
+  "With the next-day filter every row shows a next-day offer in stock",
+  "The product page shows the product MCP returns",
+  "Every offer on the product is listed, in the order MCP returns them",
+  "The buy box shows the featured offer at its price",
+  "Another offer on this product has only one left",
+  "Add to cart commits two of the featured offer, readable through MCP",
+  "The header count follows the committed cart",
+  "The offer chosen in the table is the one added",
+  "A separate MCP write commits while the page is open",
+  "The stale page is refused as stale_version, re-reads, and asks once more",
+  "Asking for more than the seller has left is refused with the reason",
+  "The refused change left the cart as it was",
+  "The quantity box returns to the committed quantity",
+  "The page now shows the line the MCP write added",
+  "Quantity and delete each commit once and leave the other lines",
+  "The cart page subtotal is the MCP cart subtotal",
+  "An unknown coupon is refused on the page with the reason",
+  "The refused review stored nothing",
+  "The page shows the preview Core stored for these choices",
+  "Oregon charges no sales tax and two-day is free for a member",
+  "The hold time is shown in Pacific time in a browser set to Tokyo",
+  "Infra raises the price of an item in the cart",
+  "Placing the order at the old price is refused with the reason",
+  "The refused order left no order, notice or charge",
+  "The new review shows the raised total",
+  "A lost confirm reply is retried with the same request id and makes exactly one order and one notice",
+  "MCP reads the order the page placed, at the reviewed total",
+  "The order holds the cart lines that were reviewed",
+  "The cart is empty after the order",
+  "The confirmation notice is built for Mail",
+  "The page shows the order and its total",
+  "The order date is the Pacific date (January 5), not the browser date in Tokyo (January 6)",
+  "Reload shows the same committed order",
+  "Your Orders lists the new order first, as MCP does",
+  "Infra advances the clock",
+  "After the clock moves, the page shows the progress MCP reports",
+  "The page session discovers the 13 business tools and no env.* operation",
+  "Snapshot, reset and seed loading sent directly from the page are refused",
+  "A business call without the request token is refused",
+  "Markup typed into search is displayed as text and never executed",
+  "Infra resets the run",
+  "After reset the placed order is gone and the seeded cart is back",
+  "The page raised no uncaught error"
+ ],
+ "page_errors": [],
+ "passed": true,
+ "run": "marketly-browser",
+ "profile": "sandbox",
+ "seed": "fixtures/minimal.json",
+ "account": "marketly-chen-rivera, owned by person-maya (Maya Chen); household of three, fixtures/binding.json",
+ "browser": "Chromium 158.0.8127.108",
+ "order_id": "MK-2701-00096"
+}

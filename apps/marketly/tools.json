@@ -81,7 +81,7 @@
   },
   {
     "name": "marketly.catalog.search",
-    "description": "Search and browse products. Words match the title, brand and category; filters combine. 24 results a page; total is exact.",
+    "description": "Search and browse products. Words match the title, brand and category; filters combine. Each row shows its best offer: the cheapest new one in stock, else the cheapest in stock (with fast_only, among next-day offers in stock). 24 results a page; total is exact.",
     "read_only": true,
     "scope": "marketly.catalog.search",
     "resource_target": "current account",
@@ -348,7 +348,7 @@
   },
   {
     "name": "marketly.products.get",
-    "description": "A product with every offer on it (seller, condition, pack, price, member price, stock, dispatch, standard delivery window), its rating histogram and reviews. Review text is synthetic and marked so.",
+    "description": "A product with every offer on it, cheapest first (seller, condition, pack, price, member price, stock, dispatch, standard delivery window), the featured offer (the one a results row shows), its rating histogram and reviews. Review text is synthetic and marked so.",
     "read_only": true,
     "scope": "marketly.products.get",
     "resource_target": "current account",
@@ -446,6 +446,17 @@
           },
           "maxItems": 50
         },
+        "featured_offer_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
         "member": {
           "type": "boolean"
         },
@@ -467,6 +478,7 @@
         "version",
         "product",
         "offers",
+        "featured_offer_id",
         "member",
         "deliver_to_state"
       ],

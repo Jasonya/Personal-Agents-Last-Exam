@@ -44,7 +44,9 @@
         ],
         "host": "runtime/web/server.cjs",
         "transport": "agent-mcp-bridge",
-        "status": "implemented"
+        "status": "implemented",
+        "style": "gui/style.css",
+        "icon": "gui/favicon.svg"
       }
     }
   ],

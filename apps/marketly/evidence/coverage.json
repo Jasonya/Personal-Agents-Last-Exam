@@ -1,0 +1,608 @@
+[
+ {
+  "seed": "fixtures/minimal.json",
+  "bytes": 1220867,
+  "sha256": "2728f69afc8bc767d323da6220faabda5d1fdc7c1ded5acd6fcf331fd0b14352",
+  "counting_zone": "America/Los_Angeles",
+  "window": [
+   "2025-01-01",
+   "2026-12-31"
+  ],
+  "seed_clock": "2027-01-05T09:00:00-08:00",
+  "products": 1200,
+  "offers": 2283,
+  "sellers": 15,
+  "orders": 95,
+  "people": 3,
+  "outcomes": {
+   "on_time": 83,
+   "late": 9,
+   "damaged": 1,
+   "returned": 2
+  },
+  "months": [
+   {
+    "month": "2025-01",
+    "placed": 3,
+    "delivered": 2,
+    "refunds": 0,
+    "notices": 7,
+    "distinct_dates": 7
+   },
+   {
+    "month": "2025-02",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 8,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2025-03",
+    "placed": 4,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-04",
+    "placed": 5,
+    "delivered": 5,
+    "refunds": 0,
+    "notices": 14,
+    "distinct_dates": 14
+   },
+   {
+    "month": "2025-05",
+    "placed": 4,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-06",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-07",
+    "placed": 3,
+    "delivered": 1,
+    "refunds": 0,
+    "notices": 5,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2025-08",
+    "placed": 4,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 10,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2025-09",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-10",
+    "placed": 6,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 13,
+    "distinct_dates": 13
+   },
+   {
+    "month": "2025-11",
+    "placed": 4,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 10,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2025-12",
+    "placed": 5,
+    "delivered": 7,
+    "refunds": 0,
+    "notices": 16,
+    "distinct_dates": 16
+   },
+   {
+    "month": "2026-01",
+    "placed": 3,
+    "delivered": 1,
+    "refunds": 0,
+    "notices": 6,
+    "distinct_dates": 6
+   },
+   {
+    "month": "2026-02",
+    "placed": 3,
+    "delivered": 5,
+    "refunds": 0,
+    "notices": 11,
+    "distinct_dates": 11
+   },
+   {
+    "month": "2026-03",
+    "placed": 5,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 10,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2026-04",
+    "placed": 3,
+    "delivered": 5,
+    "refunds": 0,
+    "notices": 10,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2026-05",
+    "placed": 4,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2026-06",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2026-07",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 8,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2026-08",
+    "placed": 4,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 11,
+    "distinct_dates": 11
+   },
+   {
+    "month": "2026-09",
+    "placed": 3,
+    "delivered": 2,
+    "refunds": 1,
+    "notices": 7,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2026-10",
+    "placed": 6,
+    "delivered": 4,
+    "refunds": 1,
+    "notices": 12,
+    "distinct_dates": 12
+   },
+   {
+    "month": "2026-11",
+    "placed": 5,
+    "delivered": 4,
+    "refunds": 1,
+    "notices": 11,
+    "distinct_dates": 12
+   },
+   {
+    "month": "2026-12",
+    "placed": 5,
+    "delivered": 5,
+    "refunds": 0,
+    "notices": 12,
+    "distinct_dates": 12
+   }
+  ],
+  "months_without_records": [],
+  "distinct_dates_total": 237,
+  "first": "2025-01-11",
+  "last": "2026-12-31",
+  "outside_window": [
+   {
+    "date": "2027-01-01",
+    "source": "notices",
+    "id": "mk-n-00280",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-01",
+    "source": "notices",
+    "id": "mk-n-00284",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-04",
+    "source": "delivered",
+    "id": "MK-2612-00094",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-04",
+    "source": "placed",
+    "id": "MK-2701-00093",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-04",
+    "source": "notices",
+    "id": "mk-n-00277",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-04",
+    "source": "notices",
+    "id": "mk-n-00281",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-05",
+    "source": "notices",
+    "id": "mk-n-00278",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-07",
+    "source": "delivered",
+    "id": "MK-2612-00095",
+    "scheduled": true
+   },
+   {
+    "date": "2027-01-14",
+    "source": "delivered",
+    "id": "MK-2701-00093",
+    "scheduled": true
+   }
+  ],
+  "real_fields": "product title, brand, category path, rating, rating count, price, up to four specification facts (Amazon Reviews 2023 item metadata)",
+  "synthetic_fields": "product descriptions, offers, sellers, histograms (solved from the real average), review text (derived when read), policies, household, orders, notices"
+ },
+ {
+  "seed": "fixtures/seeds/new-shopper.json",
+  "bytes": 1035192,
+  "sha256": "1107895764099278532d298a7d332c19f71c141f2103527e23f7712aa0e156bf",
+  "counting_zone": "America/Los_Angeles",
+  "window": [
+   "2025-01-01",
+   "2026-12-31"
+  ],
+  "seed_clock": "2027-01-05T09:00:00-08:00",
+  "products": 1200,
+  "offers": 2283,
+  "sellers": 15,
+  "orders": 0,
+  "people": 1,
+  "outcomes": {},
+  "months": [],
+  "months_without_records": [
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11",
+   "2026-12"
+  ],
+  "distinct_dates_total": 0,
+  "first": null,
+  "last": null,
+  "outside_window": [],
+  "real_fields": "product title, brand, category path, rating, rating count, price, up to four specification facts (Amazon Reviews 2023 item metadata)",
+  "synthetic_fields": "product descriptions, offers, sellers, histograms (solved from the real average), review text (derived when read), policies, household, orders, notices"
+ },
+ {
+  "seed": "fixtures/seeds/lapsed-member.json",
+  "bytes": 1220866,
+  "sha256": "84417ed4ba6db800043bf5d77a7961c1894aed009de15373156f24d900403e45",
+  "counting_zone": "America/Los_Angeles",
+  "window": [
+   "2025-01-01",
+   "2026-12-31"
+  ],
+  "seed_clock": "2027-01-05T09:00:00-08:00",
+  "products": 1200,
+  "offers": 2283,
+  "sellers": 15,
+  "orders": 95,
+  "people": 3,
+  "outcomes": {
+   "on_time": 83,
+   "late": 9,
+   "damaged": 1,
+   "returned": 2
+  },
+  "months": [
+   {
+    "month": "2025-01",
+    "placed": 3,
+    "delivered": 2,
+    "refunds": 0,
+    "notices": 7,
+    "distinct_dates": 7
+   },
+   {
+    "month": "2025-02",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 8,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2025-03",
+    "placed": 4,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-04",
+    "placed": 5,
+    "delivered": 5,
+    "refunds": 0,
+    "notices": 14,
+    "distinct_dates": 14
+   },
+   {
+    "month": "2025-05",
+    "placed": 4,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-06",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-07",
+    "placed": 3,
+    "delivered": 1,
+    "refunds": 0,
+    "notices": 5,
+    "distinct_dates": 5
+   },
+   {
+    "month": "2025-08",
+    "placed": 4,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 10,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2025-09",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2025-10",
+    "placed": 6,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 13,
+    "distinct_dates": 13
+   },
+   {
+    "month": "2025-11",
+    "placed": 4,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 10,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2025-12",
+    "placed": 5,
+    "delivered": 7,
+    "refunds": 0,
+    "notices": 16,
+    "distinct_dates": 16
+   },
+   {
+    "month": "2026-01",
+    "placed": 3,
+    "delivered": 1,
+    "refunds": 0,
+    "notices": 6,
+    "distinct_dates": 6
+   },
+   {
+    "month": "2026-02",
+    "placed": 3,
+    "delivered": 5,
+    "refunds": 0,
+    "notices": 11,
+    "distinct_dates": 11
+   },
+   {
+    "month": "2026-03",
+    "placed": 5,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 10,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2026-04",
+    "placed": 3,
+    "delivered": 5,
+    "refunds": 0,
+    "notices": 10,
+    "distinct_dates": 10
+   },
+   {
+    "month": "2026-05",
+    "placed": 4,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2026-06",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 9,
+    "distinct_dates": 9
+   },
+   {
+    "month": "2026-07",
+    "placed": 3,
+    "delivered": 3,
+    "refunds": 0,
+    "notices": 8,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2026-08",
+    "placed": 4,
+    "delivered": 4,
+    "refunds": 0,
+    "notices": 11,
+    "distinct_dates": 11
+   },
+   {
+    "month": "2026-09",
+    "placed": 3,
+    "delivered": 2,
+    "refunds": 1,
+    "notices": 7,
+    "distinct_dates": 8
+   },
+   {
+    "month": "2026-10",
+    "placed": 6,
+    "delivered": 4,
+    "refunds": 1,
+    "notices": 12,
+    "distinct_dates": 12
+   },
+   {
+    "month": "2026-11",
+    "placed": 5,
+    "delivered": 4,
+    "refunds": 1,
+    "notices": 11,
+    "distinct_dates": 12
+   },
+   {
+    "month": "2026-12",
+    "placed": 5,
+    "delivered": 5,
+    "refunds": 0,
+    "notices": 12,
+    "distinct_dates": 12
+   }
+  ],
+  "months_without_records": [],
+  "distinct_dates_total": 237,
+  "first": "2025-01-11",
+  "last": "2026-12-31",
+  "outside_window": [
+   {
+    "date": "2027-01-01",
+    "source": "notices",
+    "id": "mk-n-00280",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-01",
+    "source": "notices",
+    "id": "mk-n-00284",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-04",
+    "source": "delivered",
+    "id": "MK-2612-00094",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-04",
+    "source": "placed",
+    "id": "MK-2701-00093",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-04",
+    "source": "notices",
+    "id": "mk-n-00277",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-04",
+    "source": "notices",
+    "id": "mk-n-00281",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-05",
+    "source": "notices",
+    "id": "mk-n-00278",
+    "scheduled": false
+   },
+   {
+    "date": "2027-01-07",
+    "source": "delivered",
+    "id": "MK-2612-00095",
+    "scheduled": true
+   },
+   {
+    "date": "2027-01-14",
+    "source": "delivered",
+    "id": "MK-2701-00093",
+    "scheduled": true
+   }
+  ],
+  "real_fields": "product title, brand, category path, rating, rating count, price, up to four specification facts (Amazon Reviews 2023 item metadata)",
+  "synthetic_fields": "product descriptions, offers, sellers, histograms (solved from the real average), review text (derived when read), policies, household, orders, notices"
+ }
+]

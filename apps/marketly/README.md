@@ -25,17 +25,20 @@ Agent MCP service alone: `node apps/marketly/service.cjs --role agent --run mark
 cd apps/marketly && npm test                 # business rules through every tool (node --test)
 node runtime/cli.cjs verify --app apps/marketly
 node apps/marketly/tests/runtime.cjs         # the public runtime: MCP, versions, retries, reset, every seed
-node apps/marketly/tests/browser.cjs         # a real browser on the Web Host (needs the pinned Playwright)
+node apps/marketly/tests/browser.cjs         # a real browser on the Web Host: npm ci, then npx playwright install chromium
 node apps/marketly/examples/purchase-to-mail.cjs   # an order's notice delivered to real Mail through Messaging
 ```
+
+Results, the ordered GUI sequence with its screenshots, the Mail demonstration, the coverage report and the
+reference comparison are indexed in [evidence/README.md](evidence/README.md).
 
 ## Tools
 
 | tool | effect | what it does |
 | --- | --- | --- |
 | `marketly.catalog.departments` | read | the 8 departments and their product counts |
-| `marketly.catalog.search` | read | words match the title, brand and category (every word must match); filters for department, category, brand, price, rating, next-day and stock; sorts by relevance, price, rating, review count; 24 a page with the exact total and the matching departments and brands |
-| `marketly.products.get` | read | a product, every offer on it (seller, condition, pack, price, member price, stock left, dispatch days, the standard delivery window), its rating histogram and reviews |
+| `marketly.catalog.search` | read | words match the title, brand and category (every word must match); filters for department, category, brand, price, rating, next-day and stock; sorts by relevance, price, rating, review count; 24 a page with the exact total and the matching departments and brands. Each row shows its best offer: the cheapest new one in stock, else the cheapest in stock (with the next-day filter, among next-day offers in stock) |
+| `marketly.products.get` | read | a product, every offer on it cheapest first (seller, condition, pack, price, member price, stock left, dispatch days, the standard delivery window), the featured offer (the one a results row shows), its rating histogram and reviews |
 | `marketly.policies.get` | read | the printed rules: delivery options and prices, membership, coupons and stacking, tax by state, checkout timing |
 | `marketly.account.get` | read | the household: people, addresses, payment methods (never a card number or verification code), membership, coupons |
 | `marketly.cart.get` | read | the cart at current prices and stock, and how far it is from free standard delivery |
@@ -71,18 +74,21 @@ Every write carries `request_id` and `expected_version`; Core returns the stored
 
 - **Catalogue:** 1,200 products, 150 from each of Electronics, Home & Kitchen, Tools & Home Improvement,
   Automotive, Sports & Outdoors, Toys & Games, Office Products and Pet Supplies. Titles, brands, category paths,
-  ratings, rating counts and prices are real item metadata from Amazon Reviews 2023 (Hou et al., arXiv 2403.03952),
+  ratings, rating counts, prices and up to four specification facts are real item metadata from Amazon Reviews 2023 (Hou et al., arXiv 2403.03952),
   sampled with a fixed seed by `tools/sample_catalog.py`; `contribution/provenance.json` maps every product to its
   source file and parent ASIN. The release pages state no licence (checked 2026-12-07), so no review text is carried.
 - **Generated** (`tools/build-seeds.cjs`, fixed seed, `--check` rebuilds and compares): 2,283 offers from Marketly
   and 14 synthetic sellers (new, renewed and used, single and two-packs), rating histograms solved from each real
   average, delivery options, coupons, the membership, a tax table, a household of three and its 24 months of orders
-  (2025-01 through 2026-12) with late, lost, damaged and returned outcomes, refunds and notices.
+  (2025-01 through 2026-12) with late, lost, damaged and returned outcomes, refunds and notices, and a one-line
+  description of each product.
 - **Review text** is synthetic, derived when read from each product's own fields (`src/reviews.cjs`) and marked
   `synthetic: true`. Product pictures are drawn on the page from the product id; no photograph is used.
 - **Seeds:** `fixtures/minimal.json` (the household at 2027-01-05 09:00 Pacific: an active membership, two years of
   orders, three open ones, two items in the cart), `fixtures/seeds/new-shopper.json` (one person, nothing yet) and
   `fixtures/seeds/lapsed-member.json` (the membership ended on 2027-01-01). Each fits the 2 MiB request cap.
+  Two of the open orders carry a delivery date after the seed clock; it takes effect when the clock reaches it,
+  and [evidence/coverage.md](evidence/coverage.md) lists it as scheduled, not as history.
 
 ## Mail
 

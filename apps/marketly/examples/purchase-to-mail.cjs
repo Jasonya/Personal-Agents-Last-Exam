@@ -34,14 +34,19 @@ async function run() {
       expected_version: preview.version, request_id: 'place-1'});
     assert.equal(retried.duplicate, true, 'a retried confirm returns the stored receipt');
     assert.equal(retried.order_id, placed.order_id);
-    // the platform's step: take the built notice from the App's state and publish it
-    const state = (await infra.call('env.snapshot')).snapshot.data;
+    // the platform's steps: bring Mail's clock to Marketly's, then take the built notice from the App's state and publish it
+    const snap = (await infra.call('env.snapshot')).snapshot, state = snap.data;
     const notice = state.notices.find(n => n.notice_id === placed.notice_id);
     assert.equal(notice.status, 'ready');
+    const mailInfra = await open('mail', 'infra', RUN, dir, 'mail-clock', {registry: path.join(root, 'examples/registry.mail.json')});
+    const mailSnap = await mailInfra.call('env.snapshot');
+    const clock = await mailInfra.call('env.advance_time', {expected_version: mailSnap.version, virtual_now: snap.virtual_now, request_id: 'align-mail-clock'});
+    assert.equal(clock.status, 'committed', JSON.stringify(clock));
     const router = await open(null, null, null, null, 'marketly-publisher', {commandArgs: [path.join(root, 'runtime/messaging/service.cjs'),
       '--config', path.join(__dirname, 'mail-config.json'), '--publisher', 'marketly', '--run', RUN, '--state-dir', dir]});
     const receipt = await router.call('router.publish', {request_id: notice.notice_id, message: notice.message});
     assert.equal(receipt.status, 'committed', JSON.stringify(receipt));
+    assert.equal(Date.parse(receipt.applied_at), Date.parse(placed.order.placed_at), 'Mail applies the notice at the time of the order');
     const again = await router.call('router.publish', {request_id: notice.notice_id + '-retry', message: notice.message});
     assert.equal(again.duplicate, true);
     assert.equal(again.event_id, receipt.event_id);

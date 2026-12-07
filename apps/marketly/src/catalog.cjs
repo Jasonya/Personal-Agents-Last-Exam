@@ -44,9 +44,10 @@ function offerView(data, ix, o, member) {
     dispatch_days: o.dispatch_days, fast: !!o.fast};
 }
 
-function summary(data, ix, p, member) {
+// `pool` narrows the offers a row may show (next-day only when that filter is on); the count is of every offer
+function summary(data, ix, p, member, pool) {
   const offers = ix.offers.get(p.id) || [];
-  const best = bestOffer(data, offers, member);
+  const best = bestOffer(data, pool || offers, member);
   return {product_id: p.id, title: p.title, brand: p.brand, department: p.department, category: p.category,
     rating: p.rating, rating_count: p.rating_count, offers_count: offers.length, best_offer: offerView(data, ix, best, member)};
 }
@@ -77,11 +78,13 @@ function search(data, args, now) {
       }
       if (!all) continue;
     }
-    const s = summary(data, ix, p, member);
+    // with the next-day filter a row stands for its next-day offers in stock, and shows the best of those
+    const pool = args.fast_only ? (ix.offers.get(p.id) || []).filter(o => o.fast && stockLeft(data, o) > 0) : null;
+    if (pool && !pool.length) continue;
+    const s = summary(data, ix, p, member, pool);
     const price = s.best_offer.member_price_applies ? s.best_offer.member_price_cents : s.best_offer.price_cents;
     if (Number.isInteger(args.price_min_cents) && price < args.price_min_cents) continue;
     if (Number.isInteger(args.price_max_cents) && price > args.price_max_cents) continue;
-    if (args.fast_only && !(ix.offers.get(p.id) || []).some(o => o.fast && stockLeft(data, o) > 0)) continue;
     if (args.in_stock_only && !s.best_offer.in_stock) continue;
     rows.push({s, score, price});
   }
@@ -116,9 +119,11 @@ function product(data, productId, now, addressState) {
     standard_promise: promise.window([o], standard, now)}));
   offers.sort((a, b) => (a.member_price_applies ? a.member_price_cents : a.price_cents) -
     (b.member_price_applies ? b.member_price_cents : b.price_cents) || a.offer_id.localeCompare(b.offer_id));
+  // the featured offer is the one a results row shows for this product without filters
+  const featured = bestOffer(data, ix.offers.get(p.id) || [], member);
   return {product: {product_id: p.id, title: p.title, brand: p.brand, department: p.department, category: p.category,
     description: p.description, facts: p.facts, rating: p.rating, rating_count: p.rating_count, histogram: p.histogram,
-    reviews: reviewsFor(p)}, offers, member, deliver_to_state: addressState || null};
+    reviews: reviewsFor(p)}, offers, featured_offer_id: featured ? featured.id : null, member, deliver_to_state: addressState || null};
 }
 
 module.exports = {search, product, stockLeft, bestOffer, PER_PAGE, SORTS};

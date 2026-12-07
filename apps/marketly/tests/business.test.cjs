@@ -25,6 +25,9 @@ test('catalogue: eight departments of 150 products, every product with an offer'
   assert.equal(departments.length, 8);
   for (const d of departments) assert.equal(d.product_count, 150);
   assert.ok(!departments.some(d => /grocery/i.test(d.id)));
+  // a product carries its metadata and generated fields only: no review text is stored in any seed
+  const fields = 'brand,category,department,description,facts,histogram,id,rating,rating_count,title';
+  for (const p of f.data.catalog.products) assert.equal(Object.keys(p).sort().join(','), fields);
 });
 
 test('search: every word must match; filters combine; sorts are ordered; the total is exact', () => {
@@ -61,6 +64,36 @@ test('product page: offers cheapest first, a histogram of 100, synthetic reviews
   assert.equal(a.product.histogram.reduce((x, y) => x + y, 0), 100);
   assert.ok(a.product.reviews.length >= 2 && a.product.reviews.every(r => r.synthetic === true));
   for (const o of a.offers) assert.ok(o.standard_promise.earliest <= o.standard_promise.latest);
+});
+
+test('featured offer: the cheapest new offer in stock, the same one the results row shows; next-day rows show next-day offers', () => {
+  const f = fixture();
+  const {stockLeft} = require('../src/catalog.cjs');
+  const price = o => o.member_price_applies ? o.member_price_cents : o.price_cents;
+  // a product whose cheapest offer is used: the page still features the cheapest new offer in stock
+  const p = f.data.catalog.products.find(x => {
+    const offers = f.data.catalog.offers.filter(o => o.product_id === x.id);
+    const cheapest = [...offers].sort((a, b) => a.price_cents - b.price_cents)[0];
+    return cheapest.condition !== 'new' && offers.some(o => o.condition === 'new' && o.stock > 0);
+  });
+  assert.ok(p, 'the seed has a product whose cheapest offer is not new');
+  const r = f.call('marketly.products.get', {product_id: p.id});
+  const cheapestNew = r.offers.filter(o => o.condition === 'new' && o.in_stock).sort((a, b) => price(a) - price(b))[0];
+  assert.equal(r.featured_offer_id, cheapestNew.offer_id);
+  assert.notEqual(r.offers[0].offer_id, r.featured_offer_id);
+  const rowFor = args => {
+    for (let page = 1; ; page++) {
+      const s = f.call('marketly.catalog.search', {...args, page}), hit = s.items.find(i => i.product_id === p.id);
+      if (hit || page >= s.pages) return hit;
+    }
+  };
+  assert.equal(rowFor({brand: p.brand}).best_offer.offer_id, r.featured_offer_id);
+  // with fast_only a row stands for its next-day offers in stock: every row shows one, and the total counts exactly those products
+  const dept = 'tools-home-improvement', fast = f.call('marketly.catalog.search', {department: dept, fast_only: true});
+  assert.ok(fast.total > 0 && fast.items.every(i => i.best_offer.fast && i.best_offer.in_stock));
+  const expected = f.data.catalog.products.filter(x => x.department === dept &&
+    f.data.catalog.offers.some(o => o.product_id === x.id && o.fast && stockLeft(f.data, o) > 0)).length;
+  assert.equal(fast.total, expected);
 });
 
 test('cart: add, change and remove; never beyond the stock left', () => {

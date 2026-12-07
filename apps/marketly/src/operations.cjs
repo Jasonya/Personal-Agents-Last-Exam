@@ -44,7 +44,7 @@ function cartView(data, now) {
     const member = pricing.isMember(data, now) && Number.isInteger(o.member_price_cents);
     const unit = member ? o.member_price_cents : o.price_cents;
     const left = catalog.stockLeft(data, o);
-    return {offer_id: o.id, product_id: p.id, title: p.title, brand: p.brand, seller_id: o.seller_id,
+    return {offer_id: o.id, product_id: p.id, title: p.title, brand: p.brand, department: p.department, seller_id: o.seller_id,
       seller_name: sellerName(data, o.seller_id), condition: o.condition, pack: o.pack, quantity: l.quantity,
       unit_price_cents: unit, member_price_applied: member, line_cents: unit * l.quantity, in_stock: left >= l.quantity,
       stock_left: left, fast: !!o.fast, added_at: l.added_at};
