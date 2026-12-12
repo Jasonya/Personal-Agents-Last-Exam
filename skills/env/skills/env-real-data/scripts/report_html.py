@@ -4,10 +4,10 @@ Forms, by the job each part does:
   status          hero figure + status chip with icon and label (never colour alone)
   key numbers     stat tiles
   kind x month    one row of 100% columns per public kind: real, mixed, filled, synthetic (one-hue ordinal ramp
-                  plus gray), with the 80% line; failing months marked with an icon below the column
+                  plus gray), with an advisory share line and below-guide markers
   local vs seed   small multiples of horizontal bars, one scale per kind: on the product, collected, in the seed
   distributions   dumbbells: local share -> seed share per value
-  clocks          a timeline: collection dates with their allowed band, each seed's clock on it
+  clocks          a timeline: collection dates, seed clocks and time-sensitive collection advisories
   examples        the drawn records' side-by-side pictures
   table view      every count, for screen readers and for copying
 """
@@ -17,7 +17,7 @@ from datetime import datetime, timedelta, timezone
 RAMP = {"real": "#184f95", "mixed": "#2a78d6", "filled": "#86b6ef", "synthetic": "#c3c2b7", "unlabelled": "#e1e0d9"}
 NAMES = {"real": "real", "mixed": "real, fields changed", "filled": "filled from real", "synthetic": "synthetic",
          "unlabelled": "no label"}
-GOOD, CRITICAL = "#0ca30c", "#d03b3b"
+GOOD, CRITICAL, ADVISORY = "#0ca30c", "#d03b3b", "#a56a00"
 
 CSS = """
 .viz-root{color-scheme:light;--surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink2:#52514e;--muted:#898781;
@@ -72,8 +72,9 @@ def months_between(first, last):
     return out
 
 
-def kind_columns(kv, months, first_collected, threshold):
-    """One public kind: 100% stacked columns per month, the threshold line, failing months marked."""
+def kind_columns(kv, months, threshold):
+    """One public kind: shares and a review guide, never an acceptance verdict."""
+    first_collected = kv.get("first_collected")
     cw, gap, h, top, left = 16, 3, 72, 6, 34
     width = left + len(months) * (cw + gap) + 46
     parts = [f'<svg width="{width}" height="{h + 54}" role="img" aria-label="{e(kv["name"])} by month">']
@@ -100,11 +101,11 @@ def kind_columns(kv, months, first_collected, threshold):
                 y -= hh
                 parts.append(f'<rect x="{x}" y="{y:.1f}" width="{cw}" height="{max(hh - 1, 0.5):.1f}" fill="{RAMP[lab]}" rx="1">'
                              f'<title>{m}: {NAMES[lab]} {v} of {n}</title></rect>')
-            ok_share = (c.get("real", 0) + c.get("mixed", 0)) / n if (first_collected and m >= first_collected) else \
+            ok_share = (c.get("real", 0) + c.get("mixed", 0)) / n if (m in ("all", "undated") or not first_collected or m >= first_collected) else \
                 (c.get("real", 0) + c.get("mixed", 0) + c.get("filled", 0)) / n
             if ok_share < threshold:
-                parts.append(f'<text x="{x + cw / 2}" y="{top + h + 14}" font-size="11" fill="{CRITICAL}" text-anchor="middle" font-weight="700">✕'
-                             f'<title>{m}: below {int(threshold * 100)}%</title></text>')
+                parts.append(f'<text x="{x + cw / 2}" y="{top + h + 14}" font-size="11" fill="{ADVISORY}" text-anchor="middle" font-weight="700">△'
+                             f'<title>{m}: below the {int(threshold * 100)}% advisory guide</title></text>')
         if m.endswith(("-01", "-04", "-07", "-10")):
             lab = m[2:4] + "/" + m[5:7]
             parts.append(f'<text x="{x + cw / 2}" y="{top + h + 30}" font-size="10" fill="var(--muted)" text-anchor="middle">{lab}</text>')
@@ -148,7 +149,7 @@ def local_bars(name, lc, in_seed, product):
 
 def dumbbells(loc, seed):
     ls, ss = sum(loc.values()) or 1, sum(seed.values()) or 1
-    keys = sorted(set(loc) | set(seed), key=lambda v: -loc.get(v, 0))[:10]
+    keys = sorted(set(loc) | set(seed), key=lambda v: (-loc.get(v, 0), v))[:10]
     top = max([loc.get(k, 0) / ls for k in keys] + [seed.get(k, 0) / ss for k in keys] + [0.01])
     out = [f'<svg width="600" height="{len(keys) * 22 + 8}" role="img">']
     for i, k in enumerate(keys):
@@ -165,10 +166,13 @@ def dumbbells(loc, seed):
     return "".join(out)
 
 
-def timeline(dates, clocks, seed_files, days):
-    pts = [d for d in dates] + [c for c in clocks.values() if c]
+def timeline(dates, clocks, seed_files, days, clock_checks=None):
+    checks = clock_checks or []
+    advisory_dates = sorted({d for check in checks for d in check["dates"]})
+    shown_dates = sorted(set(dates) | set(advisory_dates))
+    pts = shown_dates + [c for c in clocks.values() if c]
     if not pts:
-        return "<p>No dates.</p>"
+        return "<p>No collection dates or seed clocks stated.</p>"
     lo = min(pts + [datetime(2025, 1, 1, tzinfo=timezone.utc)]) - timedelta(days=20)
     hi = max(pts + [datetime(2026, 12, 31, tzinfo=timezone.utc)]) + timedelta(days=40)
     W, L = 1000, 20
@@ -184,26 +188,36 @@ def timeline(dates, clocks, seed_files, days):
         m += 1
         if m == 13:
             y, m = y + 1, 1
-    for d in dates:
+    for d in advisory_dates:
         a, b = X(d - timedelta(days=days)), X(d + timedelta(days=days))
-        out.append(f'<rect x="{a:.1f}" y="30" width="{b - a:.1f}" height="20" fill="var(--wash)" opacity=".6"><title>allowed band ±{days} days</title></rect>')
+        out.append(f'<rect x="{a:.1f}" y="30" width="{b - a:.1f}" height="20" fill="var(--wash)" opacity=".6"><title>time-sensitive collection advisory ±{days} days</title></rect>')
+    for d in shown_dates:
         out.append(f'<path d="M{X(d):.1f} 32 l6 8 -6 8 -6 -8z" fill="#184f95"><title>collected {d.date()}</title></path>')
     for i, f in enumerate(seed_files):
         c = clocks.get(f)
         yy = 76 + 18 * i
         if not c:
-            out.append(f'<text x="{L}" y="{yy}" font-size="12" fill="{CRITICAL}">✕ {e(f)}: clock not stated</text>')
+            out.append(f'<text x="{L}" y="{yy}" font-size="12" fill="var(--ink2)">• {e(f)}: clock not stated or invalid</text>')
             continue
-        ok = any(abs(c - d) <= timedelta(days=days) for d in dates)
-        col = GOOD if ok else CRITICAL
+        relevant = [check for check in checks if check["seed"] == f]
+        outside = any(not check["ok"] for check in relevant)
+        col = ADVISORY if outside else GOOD if relevant else "var(--ink2)"
+        symbol = "△" if outside else "✓" if relevant else "•"
         out.append(f'<circle cx="{X(c):.1f}" cy="40" r="6" fill="{col}" stroke="var(--surface-1)" stroke-width="2"><title>{e(f)} clock {c.date()}</title></circle>')
-        out.append(f'<text x="{L}" y="{yy}" font-size="12" fill="var(--ink2)"><tspan fill="{col}" font-weight="700">{"✓" if ok else "✕"}</tspan> {e(f)}: clock {c.date()}</text>')
+        out.append(f'<text x="{L}" y="{yy}" font-size="12" fill="var(--ink2)"><tspan fill="{col}" font-weight="700">{symbol}</tspan> {e(f)}: clock {c.date()}</text>')
     out.append("</svg>")
+    if checks:
+        out.append("<ul>")
+        for check in checks:
+            outcome = "within" if check["ok"] else "outside"
+            out.append(f'<li>{e(check["kind"])} · {e(check["seed"])}: {outcome} the ±{days}-day collection advisory.</li>')
+        out.append("</ul>")
+    out.append("<p>Clock proximity is advisory for time-sensitive kinds. Clocks without a relevant check are shown neutrally.</p>")
     return "".join(out)
 
 
-def render(out_path, app_dir, man, kinds, first_collected, dates, local_rows, counts, dists, clocks_raw, seed_files,
-           hits, samples, fails, notes, threshold, clock_days, parse_when):
+def render(out_path, app_dir, man, kinds, dates, local_rows, counts, dists, clocks_raw, seed_files,
+           hits, samples, fails, notes, threshold, clock_days, parse_when, *, clock_checks=None):
     clocks = {f: parse_when(v) for f, v in (clocks_raw or {}).items()}
     public = [k for k in kinds if k["public"]]
     private = [k for k in kinds if not k["public"]]
@@ -212,8 +226,9 @@ def render(out_path, app_dir, man, kinds, first_collected, dates, local_rows, co
         months = months_between(min(months[0], "2025-01"), max(months[-1], "2026-12"))
     def split(k):
         now, early = {}, {}
+        first_collected = k.get("first_collected")
         for m, c in k["by_month"].items():
-            dst = now if (m in ("all", "undated") or (first_collected and m >= first_collected)) else early
+            dst = now if (m in ("all", "undated") or not first_collected or m >= first_collected) else early
             for lab, v in c.items():
                 dst[lab] = dst.get(lab, 0) + v
         return now, early
@@ -228,7 +243,7 @@ def render(out_path, app_dir, man, kinds, first_collected, dates, local_rows, co
     chip = (f'<span class="chip" style="background:{GOOD}">✓ PASS</span>' if ok else
             f'<span class="chip" style="background:{CRITICAL}">✕ FAIL · {len(fails)} problem{"s" if len(fails) != 1 else ""}</span>')
     leak = sum(len(v) for v in hits.values())
-    tiles = [(early_txt, "real or filled from real, months before the collection"),
+    tiles = [(early_txt, "real, mixed or filled, months before each kind's collection"),
              (fmt(sum(k["count"] for k in public)), "public records in the seed"),
              (fmt(sum(lc.get("records", 0) for _, lc, _ in local_rows)) if local_rows else "none", "collected locally"),
              (fmt(leak), "leaks found by the scan"),
@@ -236,20 +251,27 @@ def render(out_path, app_dir, man, kinds, first_collected, dates, local_rows, co
     H = [f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Real data: {e(man.get("app"))}</title>'
          f'<style>{CSS}</style><body class="viz-root"><div class="wrap">',
          f'<h1>Real data · {e(man.get("app"))} mirroring {e(man.get("product"))}</h1>',
-         f'<p class="sub">Collected {", ".join(str(d.date()) for d in dates) or "never"} · seed {", ".join(map(e, seed_files))}</p>',
+         f'<p class="sub">Collection dates: {", ".join(str(d.date()) for d in dates) or "not stated"} · seed {", ".join(map(e, seed_files)) or "not stated"}</p>',
          '<div class="card"><div class="hero">', chip,
-         f'<div><div class="big">{hero}</div><div class="cap">of the public records are real in the months the collection covers</div></div></div>',
+         f'<div><div class="big">{hero}</div><div class="cap">real or mixed among public records, excluding known historical months</div></div></div>',
+         '<p>PASS means the automated evidence checks passed; it is not acceptance of the Environment. Share, filter-size and clock-proximity guidance is advisory.</p>',
          '<div class="tiles">' + "".join(f'<div class="tile"><div class="v">{v}</div><div class="l">{l}</div></div>' for v, l in tiles) + "</div></div>"]
     if fails:
         H.append('<div class="card"><h2>What fails</h2><ul class="fails">' +
                  "".join(f'<li><span class="ic" style="color:{CRITICAL}">✕</span>{e(f)}</li>' for f in fails) + "</ul></div>")
     H.append('<div class="card"><h2>Real share by record kind and month</h2><div class="legend">' +
              "".join(f'<span><i class="sw" style="background:{RAMP[k]}"></i>{NAMES[k]}</span>' for k in ("real", "mixed", "filled", "synthetic")) +
-             f'<span><b style="color:{CRITICAL}">✕</b> below {int(threshold * 100)}%</span></div>')
+             f'<span><b style="color:{ADVISORY}">△</b> below the {int(threshold * 100)}% advisory guide</span></div>')
+    if not public:
+        H.append('<p>No public record kinds to chart.</p>')
     for k in public:
         dated = any(m not in ("all", "undated") for m in k["by_month"])
+        cutoff = k.get("first_collected")
+        collection_note = (f'Collection starts {e(cutoff)} for this kind.' if cutoff else
+                           'Collection date not available for this kind; only real and mixed count toward the share.')
         H.append(f'<div class="kindrow"><div class="n">{e(k["name"])} <span class="s">{fmt(k["count"])} records</span></div>' +
-                 (kind_columns(k, months, first_collected, threshold) if dated else undated_bar(k)) + "</div>")
+                 (kind_columns(k, months, threshold) if dated else undated_bar(k)) +
+                 f'<div class="s">{collection_note}</div></div>')
     if private:
         H.append('<p class="private">Private, synthetic by design: ' +
                  "; ".join(f'<b>{e(k["name"])}</b> ({fmt(k["count"])}): {e(k.get("reason") or "no reason given")}' for k in private) + "</p>")
@@ -271,7 +293,7 @@ def render(out_path, app_dir, man, kinds, first_collected, dates, local_rows, co
         for name, f, loc, seed, tvd in dists:
             H.append(f'<div class="kindrow"><div class="n">{e(name)}.{e(f)} <span class="s">distance {tvd:.0%}</span></div>{dumbbells(loc, seed)}</div>')
         H.append("</div>")
-    H.append(f'<div class="card"><h2>Seed clocks against the collection</h2>{timeline(dates, clocks, seed_files, clock_days)}</div>')
+    H.append(f'<div class="card"><h2>Seed clocks against the collection</h2>{timeline(dates, clocks, seed_files, clock_days, clock_checks)}</div>')
     if samples:
         rel = os.path.relpath(os.path.join(app_dir, "evidence/data/examples"), os.path.dirname(os.path.abspath(out_path)))
         H.append('<div class="card"><h2>Drawn examples: saved page (names masked) beside the stored record</h2><div class="ex">')
@@ -287,7 +309,7 @@ def render(out_path, app_dir, man, kinds, first_collected, dates, local_rows, co
     H.append('<div class="card"><details><summary>Table view: every count</summary><table><tr><th>Kind</th><th>Month</th>'
              '<th>real</th><th>mixed</th><th>filled</th><th>synthetic</th></tr>' + rows + "</table></details></div>")
     if notes:
-        H.append('<div class="card"><h2>Notes</h2><ul>' + "".join(f"<li>{e(n)}</li>" for n in notes) + "</ul></div>")
+        H.append('<div class="card"><h2>Advisory notes</h2><ul>' + "".join(f"<li>{e(n)}</li>" for n in notes) + "</ul></div>")
     H.append("</div></body></html>")
     with open(out_path, "w", encoding="utf-8") as fh:
         fh.write("".join(H))

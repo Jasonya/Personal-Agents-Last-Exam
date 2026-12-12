@@ -15,9 +15,10 @@ kind's `identifying_fields` (the real names, phones, URLs and IDs) searched for 
 
     python3 collect_stats.py --app apps/<app> --raw ~/raw/<app> --parsed ~/raw/<app>/parsed.jsonl [--write]
 """
-import argparse, hashlib, json, os, sys
+import argparse, hashlib, json, os, re, sys
 from collections import Counter, defaultdict
 from datetime import date
+from data_dates import counting_zone, month
 
 
 def dig(obj, path):
@@ -28,15 +29,15 @@ def dig(obj, path):
     return obj
 
 
-def strings(obj):
-    if isinstance(obj, str):
-        yield obj
+def values(obj):
+    if isinstance(obj, str) or type(obj) is int:
+        yield str(obj).strip().lower()
     elif isinstance(obj, dict):
         for v in obj.values():
-            yield from strings(v)
+            yield from values(v)
     elif isinstance(obj, list):
         for v in obj:
-            yield from strings(v)
+            yield from values(v)
 
 
 def main():
@@ -45,12 +46,17 @@ def main():
     ap.add_argument("--manifest", default="evidence/data/real-data.json")
     ap.add_argument("--raw", required=True, help="folder holding the saved pages (stays on your machine)")
     ap.add_argument("--parsed", required=True, help="JSON Lines of the records as read, before anonymisation")
-    ap.add_argument("--min-term", type=int, default=4, help="shortest identifying value to search for")
+    ap.add_argument("--min-term", type=int, default=4,
+                    help="minimum length for substring matching; shorter values use token or field matching")
     ap.add_argument("--write", action="store_true", help="write the results into the manifest")
     a = ap.parse_args()
 
     mpath = os.path.join(a.app, a.manifest)
     man = json.load(open(mpath, encoding="utf-8"))
+    try:
+        zone = counting_zone(man.get("timezone"))
+    except ValueError as exc:
+        ap.error(str(exc))
     kinds = {k["kind"]: k for k in man["kinds"]}
     recs = defaultdict(list)
     for line in open(a.parsed, encoding="utf-8"):
@@ -63,24 +69,31 @@ def main():
     for name, k in kinds.items():
         seed_count[name] = sum(len(dig(s, k["path"]) or []) for s in seeds)
 
-    local, dists, terms = [], {}, set()
+    local, dists, terms = [], {}, defaultdict(set)
+    incomplete = False
     for name, rows in recs.items():
         k = kinds.get(name)
         if not k:
             print(f"warning: kind {name} is not in the manifest; skipped", file=sys.stderr)
             continue
-        pages = sorted({r["page"] for r in rows if r.get("page")})
+        pages = sorted({r["page"] for r in rows if isinstance(r.get("page"), str) and r["page"].strip()})
+        unnamed = sum(not isinstance(r.get("page"), str) or not r["page"].strip() for r in rows)
         sizes = []
+        missing = 0
         for p in pages:
             f = os.path.join(a.raw, p)
-            sizes.append((p, os.path.getsize(f) if os.path.exists(f) else -1))
-        missing = [p for p, s in sizes if s < 0]
-        if missing:
-            print(f"warning: {name}: {len(missing)} pages named in the parsed file are not under --raw, e.g. {missing[:3]}", file=sys.stderr)
+            if os.path.isfile(f):
+                sizes.append((p, os.path.getsize(f)))
+            else:
+                missing += 1
+        if missing or unnamed:
+            incomplete = True
+            print(f"error: {name}: {missing} raw pages missing or not files; {unnamed} records lack a page path; "
+                  "manifest will not be written", file=sys.stderr)
         listing = "".join(f"{p}\t{s}\n" for p, s in sizes).encode()
-        by_month = Counter(((r.get("date") or r.get("collected_at") or "")[:7]) for r in rows)
+        by_month = Counter(month(r.get("date") or r.get("collected_at"), zone) for r in rows)
         local.append({
-            "kind": name, "records": len(rows), "pages": len(pages), "raw_files": len(pages),
+            "kind": name, "records": len(rows), "pages": len(sizes), "raw_files": len(sizes),
             "raw_bytes": sum(s for _, s in sizes if s > 0),
             "raw_list_sha256": hashlib.sha256(listing).hexdigest(),
             "by_source": dict(Counter(r.get("source_id", "?") for r in rows)),
@@ -93,32 +106,42 @@ def main():
                 dists.setdefault(name, {})[f] = dict(Counter(str((r.get("fields") or {}).get(f)) for r in rows))
         for f in k.get("identifying_fields", []):
             for r in rows:
-                v = (r.get("fields") or {}).get(f)
-                for s in (v if isinstance(v, list) else [v]):
-                    if isinstance(s, str) and len(s.strip()) >= a.min_term:
-                        terms.add(s.strip().lower())
+                for s in values(dig(r.get("fields") or {}, f)):
+                    if s:
+                        terms[s].add((name, f))
 
     hits = []
-    text = [s.lower() for seed in seeds for s in strings(seed)]
+    text = [s for seed in seeds for s in values(seed)]
     for t in sorted(terms):
-        if any(t in s for s in text):
+        numeric = t.lstrip("-").isdigit()
+        if numeric and len(t.lstrip("-")) < a.min_term:
+            # A short ID such as 12 must not match a price or a seat count of 12.
+            # Compare it in its declared kind/field, including JSON string/int variants.
+            found = any(t in values(dig(row, field))
+                        for name, field in terms[t] for seed in seeds
+                        for row in (dig(seed, kinds[name]["path"]) or []))
+        elif numeric or len(t) < a.min_term:
+            token = re.compile(r"(?<!\w)" + re.escape(t) + r"(?!\w)")
+            found = any(token.search(s) for s in text)
+        else:
+            found = any(t in s for s in text)
+        if found:
             hits.append(t)
     scan = {"run_at": date.today().isoformat(), "terms": len(terms), "hits": len(hits),
             "covers": sorted({f for k in kinds.values() for f in k.get("identifying_fields", [])})}
 
-    summary = ", ".join("%s %s" % (x["kind"], format(x["records"], ",")) for x in local)
+    summary = ", ".join(f"{x['kind']} {x['records']:,} records / {x['raw_files']:,} raw files" for x in local)
     print("local collection: " + summary)
     print(f"distributions written for: {', '.join(dists) or 'none needed'}")
-    print(f"leak scan: {len(terms):,} real values searched, {len(hits)} found in the seed" +
-          (f" (e.g. {hits[:3]})" if hits else ""))
-    if a.write:
+    print(f"leak scan: {len(terms):,} real values searched, {len(hits)} found in the seed")
+    if a.write and not incomplete:
         man["local_collection"] = local
         if dists:
             man["local_distributions"] = dists
         man["leak_scan"] = scan
         json.dump(man, open(mpath, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
         print(f"written to {mpath}")
-    sys.exit(1 if hits else 0)
+    sys.exit(1 if hits or incomplete else 0)
 
 
 if __name__ == "__main__":

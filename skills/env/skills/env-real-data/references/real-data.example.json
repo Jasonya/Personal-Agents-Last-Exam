@@ -1,6 +1,7 @@
 {
   "schema": "pale.real-data.v1",
   "app": "example-dining",
+  "timezone": "America/Los_Angeles",
   "product": "OpenTable",
   "seed_files": [
     "fixtures/evaluation.json"
@@ -40,6 +41,7 @@
     {
       "kind": "slots",
       "path": "data.slots",
+      "time_sensitive": true,
       "id_field": "id",
       "date_field": "starts_at",
       "public": true
@@ -70,7 +72,7 @@
       },
       "by_month": {
         "2026-11": 1180,
-        "2026-12": 1240
+        "2026-12": 60
       },
       "dates": [
         "2026-11-20",
